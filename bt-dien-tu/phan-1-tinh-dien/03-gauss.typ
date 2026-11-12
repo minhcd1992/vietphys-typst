@@ -1,4 +1,5 @@
 #import "../../vietphys.typ": *
+#import "../hinh/so-do-vat-li.typ": ve
 
 
 
@@ -278,15 +279,16 @@ Công dương vì hai điện tích cùng dấu; nếu thả từ nghỉ và ch�
 // source-id: P1/3.16; pdf: 14
 #vp-question(
   [
-Quả cầu kim loại bán kính $R_1$, điện tích $q=-2 thin "nC"$, đồng tâm với vỏ kim loại có bán kính trong $R_2$, ngoài $R_3$, tổng điện tích $Q=3 thin "nC"$.
+Quả cầu kim loại bán kính $R_1$, điện tích $q=-2 thin "nC"$, đồng tâm với vỏ kim loại có bán kính trong $R_2$, ngoài $R_3$, tổng điện tích $Q=3 thin "nC"$ như hình.
+    #set enum(numbering: "a)")
+    + Tìm cường độ điện trường tại điểm cách tâm $O$ một khoảng $r$ ở bốn miền $r<R_1$; $R_1<r<R_2$; $R_2<r<R_3$; $r>R_3$.
+    + Tìm sự phân bố điện tích trên quả cầu $R_1$ và trên các mặt $R_2$, $R_3$ của vỏ.
   ],
   type: "essay",
   num-style: _ => "3.16",
   source: [PDF gốc, trang 14],
-  listEs: (
-    [Tìm trường ở bốn miền.],
-    [Tìm điện tích trên từng mặt.],
-  ),
+  image: figure(scale(80%, reflow: true, ve("vo-cau")), kind: image, numbering: none, supplement: none),
+  image-side: "right",
   sol: [
 Trong kim loại cân bằng tĩnh điện $E=0$. Một mặt Gauss nằm trong vỏ kim loại phải bao tổng điện tích bằng không, nên mặt trong vỏ mang $q_2=-q=+2 thin "nC"$. Bảo toàn điện tích vỏ cho $q_3=Q-q_2=+1 thin "nC"$. Cầu trong mang $q_1=-2 thin "nC"$ trên mặt $R_1$.
 $ arrow(E)=cases(0 & r<R_1, k q/r^2 arrow(e)_r & R_1<r<R_2, 0 & R_2<r<R_3, k(q+Q)/r^2 arrow(e)_r & r>R_3). $

@@ -49,7 +49,7 @@ Hai dây vô hạn vuông góc, dòng $I_1=2 thin "A"$, $I_2=3 thin "A"$, khoả
   type: "essay",
   num-style: _ => "3.3",
   source: [PDF gốc, trang 21],
-  image: vp-image(path("../hinh/p3-3.png"), width: 86mm, caption: [Hình nguồn để đối chiếu.]),
+  image: figure(ve("hai-day-vuong"), kind: image, numbering: none, supplement: none),
   image-side: "bottom",
   sol: [
 Đặt $A=(0,0,0)$, dây 1 dọc $+y$, dây 2 qua $B=(0.02,0,0)$ vuông góc trang; $M_1=(-0.01,0,0)$, $M_2=(0.01,0,0)$. Trường dây 1 có độ lớn $mu_0 I_1/(2 pi times 0.01)=4.00 times 10^(-5) thin "T"$, hướng $+z$ tại $M_1$, $-z$ tại $M_2$.
@@ -408,11 +408,15 @@ Electron bay từ trái sang phải với $v_0=6 times 10^7 thin "m/s"$ vào d�
   type: "essay",
   num-style: _ => "3.22",
   source: [PDF gốc, trang 25],
+  image: figure(ve("dai-tu-322"), kind: image, numbering: none, supplement: none),
+  image-side: "right",
   sol: [
-#vp-knowledge-box(type: "note", title: "Lưu ý về đề", content: [Nguồn nhắc “Hình bài 3.22” nhưng không có hình riêng trên trang. Dùng cấu hình vào vuông góc biên giống bài trước; nếu góc tới khác, cần bổ sung hình hoặc góc tới.])
+#vp-knowledge-box(type: "note", title: "Lưu ý về đề", content: [Nguồn nhắc “Hình bài 3.22” nhưng không có hình riêng trên trang. Hình trên dựng lại theo hình Bài 3.21 (vào vuông góc biên); nếu góc tới khác, cần bổ sung hình hoặc góc tới.])
+#grid(columns: (1fr, auto), gutter: 14pt, [
 Theo mô hình phi tương đối tính, $R=m v_0/(abs(e)B)=0.06825 thin "m"$, $omega=abs(e)B/m=8.79 times 10^8 thin "rad/s"$. Vì $d<R$, hạt đi ra biên đối diện trước khi quay được một phần tư vòng. Từ $d=R sin theta$,
 $ theta=arcsin(d/R) approx 1.046 thin "rad", quad t=theta/omega approx 1.19 times 10^(-9) thin "s". $
 Lấy nghiệm góc nhỏ vì đây là lần đầu hạt gặp biên đối diện. Với $v_0 approx 0.20c$, nếu cần hiệu chỉnh tương đối tính thì dùng $R=gamma m v_0/(abs(e)B)$, $omega=abs(e)B/(gamma m)$, thu $t approx 1.18 times 10^(-9) thin "s"$.
+], figure(ve("quy-dao-322"), caption: [Quỹ đạo, vẽ theo tỉ lệ với $arrow(B)$ vào trang.], kind: image, numbering: none, supplement: none))
   ],
 )
 

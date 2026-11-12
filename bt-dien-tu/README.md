@@ -67,7 +67,7 @@ Giữ dòng `// source-id: P1/1.1; pdf: 2` tương ứng để script lập danh
 - `hinh/ve-hinh.typ`: 11 bộ sơ đồ mạch điện (Bài 2.4 có hai mạch), đồ thị điện trường lớp cầu, sơ đồ lực.
 - `hinh/so-do-vat-li.typ` (đổi tên từ `bo-sung.typ`): hình điện tích, hai bản, thanh tích điện, hốc cầu, các lớp điện môi, dây mang dòng, hình thang, khung khuyết và mạch RL. Đây chỉ là mã hình chuyên biệt của tài liệu.
 - Các hình trên được gọi trực tiếp từ mã Typst/CeTZ, chỉnh sửa được, không qua ảnh trung gian.
-- **9 hình/nhóm hình còn dùng ảnh nguồn**: P1/1.5, P1/3.1, P3/3.3, P3/3.13–3.14, P4/4.1–4.4. Giữ chúng để đối chiếu hướng đường sức, mặt kín, ký hiệu mờ và phối cảnh cuộn dây. Không coi các hình này là đã vector hóa.
+- **7 hình/nhóm hình còn dùng ảnh nguồn**: P1/1.5, P1/3.1, P3/3.13–3.14, P4/4.2–4.4. Giữ chúng để đối chiếu hướng đường sức, mặt kín, ký hiệu mờ và phối cảnh cuộn dây. Không coi các hình này là đã vector hóa. P3/3.3, P4/4.1 (hai ống dây), P1/3.16 (cầu và vỏ cầu) và P3/3.22 (dải từ trường, quỹ đạo vẽ theo tỉ lệ) đã vẽ bằng CeTZ trong `hinh/so-do-vat-li.typ`.
 - `hinh/*.png`: hình cắt nguồn; có cả hình đối chiếu không nhúng vào bản cuối.
 - Các hình minh họa được dàn lại, không nhất thiết đúng tỷ lệ. Đồ thị P1/3.9 được tính từ công thức từng miền.
 
@@ -90,6 +90,18 @@ Các ghi chú chi tiết nằm ngay trong bài. Những trường hợp đáng c
 - P3/3.22: nguồn thiếu hình được dẫn chiếu; ghi rõ giả thiết hạt vào vuông góc biên.
 - P4/4.6: đề thiếu điện trở suất đồng và tự cảm; giá trị dòng dùng 1,70×10⁻⁸ Ω·m, bỏ qua tự cảm.
 - P4/4.8: 5 vòng/giây được đổi thành 10π rad/s; pha ban đầu phải được quy ước.
+
+## Bản bài tập tối thiểu cần làm
+
+`bai-tap-toi-thieu.typ` chỉ gồm 36 bài được giao: P1 (1.1; 1.4; 1.8; 1.9; 1.10; 1.12; 1.13; 1.15; 1.19; 2.4; 2.6; 2.9; 2.11; 2.12; 3.11; 3.14; 3.16; 4.6; 4.7; 4.8), P2 (2.3; 2.4; 2.5; 2.8; 2.9; 2.11), P3 (3.3; 3.5; 3.6; 3.12; 3.17; 3.22), P4 (4.1; 4.6; 4.8; 4.9). Các tệp trong `toi-thieu/` được **sinh tự động** từ tệp gốc theo dòng `// source-id`; không sửa trực tiếp mà sửa bài gốc rồi chạy lại:
+
+```powershell
+python bt-dien-tu/scripts/trich-bai-toi-thieu.py
+typst compile bt-dien-tu/bai-tap-toi-thieu.typ bt-dien-tu/bai-tap-toi-thieu-loi-giai.pdf --root .
+typst compile bt-dien-tu/bai-tap-toi-thieu.typ bt-dien-tu/bai-tap-toi-thieu-de-bai.pdf --root . --input loi-giai=khong
+```
+
+Muốn đổi danh sách bài, sửa biến `CHON` trong script.
 
 ## Kiểm tra và tái tạo nguồn
 

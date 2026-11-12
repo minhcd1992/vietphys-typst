@@ -217,24 +217,53 @@
   nhan((0.1, yp), text(size: 8pt, $p$), vt: "north-east", r: 0.06)
 })
 
-// Bài 1.8 (đề): chùm proton bắn vào vùng điện trường đều hướng xuống.
+// Bài 1.8 (đề): chùm proton đi lên xuyên qua mặt phẳng ngang (vẽ phối cảnh), điện trường đều hướng xuống.
+// Tọa độ lấy theo hình gốc: P(u, v) đổi điểm ảnh (u sang phải, v xuống dưới) sang cm.
 #let ve-nem-proton-1-8 = hinh({
   import draw: *
-  line((0, 0), (4.2, 0), (4.9, 0.7), (4.9, 0.58), (4.2, -0.12), (0, -0.12), close: true, fill: rgb("#cbd5e1"), stroke: 0.6pt + luma(65%))
-  line((0, 0), (4.2, 0), (4.9, 0.7), (0.7, 0.7), close: true, fill: rgb("#f8fafc"), stroke: 0.6pt + luma(65%))
-  for x in (2.0, 2.8, 3.6) { mt((x, 2.1), (x, 0.75), c: mau.vang, w: 0.8pt) }
-  content((3.95, 1.8), text(fill: mau.vang, $arrow(E)$))
-  let (x0, y0, D) = (1.0, 0.35, 2.4)
-  line((x0 - 0.7, y0 - 0.7), (x0, y0), stroke: (paint: mau.dam, thickness: 0.7pt, dash: "dashed"))
-  content((x0 - 0.45, y0 - 0.85), text(size: 7pt, [Chùm proton]))
-  line((x0, y0), (x0 + 2.6, y0), stroke: dut)
-  line(..ham(t => y0 + 3.8 * t * (1 - t), 0, 1, n: 30).map(p => (x0 + D * p.at(0), p.at(1))), stroke: (paint: mau.xanh, thickness: 0.9pt, dash: "dotted"))
-  goc((x0, y0), 0.45, 0deg, 58deg, ten: $theta$)
-  mt((x0, y0), (x0 + 0.55, y0 + 0.88), ten: $arrow(v)_0$, c: mau.xanh, vt: "west")
-  dt((x0, y0), r: 0.08, dau: none)
-  content((x0 + D, y0), text(fill: mau.do, weight: "bold", size: 10pt, sym.times))
-  content((x0 + D + 0.2, y0 + 0.2), text(fill: mau.do, size: 7pt, [Mục tiêu]), anchor: "west")
-  kc((x0, y0), (x0 + D, y0), $R$, d: -0.2)
+  let P(u, v) = ((u - 50) * 0.0056, (470 - v) * 0.0056)
+  let cam = rgb("#ee8a2a")
+  // Mặt phẳng ngang: cạnh xa nằm ngang, chiều sâu hướng xuống phải (về phía người xem).
+  line(P(50, 245), P(620, 245), P(935, 470), P(380, 470), close: true, fill: rgb("#e6cba6"), stroke: none)
+  // Chùm proton tới từ phía dưới, bị mặt phẳng che từ mép trái trở đi.
+  let chum = ham(t => t, 0, 1, n: 20).map(q => {
+    let t = q.at(0)
+    P(200 + 92 * t + 18 * t * (1 - t), 670 - 258 * t)
+  })
+  line(..chum, stroke: (paint: luma(25%), thickness: 0.6pt, dash: "dashed"))
+  mark(P(252, 525), P(258, 505), symbol: "stealth", fill: luma(25%), stroke: luma(25%), scale: 0.5)
+  content(P(170, 490), block(par(leading: 0.3em, align(center)[Chùm \ proton])))
+  // Điện trường đều hướng xuống, đường sức dừng ở mặt phẳng, mũi tên ở giữa.
+  for u in (213, 393, 572) {
+    line(P(u, 30), P(u, 160), stroke: 0.8pt + cam, mark: (end: "stealth", fill: cam, scale: 0.55))
+    line(P(u, 155), P(u, 280), stroke: 0.8pt + cam)
+  }
+  content(P(615, 130), text(fill: cam, $arrow(E)$), anchor: "west")
+  // Điểm xuất phát O, mục tiêu T cùng nằm trên mặt phẳng, cách nhau R theo phương ngang.
+  let (O, T) = (P(312, 340), P(552, 340))
+  let th = 64deg
+  let R = T.at(0) - O.at(0)
+  line(..ham(x => O.at(1) + x * calc.tan(th) * (1 - x / R), 0, R, n: 40).map(q => (O.at(0) + q.at(0), q.at(1))),
+    stroke: (paint: luma(20%), thickness: 0.6pt, dash: "dashed"))
+  let dx = R * 0.82
+  let yq(x) = O.at(1) + x * calc.tan(th) * (1 - x / R)
+  mark((O.at(0) + dx - 0.02, yq(dx - 0.02)), (O.at(0) + dx, yq(dx)), symbol: "stealth", fill: luma(20%), stroke: luma(20%), scale: 0.45)
+  line(O, (O.at(0) + 0.5, O.at(1)), stroke: (paint: luma(20%), thickness: 0.5pt, dash: "dashed"))
+  goc(O, 0.33, 0deg, th, ten: $theta$, c: luma(20%), rt: 0.13)
+  mt(O, (O.at(0) + 0.68 * calc.cos(th), O.at(1) + 0.68 * calc.sin(th)), c: mau.do, w: 1.3pt)
+  content((O.at(0) + 0.12, O.at(1) + 0.5), text(fill: mau.do, $arrow(v)_0$), anchor: "east")
+  circle(O, radius: 0.04, fill: black, stroke: none)
+  content(T, text(weight: "bold", size: 9pt, sym.times))
+  content((T.at(0) + 0.16, T.at(1) + 0.02), [Mục tiêu], anchor: "west")
+  // Kích thước R: hai đường gióng theo chiều sâu của mặt phẳng.
+  let w = (0.826 * 0.0056 * 85, -0.563 * 0.0056 * 85)
+  for X in (O, T) { line(X, (X.at(0) + w.at(0), X.at(1) + w.at(1)), stroke: 0.5pt + luma(20%)) }
+  let k = 0.85
+  let (A, B) = ((O.at(0) + k * w.at(0), O.at(1) + k * w.at(1)), (T.at(0) + k * w.at(0), T.at(1) + k * w.at(1)))
+  let M = ((A.at(0) + B.at(0)) / 2, A.at(1))
+  line((M.at(0) - 0.16, M.at(1)), A, stroke: 0.5pt + luma(20%), mark: (end: "stealth", fill: luma(20%), scale: 0.45))
+  line((M.at(0) + 0.16, M.at(1)), B, stroke: 0.5pt + luma(20%), mark: (end: "stealth", fill: luma(20%), scale: 0.45))
+  content(M, $R$)
 })
 
 // Bài 1.8 (lời giải): hai quỹ đạo cùng tới mục tiêu.

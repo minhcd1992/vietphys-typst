@@ -1,6 +1,6 @@
 #import "../../vietphys.typ": *
 #import "../hinh/so-do-vat-li.typ": ve
-Trong các bài định tính, dùng định luật Faraday–Lenz: $cal(E)=-dif Phi/dif t$ (một vòng), $cal(E)=-N dif Phi/dif t$ (cuộn $N$ vòng). Từ trường cảm ứng chống lại *sự biến thiên* từ thông. Nhìn vào một mặt vòng dây: dòng ngược chiều kim đồng hồ làm mặt đó thành cực Bắc, dòng cùng chiều kim đồng hồ làm mặt đó thành cực Nam.
+Trong các bài định tính, dùng định luật Faraday–Lenz: $cal(E)=-(dif Phi)/(dif t)$ (một vòng), $cal(E)=-N (dif Phi)/(dif t)$ (cuộn $N$ vòng). Từ trường cảm ứng chống lại *sự biến thiên* từ thông. Nhìn vào một mặt vòng dây: dòng ngược chiều kim đồng hồ làm mặt đó thành cực Bắc, dòng cùng chiều kim đồng hồ làm mặt đó thành cực Nam.
 
 
 
@@ -22,12 +22,14 @@ Hai ống dây cùng chiều quấn như hình; ống trái nối pin và khóa 
     [sau vài phút;],
     [lúc mở $S$.],
   ),
-  image: vp-image(path("../hinh/p4-1.png"), width: 120mm, caption: [Hình nguồn để đối chiếu.]),
+  image: figure(ve("hai-ong-day"), kind: image, numbering: none, supplement: none),
   image-side: "bottom",
   sol: [
+#align(center, figure(ve("hai-ong-day-dong"), caption: [Chiều dòng sơ cấp $I_1$ và dòng cảm ứng qua $R$ ngay sau khi đóng $S$.], kind: image, numbering: none, supplement: none))
+
 (a) Khi đóng khóa, dòng sơ cấp tăng từ 0; từ thông qua ống thứ cấp tăng. Dòng thứ cấp phải tạo trường ngược với trường sơ cấp. Hai cuộn quấn cùng chiều, nên chiều dòng vòng thứ cấp ngược chiều dòng vòng sơ cấp. Theo các đầu dây và cực pin trên hình, dòng qua điện trở $R$ đi *từ phải sang trái*.
 
-(b) Sau khi xác lập với nguồn một chiều, dòng và từ thông không đổi: $dif Phi/dif t=0$, nên không có dòng cảm ứng qua $R$.
+(b) Sau khi xác lập với nguồn một chiều, dòng và từ thông không đổi: $(dif Phi)/(dif t)=0$, nên không có dòng cảm ứng qua $R$.
 
 (c) Khi mở khóa, từ thông sơ cấp giảm. Dòng thứ cấp tạo trường cùng chiều trường sơ cấp trước đó để chống sự giảm, nên dòng qua $R$ đi *từ trái sang phải*. Chiều dòng chỉ áp dụng trong quá trình biến thiên, không phải sau khi quá trình kết thúc.
   ],
@@ -114,7 +116,7 @@ Ví dụ (g), dòng ở nửa trước hướng sang trái nên trường cảm 
 // source-id: P4/4.5; pdf: 27
 #vp-question(
   [
-Ống dây $N=800$ vòng có suất điện động tự cảm độ lớn $0.16 thin "V"$ khi $dif I/dif t=50 thin "A/s"$.
+Ống dây $N=800$ vòng có suất điện động tự cảm độ lớn $0.16 thin "V"$ khi $(dif I)/(dif t)=50 thin "A/s"$.
   ],
   type: "essay",
   num-style: _ => "4.5",
@@ -125,7 +127,7 @@ Ví dụ (g), dòng ở nửa trước hướng sang trái nên trường cảm 
     [Năng lượng từ trường.],
   ),
   sol: [
-(a) $abs(cal(E))=L abs(dif I/dif t)$ cho $L=0.16/50=3.2 times 10^(-3) thin "H"$.
+(a) $abs(cal(E))=L abs((dif I)/(dif t))$ cho $L=0.16/50=3.2 times 10^(-3) thin "H"$.
 
 (b) Liên kết từ thông là $N Phi=L I$, nên $Phi=L I/N=8.0 times 10^(-6) thin "Wb"$. Cần phân biệt từ thông mỗi vòng $Phi$ với liên kết từ thông $N Phi=6.4 times 10^(-3) thin "Wb"$.
 
@@ -147,7 +149,7 @@ $ Phi(t)=B_0 S sin(omega t)=2.5 times 10^(-5)sin(100 pi t) thin "Wb", $
 nên $Phi_("max")=2.5 times 10^(-5) thin "Wb"$.
 
 Suất điện động theo chiều dương gắn với pháp tuyến:
-$ cal(E)(t)=-dif Phi/dif t=-7.854 times 10^(-3)cos(100 pi t) thin "V", $
+$ cal(E)(t)=-(dif Phi)/(dif t)=-7.854 times 10^(-3)cos(100 pi t) thin "V", $
 biên độ $7.854 thin "mV"$.
 
 Chu vi khung $l=4sqrt(S)=0.20 thin "m"$. Đề chưa cho điện trở suất; nếu lấy đồng ở nhiệt độ phòng $rho_("Cu")=1.70 times 10^(-8) thin "Ω m"$, thì $R=rho_("Cu")l/S_0=3.40 times 10^(-3) thin "Ω"$. Bỏ qua tự cảm khung,
@@ -198,13 +200,13 @@ Mạch nối tiếp pin lý tưởng, khóa, cuộn cảm thuần $L$ và điệ
   image: figure(ve("rl"), kind: image, numbering: none, supplement: none),
   image-side: "bottom",
   sol: [
-Phương trình $L dif I/dif t+R I=cal(E)$ có nghiệm $I(t)=I_(infinity)(1-exp(-t/tau))$, với $I_(infinity)=cal(E)/R$, $tau=L/R$.
+Phương trình $L (dif I)/(dif t)+R I=cal(E)$ có nghiệm $I(t)=I_(infinity)(1-exp(-t/tau))$, với $I_(infinity)=cal(E)/R$, $tau=L/R$.
 
 (a) $cal(E)=8.0 times 0.30=2.40 thin "V"$. (b) $L=tau R=0.075 thin "H"$.
 
 (c) Tại $t=tau$,
 $ I=8.0(1-exp(-1))=5.06 thin "A", $
-$ U_R=R I=1.52 thin "V", quad U_L=L dif I/dif t=cal(E)exp(-1)=0.883 thin "V". $
+$ U_R=R I=1.52 thin "V", quad U_L=L (dif I)/(dif t)=cal(E)exp(-1)=0.883 thin "V". $
 Điện áp $U_L$ ở đây là độ sụt áp theo chiều dòng; suất điện động tự cảm có dấu ngược. Kiểm tra $U_R+U_L=2.40 thin "V"$.
   ],
 )
@@ -223,7 +225,7 @@ Cuộn dây có $L=6 thin "H"$, điện trở dây $R=200 thin "Ω"$, mắc song
 Quy ước trước khi ngắt $V_A-V_B=+120$ V. Ở xác lập cuộn dây có dòng từ $A$ tới $B$, $I_0=U/R=0.600 thin "A"$.
 
 Sau khi ngắt nguồn, cuộn dây và $R_1$ tạo vòng kín. Dòng qua cuộn không đổi đột ngột và tiếp tục theo $A arrow.r B$; qua $R_1$ theo $B arrow.r A$. Phương trình suy giảm:
-$ L dif I/dif t+(R+R_1)I=0 => I(t)=I_0 exp(-(R+R_1)t/L). $
+$ L (dif I)/(dif t)+(R+R_1)I=0 => I(t)=I_0 exp(-(R+R_1)t/L). $
 Hằng số thời gian $L/(R+R_1)=0.005$ s; tại $t=0.001$ s, $I=0.600exp(-0.2)=0.491$ A. Vì dòng trên $R_1$ đi từ $B$ sang $A$,
 $ U_(A B)=-R_1 I=-491 thin "V". $
 Vậy độ lớn điện áp là $491$ V, cực $B$ cao thế hơn $A$. Nếu quy ước cực nguồn ban đầu ngược lại thì dấu kết quả cũng đảo. Điện áp tức thì sau ngắt có độ lớn $600$ V rồi giảm theo hàm mũ.
