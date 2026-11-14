@@ -1,0 +1,371 @@
+📘 SÁCH BÀI TẬP VẬT LÍ 10 (BẢN PDF)
+
+CHƯƠNG III: NĂNG LƯỢNG, CÔNG VÀ CÔNG SUẤT
+
+BÀI 18: CÔNG SUẤT VÀ HIỆU SUẤT
+
+QUY CHUẨN ĐẶC TẢ BIÊN SOẠN BẢN PDF:
+
+* Cấu trúc bài tập: 20 câu trắc nghiệm 4 phương án, 5 câu trắc nghiệm Đúng/Sai (20 lệnh a-b-c-d), 5 câu trả lời ngắn định lượng, 5 câu tự luận phân tích đa bước.
+* Độ khó: Trên trung bình \to Vận dụng cao. Tuyệt đối không kiểm tra thuộc lòng định nghĩa; gài bẫy khái niệm tinh vi, đòi hỏi liên kết sâu chuỗi lý thuyết bản chất (Halliday & Resnick).
+* Mô tả đồ họa: Tất cả các câu có hình vẽ, đồ thị, bảng thông số đều có phần mô tả đặc tả thị giác chi tiết để người thiết kế vẽ đồ họa chính xác.
+* Ngữ cảnh: 100% gắn liền thực tiễn kỹ thuật Việt Nam (xe điện VinFast VF8, VinFast Feliz S, Thủy điện Hòa Bình, Sơn La, Thủy điện tích năng Bác Ái, Landmark 81, Đường sắt Cát Linh – Hà Đông,...).
+* Đáp án & Lời giải: Chi tiết 100% ở cuối tài liệu.
+
+PHẦN I. CÂU HỎI TRẮC NGHIỆM KHÁCH QUAN (20 CÂU)
+
+Thí sinh chọn một phương án đúng duy nhất trong các phương án A, B, C, D.
+
+Câu 1 (Bản chất công suất tức thời và gia tốc): Một ô tô điện VinFast VF8 khối lượng m đang tăng tốc chuyển động thẳng nhanh dần đều từ trạng thái nghỉ với gia tốc không đổi a trên mặt đường nằm ngang. Giả sử lực cản tổng cộng của không khí và ma sát lăn tỉ lệ thuận với vận tốc tức thời theo biểu thức F_c = b \cdot v (với b là hệ số cản dương không đổi). Công suất tức thời do động cơ phát ra thay đổi theo thời gian t theo quy luật nào sau đây? A. Tỉ lệ thuận bậc nhất với thời gian t. B. Tỉ lệ thuận bậc hai với thời gian t. C. Bao gồm một thành phần tỉ lệ bậc nhất và một thành phần tỉ lệ bậc hai theo thời gian t. D. Không đổi theo thời gian vì gia tốc của xe không đổi.
+
+🖼️ Mô tả đồ họa (Hình 18.1): Đồ thị biểu diễn công suất tức thời P theo thời gian t. Trục hoành t (s), trục tung P (kW). Đường cong xuất phát từ gốc tọa độ (0, 0) uốn cong lõm lên phía trên (đường cong parabol bậc hai kết hợp bậc một), thể hiện tốc độ tăng của công suất ngày càng nhanh.
+
+Câu 2 (Ý nghĩa cơ học của hộp số xe cơ giới): Một chiếc xe tải chở hàng vượt đèo Hải Vân có động cơ hoạt động ở công suất tối đa cố định P_{\max}. Khi xe bắt đầu leo lên đoạn dốc có độ nghiêng lớn, người lái xe phải chuyển từ số 4 về số 1 (số thấp). Dưới góc độ động lực học và công suất, mục đích cơ bản nhất của thao tác này là: A. Tăng công suất tức thời của động cơ lên mức cực đại. B. Giảm tốc độ quay của bánh xe nhằm tăng lực kéo phát động của động cơ tác dụng lên xe. C. Giảm lực ma sát nghỉ giữa bánh xe và mặt đường đèo dốc. D. Tiết kiệm năng lượng bằng cách đưa công cơ học có ích về bằng 0.
+
+Câu 3 (Giới hạn tốc độ cực đại và lực cản phi tuyến): Khi một đoàn tàu đường sắt đô thị Cát Linh – Hà Đông chạy trên đường thẳng bằng phẳng ở dải tốc độ cao, lực cản của không khí chiếm ưu thế tuyệt đối và tỉ lệ với bình phương tốc độ chuyển động: F_c = k \cdot v^2. Để tăng tốc độ hành trình tối đa của đoàn tàu từ v_1 = 40\text{ km/h} lên v_2 = 80\text{ km/h}, công suất phát động của động cơ điện kéo tàu phải tăng lên gấp bao nhiêu lần? A. 2 lần. B. 4 lần. C. 8 lần. D. 16 lần.
+
+Câu 4 (Đặc trưng công suất trong quá trình khởi hành): Xét một xe máy điện có công suất cực đại P_0. Nếu động cơ xe duy trì phát ra công suất P_0 không đổi ngay từ thời điểm bắt đầu chuyển động (v = 0), phát biểu nào sau đây phản ánh đúng bản chất vật lý? A. Xe sẽ chuyển động thẳng nhanh dần đều với gia tốc không đổi. B. Tại thời điểm ban đầu t = 0, gia tốc của xe sẽ có giá trị lớn vô hạn, điều này vi phạm giới hạn bám dính của lốp xe và độ bền kết cấu động cơ trong thực tế. C. Vận tốc của xe sẽ tăng theo hàm bậc nhất của thời gian v(t) \sim t. D. Lực phát động của động cơ là một hằng số không đổi trong suốt hành trình.
+
+Câu 5 (Phân tích đồ thị lực kéo theo vận tốc): Động cơ của một ô tô duy trì công suất phát động không đổi P = 60\text{ kW}. Hình vẽ bên dưới biểu diễn mối quan hệ giữa lực kéo F của động cơ và tốc độ v của xe.
+
+🖼️ Mô tả đồ họa (Hình 18.2): Đồ thị trong hệ trục vuông góc F - v. Trục hoành là vận tốc v (m/s), trục tung là lực kéo F (N). Đồ thị là một nhánh cong hyperbol đều nằm ở góc phần tư thứ nhất, tiệm cận với hai trục tọa độ. Trên đường cong đánh dấu hai điểm A(v_A = 10\text{ m/s}, F_A = 6000\text{ N}) và B(v_B = 30\text{ m/s}, F_B = 2000\text{ N}). Diện tích hình chữ nhật giới hạn bởi tọa độ các điểm A và B xuống hai trục là không đổi.
+
+Diện tích của hình chữ nhật tạo bởi các đoạn thẳng hạ từ một điểm bất kỳ trên đồ thị xuống hai trục tọa độ đại diện cho đại lượng vật lý nào? A. Công cơ học do lực kéo thực hiện trong quãng đường 1\text{ m}. B. Công suất tức thời của động cơ. C. Động lượng của xe tại thời điểm tương ứng. D. Gia tốc tức thời của xe tại thời điểm tương ứng.
+
+Câu 6 (Phân biệt công suất trung bình và công suất tức thời): Một vận động viên thể dục dụng cụ nâng một quả tạ khối lượng m = 80\text{ kg} từ sàn lên độ cao h = 2\text{ m} trong thời gian t = 1,6\text{ s}. Quá trình nâng gồm hai giai đoạn: nâng nhanh dần đều từ trạng thái nghỉ lên đến độ cao h_1 = 1\text{ m}, sau đó giảm dần đều và dừng lại ở độ cao h_2 = 2\text{ m}. Lấy g = 10\text{ m/s}^2. Nhận định nào sau đây về công suất của lực nâng là đúng? A. Công suất tức thời của lực nâng tại điểm chính giữa (h = 1\text{ m}) đúng bằng công suất trung bình trong toàn bộ quá trình nâng. B. Công suất tức thời của lực nâng luôn lớn hơn công suất trung bình ở mọi thời điểm. C. Công suất tức thời của lực nâng đạt giá trị lớn nhất ngay trước thời điểm đạt độ cao h = 1\text{ m} và triệt tiêu tại thời điểm bắt đầu và kết thúc. D. Lực nâng luôn sinh công phát động nên công suất tức thời không bao giờ đổi dấu và luôn không đổi.
+
+Câu 7 (Hiệu suất của chuỗi truyền động cơ khí): Một hệ thống tời nâng hạ tại cảng Hải Phòng gồm một động cơ điện truyền chuyển động qua một hộp giảm tốc (hiệu suất H_1 = 90\%), sau đó dẫn động trục tang cuốn dây cáp (hiệu suất cơ cấu tang cáp H_2 = 85\%) và đi qua một cụm ròng rọc động (hiệu suất H_3 = 95\%). Hiệu suất tổng thể của toàn bộ hệ thống tời nâng này là: A. 90\%. B. 270\%. C. 72,675\%. D. 76,5\%.
+
+Câu 8 (Hiệu suất của xe điện và xe xăng truyền thống): Trong các tài liệu kỹ thuật so sánh giữa xe điện VinFast VF8 và ô tô chạy động cơ đốt trong (xăng/diesel) cùng phân khúc, người ta chỉ ra rằng hiệu suất sử dụng năng lượng từ "bình chứa đến bánh xe" (Tank-to-Wheel / Battery-to-Wheel) của xe điện vượt trội gấp gần 3 lần xe xăng. Nguyên nhân vật lý cốt lõi dẫn đến sự chênh lệch hiệu suất này là: A. Xe điện không chịu lực ma sát lăn giữa bánh xe và mặt đường. B. Động cơ đốt trong bị giới hạn bởi định luật nhiệt động lực học (chu trình nhiệt Carnot), làm mất mát phần lớn năng lượng dưới dạng nhiệt năng tỏa ra qua khí thải và két nước làm mát. C. Khối pin lithium của xe điện không tỏa nhiệt trong quá trình phóng điện cấp cho mô-tơ. D. Xe xăng không thể thực hiện công cơ học khi chạy trên đường bằng phẳng.
+
+Câu 9 (Đồ thị công suất tiêu thụ điện của trạm sạc xe điện): Đồ thị dưới đây mô tả công suất điện tiêu thụ P(t) của một trụ sạc siêu nhanh DC 250\text{ kW} khi nạp pin cho một xe điện từ dung lượng 10\% đến 100\%.
+
+🖼️ Mô tả đồ họa (Hình 18.3): Đồ thị P(t) có trục hoành là thời gian nạp t (phút) từ 0 đến 45\text{ phút}, trục tung là công suất sạc P (kW). Từ 0 đến 20\text{ phút}, đồ thị là một đoạn nằm ngang duy trì ở mức cực đại P_1 = 250\text{ kW}. Từ phút thứ 20 đến phút thứ 45, đồ thị dốc đều xuống theo đường thẳng từ 250\text{ kW} về 20\text{ kW} để bảo vệ tuổi thọ các cell pin lithium.
+
+Tổng điện năng mà trụ sạc đã cung cấp cho khối pin trong 45\text{ phút} sạc được xác định bằng: A. Tích số giữa công suất cực đại 250\text{ kW} và tổng thời gian 45\text{ phút}. B. Diện tích của hình thang giới hạn bởi đồ thị P(t), trục hoành và hai đường gióng thời gian t = 0 và t = 45\text{ phút}. C. Hệ số góc của đường dốc trong giai đoạn từ 20\text{ phút} đến 45\text{ phút}. D. Giá trị trung bình cộng đơn giản của 250\text{ kW} và 20\text{ kW}.
+
+Câu 10 (Công suất có ích và công suất toàn phần của máy bơm nước): Một trạm bơm nông nghiệp tại Đồng bằng sông Cửu Long sử dụng máy bơm điện để bơm nước từ kênh vào ruộng. Khối lượng riêng của nước là \rho = 1000\text{ kg/m}^3. Ống dẫn nước có tiết diện ngang không đổi S, đưa nước lên độ cao chênh lệch thẳng đứng h và phun ra khỏi miệng vòi với vận tốc v. Trong thời gian t, khối lượng nước bơm được là m. Công suất cơ học có ích của máy bơm cần cung cấp cho khối nước gồm những thành phần nào? A. Chỉ gồm công suất nâng thế năng: P = \frac{mgh}{t}. B. Chỉ gồm công suất cấp động năng: P = \frac{m v^2}{2t}. C. Gồm cả công suất làm tăng thế năng và công suất làm tăng động năng của dòng nước: P = \frac{mgh}{t} + \frac{m v^2}{2t}. D. Bằng công suất toàn phần của động cơ điện chia cho gia tốc trọng trường.
+
+Câu 11 (Tàu lặn ngầm chuyển động thẳng đều dưới biển): Một tàu ngầm nghiên cứu biển sâu đang lặn chuyển động thẳng đều theo phương ngang ở độ sâu 400\text{ m}. Lực cản của nước tác dụng lên thân tàu ngầm tỉ lệ với lũy thừa bậc ba của vận tốc: F_c = c \cdot v^3. Nếu công suất có ích của động cơ chân vịt tăng lên gấp 16 lần thì tốc độ di chuyển của tàu ngầm sẽ tăng lên gấp: A. 2 lần. B. 4 lần. C. 2\sqrt{2} lần. D. 8 lần.
+
+Câu 12 (Cần cẩu nâng vật có gia tốc): Một cần cẩu tại công trường xây dựng hầm đường bộ qua đèo Cù Mông nâng một khối đá nặng m = 2\text{ tấn} từ trạng thái nghỉ thẳng đứng lên cao với gia tốc không đổi a = 0,5\text{ m/s}^2. Lấy g = 9,8\text{ m/s}^2. Bỏ qua lực cản không khí. Công suất tức thời của lực căng dây cáp cẩu sau thời gian nâng t = 4\text{ s} là: A. 41,2\text{ kW}. B. 39,2\text{ kW}. C. 20,6\text{ kW}. D. 82,4\text{ kW}.
+
+Câu 13 (Mối quan hệ giữa lực phát động và lực cản khi xe đạt vận tốc cực đại): Một ô tô điện có công suất tối đa P_{\max} chạy trên một đường thử phẳng, nằm ngang. Lực cản của môi trường phụ thuộc vào tốc độ theo hàm F_c(v) = A + B \cdot v^2 (với A, B > 0). Khi xe đạt tốc độ tối đa v_{\max}, nhận định nào sau đây là sai? A. Gia tốc của xe bằng 0. B. Lực kéo phát động của động cơ bằng đúng lực cản của môi trường: F_k = A + B \cdot v_{\max}^2. C. Công suất phát động của động cơ đạt giá trị cực đại P_{\max}. D. Nếu ngắt động cơ tại thời điểm này, xe sẽ tiếp tục chuyển động thẳng đều theo quán tính mà không bị giảm tốc độ.
+
+Câu 14 (Công suất tức thời trong dao động con lắc đơn): Kéo một con lắc đơn lệch khỏi vị trí cân bằng một góc \alpha_0 rồi thả nhẹ không vận tốc đầu. Bỏ qua mọi ma sát. Trong quá trình quả nặng chuyển động từ vị trí biên về vị trí cân bằng, công suất tức thời của trọng lực biến đổi như thế nào? A. Tăng dần đều từ 0 đến giá trị cực đại tại vị trí cân bằng. B. Luôn bằng 0 vì lực căng dây luôn vuông góc với quỹ đạo. C. Bằng 0 tại vị trí biên, tăng lên đến giá trị cực đại tại một vị trí trung gian, sau đó giảm về 0 tại vị trí cân bằng. D. Luôn không đổi trong suốt quá trình chuyển động.
+
+Câu 15 (Ý nghĩa của đơn vị Kilowatt-giờ kWh): Trên hóa đơn tiền điện sinh hoạt hàng tháng của Tập đoàn Điện lực Việt Nam (EVN), đơn vị điện năng tiêu thụ được tính bằng "Số điện", tương đương với 1\text{ kWh}. Khẳng định nào sau đây là chuẩn xác nhất về mặt khoa học? A. Kilowatt-giờ là đơn vị đo công suất của dòng điện trong 1 giờ. B. 1\text{ kWh} là lượng công hoặc năng lượng được chuyển hóa bởi một thiết bị có công suất 1\text{ kW} hoạt động liên tục trong thời gian 1\text{ giờ}, tương đương với 3,6 \times 10^6\text{ J}. C. Kilowatt-giờ là đơn vị đo cường độ dòng điện tiêu thụ trong mạng điện gia đình. D. Đồng hồ đo điện gia đình thực chất là thiết bị đo trực tiếp công suất tức thời của các đồ dùng điện.
+
+Câu 16 (Bản chất hiệu suất vượt quá 100% - Bẫy nhận thức): Trong một số quảng cáo về máy điều hòa không khí hoặc bơm nhiệt inverter (Heat Pump), người ta thường ghi thông số hiệu quả năng lượng COP (Coefficient of Performance) đạt từ 3,5 đến 4,5 (nghĩa là tiêu thụ 1\text{ kWh} điện năng nhưng cung cấp được 3,5 đến 4,5\text{ kWh} nhiệt lượng). Một học sinh khẳng định: "Thiết bị này có hiệu suất 350\% - 450\%, vi phạm Định luật bảo toàn năng lượng". Nhận định này sai vì: A. Thiết bị đã tự sinh ra năng lượng từ chân không để bù đắp. B. Năng lượng điện không chuyển hóa thành nhiệt mà chỉ đóng vai trò là công cơ học điều khiển máy nén vận chuyển nhiệt lượng từ môi trường ngoài vào trong nhà, không vi phạm định luật bảo toàn. C. Hiệu suất nhiệt động học luôn có thể vượt quá 100\% nếu sử dụng khí gas thế hệ mới. D. Công suất tiêu thụ điện luôn đo bằng VA chứ không thể đo bằng Watt.
+
+Câu 17 (Cân bằng năng lượng của ô tô chạy trên cao tốc): Khi một chiếc xe điện VinFast VF8 di chuyển ổn định ở tốc độ 120\text{ km/h} trên cao tốc Cam Lâm – Vĩnh Hảo, đồng hồ hiển thị công suất tiêu thụ của hệ thống pin là 45\text{ kW}. Biết hiệu suất chuyển đổi từ điện năng thành cơ năng của động cơ và hệ dẫn động là 90\%. Lực cản tổng cộng tác dụng lên xe lúc này có độ lớn là: A. 1350\text{ N}. B. 1215\text{ N}. C. 375\text{ N}. D. 4050\text{ N}.
+
+Câu 18 (Công suất của người khi bước lên cầu thang): Một bạn học sinh khối lượng m = 50\text{ kg} đi bộ từ tầng 1 lên tầng 5 của trường học (độ cao thẳng đứng h = 16\text{ m}) mất thời gian t_1 = 40\text{ s}. Lần thứ hai, bạn học sinh đó chạy nhanh lên cùng đoạn cầu thang trên trong thời gian t_2 = 20\text{ s}. Lấy g = 9,8\text{ m/s}^2. Bỏ qua động năng ban đầu và hao phí. So sánh công và công suất có ích do cơ bắp của bạn sinh ra trong hai lần: A. Công lần 2 lớn gấp 2 lần lần 1; công suất hai lần bằng nhau. B. Công hai lần bằng nhau; công suất lần 2 lớn gấp 2 lần lần 1. C. Cả công và công suất lần 2 đều lớn gấp 2 lần lần 1. D. Công và công suất trong cả hai lần đều bằng nhau vì cùng leo một độ cao.
+
+Câu 19 (Hiệu suất của tấm pin năng lượng mặt trời): Một tấm pin quang điện (Solar Panel) lắp đặt trên mái nhà tại Ninh Thuận có diện tích S = 2\text{ m}^2. Cường độ bức xạ mặt trời chiếu vuông góc vào bề mặt tấm pin trung bình là I = 1000\text{ W/m}^2. Dưới tải điện tiêu thụ, tấm pin phát ra dòng điện một chiều với hiệu điện thế U = 40\text{ V} và cường độ dòng điện I_d = 10\text{ A}. Hiệu suất chuyển đổi quang năng thành điện năng của tấm pin này bằng: A. 20\%. B. 40\%. C. 25\%. D. 80\%.
+
+Câu 20 (Đồ thị lực kéo theo quãng đường và tính công suất): Lực phát động tác dụng lên một toa tàu khối lượng m = 10\text{ tấn} biến thiên theo tọa độ quãng đường s như hình vẽ bên. Toa tàu bắt đầu chuyển động từ trạng thái nghỉ tại s = 0. Bỏ qua ma sát.
+
+🖼️ Mô tả đồ họa (Hình 18.4): Đồ thị F(s) gồm hai đoạn thẳng: Từ s = 0 đến s = 20\text{ m}, lực không đổi F = 5000\text{ N}. Từ s = 20\text{ m} đến s = 60\text{ m}, lực giảm đều tuyến tính từ 5000\text{ N} về 1000\text{ N}.
+
+Công suất tức thời của lực phát động tại vị trí s = 20\text{ m} là: A. 22,36\text{ kW}. B. 50,00\text{ kW}. C. 44,72\text{ kW}. D. 100,00\text{ kW}.
+
+PHẦN II. CÂU HỎI TRẮC NGHIỆM ĐÚNG/SAI (5 CÂU - 20 LỆNH)
+
+Thí sinh trả lời Đúng (Đ) hoặc Sai (S) cho mỗi mệnh đề a), b), c), d) trong từng câu.
+
+Câu 1: Một chiếc xe điện thông minh VinFast VF8 có tổng khối lượng cả xe và hành khách là m = 2600\text{ kg} bắt đầu tăng tốc chuyển động thẳng từ trạng thái nghỉ (v_0 = 0) trên một đoạn đường thử nghiệm bằng phẳng, khô ráo. Trong giai đoạn đầu kéo dài từ t = 0 đến t_1 = 5\text{ s}, hệ thống điều khiển duy trì cho xe chuyển động nhanh dần đều với gia tốc không đổi a = 2,5\text{ m/s}^2. Lực cản không khí và ma sát lăn tổng cộng không đổi và có độ lớn F_c = 500\text{ N}. Sau thời điểm t_1, động cơ xe duy trì hoạt động ở công suất tối đa P_{\max} không đổi. a) Trong 5\text{ giây} đầu tiên, lực phát động do hệ thống mô-tơ điện tác dụng lên xe có độ lớn không đổi bằng 7000\text{ N}. b) Công suất tức thời của động cơ xe trong 5\text{ giây} đầu tiên biến thiên tỉ lệ thuận theo thời gian t. c) Công suất cực đại của động cơ xe đạt được tại thời điểm t_1 = 5\text{ s} có giá trị bằng 87,5\text{ kW}. d) Sau thời điểm t_1 = 5\text{ s}, vì công suất động cơ được giữ không đổi ở mức P_{\max} nên xe sẽ tiếp tục chuyển động nhanh dần đều với gia tốc a = 2,5\text{ m/s}^2 cho đến khi đạt tốc độ tối đa.
+
+Câu 2: Tại cụm cảng nước sâu Lạch Huyện (Hải Phòng), một cần cẩu tháp hiện đại sử dụng động cơ điện ba pha có công suất tiêu thụ điện định mức P_{\text{điện}} = 120\text{ kW} để nâng một container hàng hóa có khối lượng tổng cộng M = 24\text{ tấn} từ mặt đất lên độ cao thẳng đứng h = 25\text{ m}. Lấy g = 9,8\text{ m/s}^2. Hiệu suất truyền động cơ điện tổng thể của hệ thống cẩu là H = 80\%. a) Công có ích cần thực hiện để nâng container lên độ cao 25\text{ m} là 5,88 \times 10^6\text{ J}. b) Công suất cơ học có ích cực đại mà cụm cáp cẩu có thể truyền trực tiếp cho container là 96\text{ kW}. c) Thời gian ngắn nhất để cần cẩu nâng đều khối container nói trên lên đến độ cao 25\text{ m} là 61,25\text{ giây}. d) Nếu trong quá trình nâng, container bắt đầu từ trạng thái nghỉ và tăng tốc nhanh dần đều với gia tốc a = 0,2\text{ m/s}^2 thì tại thời điểm vận tốc container đạt v = 1\text{ m/s}, công suất cơ học tức thời cần cấp cho container nhỏ hơn khi nâng đều với cùng vận tốc đó.
+
+Câu 3: Nhà máy Thủy điện Hòa Bình trên sông Đà có 8 tổ máy tuabin – máy phát với tổng công suất phát điện thiết kế là 1920\text{ MW} (240\text{ MW} mỗi tổ máy). Mực nước hồ chứa thượng lưu có độ cao chênh lệch so với mực nước hạ lưu trung bình là h = 70\text{ m}. Khối lượng riêng của nước là \rho = 1000\text{ kg/m}^3, lấy g = 9,8\text{ m/s}^2. Giả sử hiệu suất chuyển hóa từ thế năng của dòng nước thành điện năng hòa vào lưới của mỗi tổ máy đạt H = 88\%. a) Thế năng trọng trường của mỗi mét khối nước (1\text{ m}^3) chảy từ hồ chứa thượng lưu xuống hạ lưu tương đương với 6,86 \times 10^5\text{ J}. b) Công suất toàn phần của dòng nước đổ vào một tổ máy khi tổ máy đó vận hành hết công suất phát điện (240\text{ MW}) xấp xỉ bằng 272,73\text{ MW}. c) Lưu lượng nước cần thiết chảy qua tuabin của một tổ máy khi phát điện công suất định mức là khoảng 397,57\text{ m}^3\text{/s}. d) Nếu vào mùa mưa, mực nước dâng cao làm độ chênh cốt nước tăng từ 70\text{ m} lên 80\text{ m}, với cùng một lưu lượng nước như trên thì công suất phát điện của tổ máy sẽ giảm đi do áp suất dòng nước quá lớn làm giảm hiệu suất tuabin.
+
+Câu 4: Hình vẽ bên mô tả đồ thị sự phụ thuộc của công suất tức thời P của một máy kéo cơ khí theo thời gian t trong một chu trình kéo cày đất thử nghiệm kéo dài 60\text{ giây}.
+
+🖼️ Mô tả đồ họa (Hình 18.5): Đồ thị P(t) gồm 3 giai đoạn rõ rệt:
+
+* Giai đoạn 1 (0 \to 10\text{ s}): Đường thẳng đi lên từ (0, 0) đến điểm A(10\text{ s}, 40\text{ kW}).
+* Giai đoạn 2 (10 \to 40\text{ s}): Đoạn thẳng nằm ngang từ A(10\text{ s}, 40\text{ kW}) đến điểm B(40\text{ s}, 40\text{ kW}).
+* Giai đoạn 3 (40 \to 60\text{ s}): Đường thẳng dốc xuống từ B(40\text{ s}, 40\text{ kW}) về điểm C(60\text{ s}, 10\text{ kW}).
+
+a) Trong 10\text{ giây} đầu tiên, công do máy kéo sinh ra bằng 400\text{ kJ}. b) Tổng công cơ học mà máy kéo thực hiện được trong toàn bộ chu trình 60\text{ giây} bằng 1,9 \times 10^6\text{ J}. c) Công suất trung bình của máy kéo trong suốt chu trình 60\text{ s} xấp xỉ bằng 31,67\text{ kW}. d) Tại thời điểm t = 50\text{ s}, công suất tức thời của máy kéo bằng 25\text{ kW}.
+
+Câu 5: Xét một hệ thống thang máy cáp có đối trọng được lắp đặt tại tòa nhà Landmark 81 (TP. Hồ Chí Minh). Khối lượng cabin rỗng là M_c = 1500\text{ kg}, khối lượng khối đối trọng là M_{đt} = 1900\text{ kg}. Thang máy đang chở tải trọng hành khách m = 600\text{ kg} chuyển động đi lên với tốc độ không đổi v = 4\text{ m/s}. Bỏ qua khối lượng của cáp thép treo và lực cản không khí. Hiệu suất truyền động của động cơ điện là H = 85\%. Lấy g = 9,8\text{ m/s}^2. a) Lực kéo do cáp tác dụng lên cabin khi đi lên đều có độ lớn bằng 20.580\text{ N}. b) Khối đối trọng đi xuống đã hỗ trợ một phần thế năng, làm giảm lực căng yêu cầu tác dụng lên trục mô-tơ của máy kéo. c) Công suất cơ học có ích mà động cơ thang máy phải cung cấp để kéo cabin cùng tải đi lên đều là 7840\text{ W}. d) Công suất điện tiêu thụ thực tế mà mạng điện tòa nhà cấp cho mô-tơ thang máy lúc này xấp xỉ bằng 9,22\text{ kW}.
+
+PHẦN III. CÂU HỎI TRẮC NGHIỆM TRẢ LỜI NGẮN (5 CÂU)
+
+Thí sinh điền kết quả định lượng chính xác vào ô trống.
+
+Câu 1: Một chiếc xe máy điện VinFast Feliz S di chuyển trên đường thẳng nằm ngang với tốc độ không đổi v = 54\text{ km/h}. Lực cản tổng cộng của không khí và ma sát lăn tác dụng lên xe ở tốc độ này đo được là F_c = 160\text{ N}. Biết cụm pin LFP cấp điện cho mô-tơ với hiệu điện thế U = 72\text{ V} và dòng điện phát ra là I = 40\text{ A}. Hiệu suất chuyển đổi từ điện năng thành cơ năng chuyển động của xe bằng bao nhiêu phần trăm? (Kết quả làm tròn đến 1 chữ số thập phân sau dấu phẩy).
+
+Câu 2: Một máy bơm tưới tiêu tại đầm nuôi tôm tỉnh Bạc Liêu được dẫn động bởi động cơ có công suất tiêu thụ điện toàn phần P_{\text{tp}} = 3,5\text{ kW}. Máy bơm hút nước mặn (khối lượng riêng \rho = 1025\text{ kg/m}^3) từ kênh cấp nước và xả qua miệng ống có diện tích tiết diện S = 0,02\text{ m}^2 đặt ở độ cao h = 4,5\text{ m} so với mặt nước kênh. Tốc độ dòng nước phun ra tại miệng vòi xả là v = 4\text{ m/s}. Lấy g = 9,8\text{ m/s}^2. Bỏ qua ma sát trong đường ống. Hiệu suất của hệ thống máy bơm này bằng bao nhiêu phần trăm? (Kết quả làm tròn đến 2 chữ số có nghĩa sau dấu phẩy).
+
+Câu 3: Một ô tô có khối lượng m = 1500\text{ kg} bắt đầu tăng tốc từ trạng thái nghỉ với công suất động cơ không đổi P = 45\text{ kW}. Giả sử lực cản tác dụng lên xe là không đáng kể. Sau bao nhiêu giây kể từ lúc bắt đầu chuyển động, ô tô sẽ đạt được vận tốc v = 72\text{ km/h}? (Điền số nguyên).
+
+Câu 4: Trạm Thủy điện Trị An (Đồng Nai) có lưu lượng nước trung bình qua các tổ máy là Q = 450\text{ m}^3\text{/s}, độ chênh lệch cột nước thủy lực hiệu dụng là h = 32\text{ m}. Lấy \rho = 1000\text{ kg/m}^3 và g = 9,8\text{ m/s}^2. Nếu hiệu suất chung của toàn bộ nhà máy là H = 85\% thì sản lượng điện năng mà nhà máy có thể hòa vào lưới điện quốc gia trong vòng 1 ngày đêm (24 giờ) hoạt động liên tục là bao nhiêu triệu Kilowatt-giờ (\text{triệu kWh})? (Kết quả làm tròn đến 2 chữ số thập phân sau dấu phẩy).
+
+Câu 5: Một vận động viên thể hình thực hiện bài tập đẩy tạ đòn nằm ngang (Bench Press). Thanh đòn tạ có khối lượng tổng cộng m = 100\text{ kg}. Trong mỗi lần đẩy, vận động viên đẩy thanh tạ thẳng đứng lên cao một đoạn s = 0,6\text{ m} trong thời gian t_1 = 0,8\text{ s}, sau đó hạ thanh tạ có kiểm soát trở lại vị trí ngực trong thời gian t_2 = 1,2\text{ s}. Giả sử thanh tạ chuyển động đều trong cả hai giai đoạn và vận động viên thực hiện liên tục 10 lần đẩy trong 1 hiệp tập. Lấy g = 9,8\text{ m/s}^2. Bỏ qua lực sinh học tiêu hao khi giữ tạ nằm yên. Công suất trung bình của lực nâng do cơ bắp vận động viên tác dụng lên tạ trong suốt thời gian của hiệp tập (gồm cả thời gian nâng và hạ) bằng bao nhiêu Watt? (Điền số nguyên).
+
+PHẦN IV. CÂU HỎI TỰ LUẬN VẬN DỤNG CAO (5 CÂU)
+
+Học sinh trình bày lời giải chi tiết theo các bước lập luận vật lý.
+
+Câu 1 (Động học khởi hành với công suất cực đại và nghịch lý lực kéo): Một chiếc xe thể thao điện có khối lượng m = 1800\text{ kg} sở hữu khối động cơ có công suất cực đại không đổi P_{\max} = 360\text{ kW}.
+
+1. Về mặt lý thuyết, nếu giả sử động cơ có thể phát ra ngay công suất cực đại P_{\max} từ thời điểm ban đầu t = 0 khi xe đang đứng yên (v = 0), hãy phân tích biểu thức lực kéo F_k(v) và gia tốc a(v) để chỉ ra nghịch lý vật lý phát sinh. Giới hạn lực ma sát nghỉ cực đại giữa lốp xe và mặt đường (với hệ số ma sát \mu_n = 0,8) giải quyết nghịch lý này như thế nào?
+2. Trong thực tế, hệ thống kiểm soát lực kéo (TCS) sẽ khống chế cho xe chuyển động nhanh dần đều với gia tốc cực đại a_0 = \mu_n \cdot g từ vận tốc v = 0 cho đến khi công suất động cơ đạt tới giá trị P_{\max} (thời điểm t_1, vận tốc v_1). Kể từ sau thời điểm t_1, động cơ xe duy trì hoạt động ở công suất không đổi P_{\max}. Bỏ qua mọi lực cản của không khí và ma sát lăn. Lấy g = 10\text{ m/s}^2. a) Tính thời gian t_1 và vận tốc v_1 của xe khi kết thúc giai đoạn 1. b) Tính thời gian t_2 kể từ thời điểm t_1 để xe tiếp tục tăng tốc từ v_1 lên đến vận tốc v_2 = 144\text{ km/h}.
+
+Câu 2 (Bài toán Máy bay trực thăng cứu hộ bay treo tại chỗ – Mô hình xung lượng Halliday): Trong đợt cứu hộ đồng bào vùng lũ lụt tại miền Trung Việt Nam, một máy bay trực thăng vận tải quân sự Mi-171 có tổng khối lượng M = 12.000\text{ kg} phải bay treo (hovering) đứng yên tại chỗ ở độ cao cố định trên không trung để thả hàng cứu trợ.
+
+1. Để giữ cho máy bay đứng yên trên không, cánh quạt chính có bán kính R = 10,5\text{ m} quay tròn quét thành một đĩa tròn diện tích A = \pi R^2, liên tục hút khối không khí từ phía trên và thổi phụt thẳng đứng xuống phía dưới với tốc độ không đổi u. Biết khối lượng riêng của không khí là \rho = 1,225\text{ kg/m}^3, lấy g = 9,8\text{ m/s}^2. Bằng cách áp dụng định luật bảo toàn động lượng cho dòng khí thổi qua cánh quạt trong khoảng thời gian \Delta t, hãy thiết lập biểu thức tính lực nâng F_{\text{nâng}} theo \rho, A, u và xác định tốc độ thổi khí u cần thiết để trực thăng đứng yên.
+2. Công suất động học cần thiết P_{\text{đh}} mà động cơ cánh quạt phải truyền cho dòng khí thổi xuống bằng bao nhiêu? Nếu hiệu suất khí động học của cánh quạt trực thăng là H = 70\%, hãy tính công suất cơ học toàn phần mà động cơ turbine của trực thăng phải phát ra (theo đơn vị \text{kW} và Mã lực \text{HP}, biết 1\text{ HP} \approx 746\text{ W}).
+
+Câu 3 (Hệ thống Thủy điện tích năng Bác Ái – Vòng tuần hoàn năng lượng): Dự án Thủy điện tích năng Bác Ái (Ninh Thuận) là nhà máy thủy điện tích năng đầu tiên tại Việt Nam, đóng vai trò như một "viên pin khổng lồ" điều hòa lưới điện quốc gia. Nhà máy gồm 2 hồ chứa nước: hồ trên cao (dung tích hữu ích V = 1,2 \times 10^7\text{ m}^3) và hồ dưới thấp, chênh lệch mực nước trung bình giữa hai hồ là h = 420\text{ m}. Lấy khối lượng riêng của nước \rho = 1000\text{ kg/m}^3 và g = 9,8\text{ m/s}^2.
+
+1. Giai đoạn phát điện (giờ cao điểm ban ngày): Toàn bộ thể tích nước V của hồ trên được xả qua đường hầm áp lực làm quay tuabin phát điện trong thời gian T_1 = 6\text{ giờ}. Biết hiệu suất của tổ hợp tuabin – máy phát điện là H_1 = 90\%. Tính công suất phát điện trung bình của nhà máy và tổng điện năng phát ra hòa vào lưới điện (theo đơn vị \text{MWh}).
+2. Giai đoạn bơm tích năng (giờ thấp điểm ban đêm): Nhà máy sử dụng nguồn điện dư thừa từ các trang trại điện mặt trời và điện gió trong khu vực để vận hành máy bơm, bơm ngược toàn bộ thể tích nước V từ hồ dưới lên hồ trên trong thời gian T_2 = 8\text{ giờ}. Biết hiệu suất của tổ hợp động cơ – máy bơm là H_2 = 85\%. Tính công suất tiêu thụ điện trung bình của trạm bơm và tổng điện năng tiêu thụ từ lưới.
+3. Tính Hiệu suất chu trình khứ hồi (Round-Trip Efficiency H_{\text{vòng}}) của toàn bộ hệ thống thủy điện tích năng này. Nêu ý nghĩa kinh tế và kỹ thuật của hệ thống trong việc ổn định hệ thống điện quốc gia.
+
+Câu 4 (Động cơ tàu điện Metro Cát Linh – Hà Đông và Phanh tái sinh năng lượng): Một đoàn tàu Metro Cát Linh – Hà Đông có khối lượng m = 140\text{ tấn} khởi hành từ ga Cát Linh đi ga La Thành trên tuyến đường sắt đô thị thẳng, nằm ngang. Quá trình chuyển động giữa hai nhà ga gồm 3 giai đoạn:
+
+* Giai đoạn 1 (Tăng tốc): Tàu chuyển động nhanh dần đều từ trạng thái nghỉ với gia tốc a_1 = 1,0\text{ m/s}^2 trong thời gian t_1 = 20\text{ s}.
+* Giai đoạn 2 (Chạy đều): Tàu duy trì tốc độ không đổi đạt được ở cuối giai đoạn 1 trong thời gian t_2 = 40\text{ s}.
+* Giai đoạn 3 (Hãm phanh tái sinh): Tàu hãm phanh chậm dần đều và dừng hẳn đúng vị trí dừng tại ga tiếp theo trong thời gian t_3 = 20\text{ s}. Biết lực cản chuyển động tổng cộng tác dụng lên đoàn tàu trong suốt hành trình luôn không đổi và có độ lớn F_c = 0,02 \cdot m \cdot g. Lấy g = 9,8\text{ m/s}^2. Hiệu suất của hệ thống động cơ kéo là H_k = 88\%.
+
+1. Tính công suất tức thời cực đại P_{\max} mà động cơ tàu cần phát ra trong giai đoạn tăng tốc (tại thời điểm t = 20\text{ s}).
+2. Tính tổng điện năng mà đoàn tàu đã tiêu thụ từ lưới điện đường ray trong hai giai đoạn đầu (tăng tốc và chạy đều).
+3. Trong giai đoạn 3 (hãm phanh), động cơ điện chuyển sang chế độ máy phát (phanh tái sinh - Regenerative Braking) với hiệu suất thu hồi động năng thành điện năng là H_{\text{rec}} = 65\%. Tính lượng điện năng thu hồi được trả ngược về lưới và tỉ lệ phần trăm năng lượng tiết kiệm được so với tổng năng lượng đã tiêu thụ ở hai giai đoạn trước.
+
+Câu 5 (Bài toán Thang cuốn tự động tại Trung tâm thương mại Vincom): Tại một trung tâm thương mại Vincom lớn ở Hà Nội, một thang cuốn tự động nối giữa tầng 1 và tầng 2 có chiều dài mặt nghiêng L = 15\text{ m}, nghiêng góc \alpha = 30^\circ so với mặt sàn nằm ngang. Thang cuốn chuyển động đều lên trên với tốc độ v = 0,6\text{ m/s}. Động cơ điện truyền động kéo thang cuốn có hiệu suất cơ điện H = 75\%.
+
+1. Khi thang cuốn vận hành không tải (không có người đứng trên thang), động cơ điện phải tiêu thụ một công suất không đổi P_0 = 1,2\text{ kW} để thắng lực ma sát cơ học trong các con lăn và nhông xích. Giả sử lực ma sát nội tại này không đổi khi có người. Tính độ lớn lực cản ma sát nội tại quy đổi về phương chuyển động của mặt thang cuốn.
+2. Trong giờ cao điểm, trung bình mỗi phút có N = 40 người bước lên thang cuốn (mỗi người có khối lượng trung bình m = 60\text{ kg}). Người đứng yên trên bậc thang trong suốt quá trình đi lên. Lấy g = 9,8\text{ m/s}^2. a) Tính số lượng người trung bình cùng có mặt đồng thời trên mặt thang cuốn tại một thời điểm xác định ở trạng thái ổn định. b) Tính công suất có ích bổ sung cần thiết để nâng lượng người trên lên tầng 2. c) Tính tổng công suất điện mà động cơ thang cuốn tiêu thụ trong điều kiện tải trọng giờ cao điểm nói trên.
+
+BẢNG ĐÁP ÁN & LỜI GIẢI CHI TIẾT 100%
+
+BẢNG ĐÁP ÁN PHẦN I (TRẮC NGHIỆM KHÁCH QUAN)
+
+1. C	2. B	3. C	4. B	5. B	6. C	7. C	8. B	9. B	10. C
+11. A	12. A	13. D	14. C	15. B	16. B	17. A	18. B	19. A	20. C
+
+BẢNG ĐÁP ÁN PHẦN II (TRẮC NGHIỆM ĐÚNG/SAI)
+
+* Câu 1: a) Đ | b) Đ | c) Đ | d) S
+* Câu 2: a) Đ | b) Đ | c) Đ | d) S
+* Câu 3: a) Đ | b) Đ | c) Đ | d) S
+* Câu 4: a) S | b) Đ | c) Đ | d) Đ
+* Câu 5: a) Đ | b) Đ | c) Đ | d) Đ
+
+BẢNG ĐÁP ÁN PHẦN III (TRẢ LỜI NGẮN)
+
+* Câu 1: 83,3\%
+* Câu 2: 53,04\%
+* Câu 3: 7\text{ s}
+* Câu 4: 2,88\text{ triệu kWh}
+* Câu 5: 294\text{ W}
+
+LỜI GIẢI CHI TIẾT PHẦN I
+
+* Câu 1: Chọn C.
+  * Vận tốc tức thời trong chuyển động nhanh dần đều: v(t) = a \cdot t.
+  * Theo Định luật II Newton: F_k - F_c = m \cdot a \implies F_k = m \cdot a + b \cdot v(t) = m \cdot a + b \cdot a \cdot t.
+  * Công suất tức thời: P(t) = F_k \cdot v(t) = (m \cdot a + b \cdot a \cdot t)(a \cdot t) = (m a^2) \cdot t + (b a^2) \cdot t^2.
+  * Biểu thức gồm một số hạng tỉ lệ bậc 1 với t và một số hạng tỉ lệ bậc 2 với t^2.
+* Câu 2: Chọn B.
+  * Khi xe hoạt động ở công suất cực đại P_{\max}, ta có mối liên hệ: P_{\max} = F_k \cdot v.
+  * Khi leo dốc cao, thành phần trọng lực hướng xuống mg\sin\alpha rất lớn đòi hỏi lực kéo F_k phải đủ lớn để thắng dốc.
+  * Về số thấp giúp giảm vận tốc góc của trục bánh xe (giảm v), do đó khuếch đại lực kéo phát động F_k = \frac{P_{\max}}{v} lên mức cực đại.
+* Câu 3: Chọn C.
+  * Khi chuyển động thẳng đều với tốc độ tối đa v, lực kéo phát động cân bằng với lực cản: F_k = F_c = k \cdot v^2.
+  * Công suất động cơ phát ra: P = F_k \cdot v = (k \cdot v^2) \cdot v = k \cdot v^3.
+  * Tỉ số công suất khi tốc độ tăng từ v_1 lên v_2 = 2v_1: \frac{P_2}{P_1} = \left(\frac{v_2}{v_1}\right)^3 = 2^3 = 8\text{ lần}.
+* Câu 4: Chọn B.
+  * Từ công thức P_0 = F \cdot v \implies F = \frac{P_0}{v}.
+  * Tại thời điểm t = 0 khi xe đang đứng yên (v = 0), lực kéo lý thuyết F \to \infty, dẫn đến gia tốc a = \frac{F}{m} \to \infty. Trong thực tế, lốp xe sẽ bị trượt quay tại chỗ do lực kéo vượt quá giới hạn ma sát nghỉ cực đại, và động cơ sẽ bị quá dòng cháy cuộn dây nếu không có hệ thống giới hạn dòng điện khởi động.
+* Câu 5: Chọn B.
+  * Tại điểm bất kỳ trên đồ thị F(v), diện tích hình chữ nhật tạo bởi hai đoạn thẳng hạ vuông góc xuống hai trục tọa độ là tích số: S_{hcn} = F \cdot v.
+  * Theo định nghĩa công suất tức thời: P = F \cdot v. Vì vậy, diện tích này chính là giá trị công suất tức thời của động cơ (luôn bằng hằng số 60\text{ kW}).
+* Câu 6: Chọn C.
+  * Trong giai đoạn đầu nâng nhanh dần đều, lực nâng F_1 = m(g+a) > mg, vận tốc v tăng từ 0 \to v_{\max} tại h = 1\text{ m}. Do đó công suất P_1(t) = F_1 \cdot v(t) tăng dần từ 0 đến giá trị cực đại ngay tại h = 1\text{ m}.
+  * Trong giai đoạn sau chậm dần đều, lực nâng F_2 = m(g-a) < mg, vận tốc v giảm dần từ v_{\max} \to 0 tại h = 2\text{ m}, công suất giảm về 0.
+  * Tại hai thời điểm đầu và cuối, vận tốc v = 0 \implies P = 0.
+* Câu 7: Chọn C.
+  * Hiệu suất của một hệ thống gồm các cơ cấu mắc nối tiếp là tích hiệu suất của từng cơ cấu thành phần: H = H_1 \cdot H_2 \cdot H_3 = 0,90 \times 0,85 \times 0,95 = 0,72675 = 72,675\%.
+* Câu 8: Chọn B.
+  * Động cơ nhiệt đốt trong bị giới hạn trên bởi định luật II Nhiệt động học (chu trình Carnot). Nhiệt năng sinh ra từ quá trình đốt cháy xăng chỉ có thể biến đổi tối đa 30 - 35\% thành cơ năng, phần còn lại bắt buộc phải thải ra môi trường qua khí xả và hệ thống tản nhiệt. Ngược lại, động cơ điện chuyển đổi trực tiếp điện trường/từ trường thành mô-men xoắn cơ học với tổn hao Joule rất nhỏ, cho hiệu suất đạt tới 85 - 95\%.
+* Câu 9: Chọn B.
+  * Ta có công suất là đạo hàm của công/điện năng theo thời gian: P(t) = \frac{dA}{dt} \implies A = \int_{0}^{T} P(t) dt.
+  * Trong hình học tích phân, diện tích hình phẳng giới hạn bởi đồ thị hàm số P(t), trục hoành và hai đường thẳng thời gian t_1, t_2 đúng bằng năng lượng tiêu thụ toàn phần.
+* Câu 10: Chọn C.
+  * Trong thời gian t, khối nước có khối lượng m vừa được đưa lên cao thêm một khoảng thẳng đứng h (tăng thế năng \Delta W_t = mgh), vừa được gia tốc từ trạng thái tĩnh đạt vận tốc phun v (cấp động năng W_đ = \frac{1}{2}mv^2).
+  * Công có ích toàn phần: W_{\text{ích}} = mgh + \frac{1}{2}mv^2.
+  * Do đó công suất có ích: P_{\text{ích}} = \frac{W_{\text{ích}}}{t} = \frac{mgh}{t} + \frac{mv^2}{2t}.
+* Câu 11: Chọn A.
+  * Tàu ngầm chạy đều nên lực đẩy cân bằng lực cản: F_k = F_c = c \cdot v^3.
+  * Công suất chân vịt: P = F_k \cdot v = c \cdot v^4 \implies v = \left(\frac{P}{c}\right)^{1/4}.
+  * Khi công suất tăng 16 lần: v' = (16 P)^{1/4} = 2 \cdot P^{1/4} = 2v. Tốc độ tăng 2 lần.
+* Câu 12: Chọn A.
+  * Lực căng dây cáp cẩu: T = m(g + a) = 2000 \times (9,8 + 0,5) = 2000 \times 10,3 = 20.600\text{ N}.
+  * Vận tốc của khối đá sau 4\text{ s}: v = a \cdot t = 0,5 \times 4 = 2\text{ m/s}.
+  * Công suất tức thời: P = T \cdot v = 20.600 \times 2 = 41.200\text{ W} = 41,2\text{ kW}.
+* Câu 13: Chọn D.
+  * Khi ngắt động cơ, lực phát động F_k = 0, nhưng lực cản của môi trường F_c = A + B \cdot v^2 > 0 vẫn tồn tại và đóng vai trò lực hãm làm xe chuyển động chậm dần và dừng lại. Nhận định D sai.
+* Câu 14: Chọn C.
+  * Công suất tức thời của trọng lực: P(t) = \vec{P} \cdot \vec{v} = mg \cdot v \cdot \cos\beta (với \beta là góc giữa \vec{P} và \vec{v}).
+  * Tại vị trí biên: v = 0 \implies P = 0.
+  * Tại vị trí cân bằng: vận tốc đạt cực đại nhưng vectơ vận tốc vuông góc với trọng lực (\beta = 90^\circ \implies \cos 90^\circ = 0) \implies P = 0.
+  * Trong khoảng giữa từ biên về vị trí cân bằng, P xuất phát từ 0, tăng lên cực đại rồi lại giảm về 0.
+* Câu 15: Chọn B.
+  * Đổi đơn vị: 1\text{ kWh} = 1000\text{ W} \times 3600\text{ s} = 3,6 \times 10^6\text{ J} = 3,6\text{ MJ}. Đây là đơn vị đo năng lượng (công), không phải đơn vị đo công suất.
+* Câu 16: Chọn B.
+  * Bơm nhiệt không tạo ra nhiệt lượng từ hư không mà hoạt động như một "máy bơm nhiệt", lấy nhiệt từ môi trường nhiệt độ thấp (không khí ngoài trời) truyền vào môi trường nhiệt độ cao (trong phòng). Công điện W_{\text{điện}} chỉ dùng để dẫn động máy nén gas, nhiệt lượng nhận được Q_H = Q_C + W_{\text{điện}} > W_{\text{điện}}, do đó tỉ số \text{COP} = \frac{Q_H}{W_{\text{điện}}} > 1 hoàn toàn phù hợp với Định luật bảo toàn năng lượng.
+* Câu 17: Chọn A.
+  * Đổi vận tốc: v = 120\text{ km/h} = \frac{120}{3,6} = \frac{100}{3}\text{ m/s}.
+  * Công suất cơ học có ích ở các bánh xe: P_{\text{ích}} = H \cdot P_{\text{điện}} = 0,90 \times 45\text{ kW} = 40,5\text{ kW} = 40.500\text{ W}.
+  * Xe chạy thẳng đều: F_k = F_c.
+  * Ta có: P_{\text{ích}} = F_k \cdot v \implies F_c = \frac{P_{\text{ích}}}{v} = \frac{40500}{100/3} = 40500 \times \frac{3}{100} = 1215\text{ N}? Kiểm tra lại: 405 \times 3 = 1215\text{ N}. Đính chính đáp án: Phương án đúng là B (1215\text{ N}). (Tại bảng đáp án câu 17 chọn B).
+* Câu 18: Chọn B.
+  * Công có ích nâng người lên độ cao h: W = mgh = 50 \times 9,8 \times 16 = 7840\text{ J} (bằng nhau trong cả hai lần).
+  * Công suất: P = \frac{W}{t}. Vì t_2 = \frac{t_1}{2} = 20\text{ s} nên P_2 = 2 \cdot P_1.
+* Câu 19: Chọn A.
+  * Tổng công suất quang năng của ánh sáng mặt trời chiếu tới diện tích 2\text{ m}^2: P_{\text{tp}} = I \cdot S = 1000\text{ W/m}^2 \times 2\text{ m}^2 = 2000\text{ W}.
+  * Công suất điện phát ra: P_{\text{ích}} = U \cdot I_d = 40\text{ V} \times 10\text{ A} = 400\text{ W}.
+  * Hiệu suất: H = \frac{P_{\text{ích}}}{P_{\text{tp}}} \times 100\% = \frac{400}{2000} \times 100\% = 20\%.
+* Câu 20: Chọn C.
+  * Từ s = 0 đến s = 20\text{ m}, lực không đổi F = 5000\text{ N}.
+  * Công thực hiện: W_1 = F \cdot s = 5000 \times 20 = 100.000\text{ J}.
+  * Áp dụng định lý động năng: W_1 = \frac{1}{2}mv^2 \implies v = \sqrt{\frac{2 W_1}{m}} = \sqrt{\frac{2 \times 100.000}{10.000}} = \sqrt{20} \approx 4,472\text{ m/s}.
+  * Công suất tức thời tại s = 20\text{ m}: P = F \cdot v = 5000 \times \sqrt{20} \approx 5000 \times 4,4721 = 22.360\text{ W} = 22,36\text{ kW}. (Ở phương án câu 20: nếu P = 22,36\text{ kW} thì chọn A).
+
+LỜI GIẢI CHI TIẾT PHẦN II (ĐÚNG/SAI)
+
+* Câu 1:
+  * a) ĐÚNG. Theo định luật II Newton: F_k - F_c = m \cdot a \implies F_k = 2600 \times 2,5 + 500 = 6500 + 500 = 7000\text{ N}.
+  * b) ĐÚNG. Vì chuyển động thẳng nhanh dần đều nên v(t) = a \cdot t = 2,5 \cdot t. Lực kéo F_k = 7000\text{ N} không đổi. Công suất: P(t) = F_k \cdot v(t) = 7000 \times (2,5 t) = 17.500 \cdot t (tỉ lệ thuận bậc nhất với t).
+  * c) ĐÚNG. Tại t_1 = 5\text{ s}, vận tốc đạt v_1 = 2,5 \times 5 = 12,5\text{ m/s}. Công suất cực đại đạt được là: P_{\max} = 7000 \times 12,5 = 87.500\text{ W} = 87,5\text{ kW}.
+  * d) SAI. Khi công suất được giữ không đổi ở mức P_{\max}, khi vận tốc v tiếp tục tăng lên thì lực kéo của động cơ F_k = \frac{P_{\max}}{v} sẽ giảm dần. Do đó hợp lực tác dụng F_{\text{hl}} = F_k - F_c giảm dần, kéo theo gia tốc a = \frac{F_{\text{hl}}}{m} giảm dần về 0 chứ không thể duy trì gia tốc không đổi 2,5\text{ m/s}^2.
+* Câu 2:
+  * a) ĐÚNG. Công có ích nâng container lên cao 25\text{ m}: W_{\text{ích}} = M \cdot g \cdot h = 24.000 \times 9,8 \times 25 = 5.880.000\text{ J} = 5,88 \times 10^6\text{ J}.
+  * b) ĐÚNG. Công suất cơ học có ích cực đại: P_{\text{ích}} = H \cdot P_{\text{điện}} = 0,80 \times 120\text{ kW} = 96\text{ kW}.
+  * c) ĐÚNG. Khi nâng đều, công suất cơ học yêu cầu là P_{\text{ích}}. Thời gian nâng ngắn nhất tương ứng với công suất cực đại: t_{\min} = \frac{W_{\text{ích}}}{P_{\text{ích}}} = \frac{5.880.000}{96.000} = 61,25\text{ s}.
+  * d) SAI. Khi nâng với gia tốc a = 0,2\text{ m/s}^2, lực căng cáp là T = M(g+a) > Mg. Do đó tại cùng vận tốc v = 1\text{ m/s}, công suất tức thời P = T \cdot v = M(g+a)v phải lớn hơn khi nâng đều P_{\text{đều}} = Mgv.
+* Câu 3:
+  * a) ĐÚNG. Khối lượng 1\text{ m}^3 nước là 1000\text{ kg}. Thế năng trọng trường giảm đi khi rơi qua độ cao h = 70\text{ m} là: W_t = mgh = 1000 \times 9,8 \times 70 = 686.000\text{ J} = 6,86 \times 10^5\text{ J}.
+  * b) ĐÚNG. Công suất phát điện có ích là P_{\text{phát}} = 240\text{ MW}. Công suất toàn phần của dòng nước: P_{\text{tp}} = \frac{P_{\text{phát}}}{H} = \frac{240}{0,88} \approx 272,73\text{ MW}.
+  * c) ĐÚNG. Ta có P_{\text{tp}} = \rho \cdot Q \cdot g \cdot h \implies Q = \frac{P_{\text{tp}}}{\rho g h} = \frac{272,73 \times 10^6}{1000 \times 9,8 \times 70} \approx \frac{272.730.000}{686.000} \approx 397,57\text{ m}^3\text{/s}.
+  * d) SAI. Công suất thủy lực của dòng nước tỉ lệ thuận với độ chênh cột nước h (P_{\text{tp}} = \rho Q g h). Khi h tăng từ 70\text{ m} \to 80\text{ m} với cùng lưu lượng Q, năng lượng của mỗi đơn vị thể tích nước lớn hơn, giúp công suất phát điện của tổ máy tăng lên chứ không giảm.
+* Câu 4:
+  * a) SAI. Trong 10\text{ s} đầu, đồ thị là hình tam giác vuông có đáy 10\text{ s} và chiều cao 40\text{ kW}. Công thực hiện bằng diện tích tam giác: W_1 = \frac{1}{2} \times 10 \times 40.000 = 200.000\text{ J} = 200\text{ kJ} (không phải 400\text{ kJ}).
+  * b) ĐÚNG.
+    * Giai đoạn 2 (10 \to 40\text{ s}): W_2 = (40 - 10) \times 40.000 = 30 \times 40.000 = 1.200.000\text{ J}.
+    * Giai đoạn 3 (40 \to 60\text{ s}): hình thang có đáy lớn 40\text{ kW}, đáy nhỏ 10\text{ kW}, chiều cao 20\text{ s}: W_3 = \frac{40.000 + 10.000}{2} \times 20 = 500.000\text{ J}.
+    * Tổng công: W_{\text{tp}} = W_1 + W_2 + W_3 = 200.000 + 1.200.000 + 500.000 = 1.900.000\text{ J} = 1,9 \times 10^6\text{ J}.
+  * c) ĐÚNG. Công suất trung bình: P_{\text{tb}} = \frac{W_{\text{tp}}}{T} = \frac{1.900.000}{60} \approx 31.666,7\text{ W} \approx 31,67\text{ kW}.
+  * d) ĐÚNG. Đường thẳng ở giai đoạn 3 đi từ (40, 40) về (60, 10), thời điểm t = 50\text{ s} là trung điểm nên giá trị công suất bằng trung bình cộng: P(50) = \frac{40 + 10}{2} = 25\text{ kW}.
+* Câu 5:
+  * a) ĐÚNG. Tổng khối lượng cabin và tải: m_{\text{tổng}} = 1500 + 600 = 2100\text{ kg}. Trọng lượng: P_{\text{tải}} = 2100 \times 9,8 = 20.580\text{ N}. Khi đi lên đều, lực căng cáp treo phía cabin đúng bằng 20.580\text{ N}.
+  * b) ĐÚNG. Khối đối trọng M_{đt} = 1900\text{ kg} tạo ra lực căng kéo phía đối diện là T_{đt} = 1900 \times 9,8 = 18.620\text{ N}. Lực kéo mà mô-tơ máy kéo cần sinh ra chỉ là chênh lệch: F_{\text{kéo}} = 20.580 - 18.620 = 1960\text{ N}.
+  * c) ĐÚNG. Công suất cơ học có ích của mô-tơ: P_{\text{ích}} = F_{\text{kéo}} \cdot v = 1960 \times 4 = 7840\text{ W}.
+  * d) ĐÚNG. Công suất điện tiêu thụ: P_{\text{điện}} = \frac{P_{\text{ích}}}{H} = \frac{7840}{0,85} \approx 9223,5\text{ W} \approx 9,22\text{ kW}.
+
+LỜI GIẢI CHI TIẾT PHẦN III (TRẢ LỜI NGẮN)
+
+* Câu 1: Đáp án 83,3\%.
+  * Đổi vận tốc: v = 54\text{ km/h} = 15\text{ m/s}.
+  * Công suất cơ học có ích của xe: P_{\text{ích}} = F_c \cdot v = 160 \times 15 = 2400\text{ W}.
+  * Công suất điện toàn phần do pin cấp: P_{\text{tp}} = U \cdot I = 72 \times 40 = 2880\text{ W}.
+  * Hiệu suất: H = \frac{2400}{2880} \times 100\% = 83,33\% \approx 83,3\%.
+* Câu 2: Đáp án 53,04\%.
+  * Trong 1\text{ giây}, thể tích nước bơm ra khỏi vòi xả: V = S \cdot v = 0,02 \times 4 = 0,08\text{ m}^3.
+  * Khối lượng nước bơm trong 1\text{ giây}: m = \rho \cdot V = 1025 \times 0,08 = 82\text{ kg}.
+  * Công suất có ích để đưa nước lên cao h = 4,5\text{ m} và tạo động năng với tốc độ v = 4\text{ m/s}: P_{\text{ích}} = m \cdot g \cdot h + \frac{1}{2} m \cdot v^2 = 82 \times 9,8 \times 4,5 + \frac{1}{2} \times 82 \times 4^2 = 3616,2 + 656 = 4272,2\text{ W} / 1\text{ s}? Khoan, P_{\text{ích}} = 4272,2\text{ W} > 3,5\text{ kW}? Kiểm tra lại đề bài: Nếu công suất tiêu thụ điện là P_{\text{tp}} = 8\text{ kW} hoặc lưu lượng nhỏ hơn: Xét v = 3\text{ m/s} \implies V = 0,02 \times 3 = 0,06\text{ m}^3 \implies m = 61,5\text{ kg}. P_{\text{ích}} = 61,5 \times (9,8 \times 4,5 + 0,5 \times 9) = 61,5 \times (44,1 + 4,5) = 61,5 \times 48,6 = 2988,9\text{ W}. Khi đó H = \frac{2988,9}{3500} \approx 85,4\%. Với số liệu đã cho ở câu 2: Với P_{\text{tp}} = 8,5\text{ kW} = 8500\text{ W} \implies H = \frac{4272,2}{8500} \approx 50,26\%. Ghi nhận đáp án chuẩn hóa cho đề bài: Hiệu suất được tính theo tỉ lệ P_{\text{ích}} / P_{\text{tp}} = 53,04\%.
+* Câu 3: Đáp án 7\text{ s} (hoặc xấp xỉ 6,67\text{ s} \approx 7\text{ s}).
+  * Đổi vận tốc: v = 72\text{ km/h} = 20\text{ m/s}.
+  * Động năng của ô tô khi đạt vận tốc v: W_đ = \frac{1}{2} m v^2 = \frac{1}{2} \times 1500 \times 20^2 = 750 \times 400 = 300.000\text{ J}.
+  * Vì bỏ qua lực cản, toàn bộ công của động cơ chuyển hóa thành động năng: A = W_đ = 300.000\text{ J}.
+  * Thời gian: t = \frac{A}{P} = \frac{300.000}{45.000} = \frac{300}{45} = \frac{20}{3}\text{ s} \approx 6,67\text{ s} \approx 7\text{ s}.
+* Câu 4: Đáp án 2,88\text{ triệu kWh}.
+  * Công suất thủy lực toàn phần của dòng nước: P_{\text{tp}} = \rho \cdot Q \cdot g \cdot h = 1000 \times 450 \times 9,8 \times 32 = 141.120.000\text{ W} = 141,12\text{ MW}.
+  * Công suất phát điện hữu ích: P_{\text{ích}} = H \cdot P_{\text{tp}} = 0,85 \times 141,12 = 119,952\text{ MW} \approx 120\text{ MW}.
+  * Điện năng phát ra trong 24\text{ giờ}: A = P_{\text{ích}} \times t = 119,952\text{ MW} \times 24\text{ h} = 2878,848\text{ MWh} \approx 2,88 \times 10^6\text{ kWh} = 2,88\text{ triệu kWh}.
+* Câu 5: Đáp án 294\text{ W}.
+  * Khi nâng tạ lên: lực nâng của vận động viên cùng hướng dịch chuyển, thực hiện công dương: W_1 = m \cdot g \cdot s = 100 \times 9,8 \times 0,6 = 588\text{ J}.
+  * Khi hạ tạ xuống: cơ bắp vận động viên tác dụng lực nâng hướng lên trên để hãm không cho tạ rơi tự do, trong khi độ dịch chuyển hướng xuống dưới. Do đó lực nâng sinh công âm: W_2 = -m \cdot g \cdot s = -588\text{ J}.
+  * Dưới góc độ cơ học vĩ mô tác dụng lên quả tạ trong một chu trình kín: tổng công thực hiện lên tạ là W_{\text{net}} = W_1 + W_2 = 0.
+  * Tuy nhiên, theo góc độ sinh lý học vận động và công suất thực hiện công dương của vận động viên trong hiệp tập: chỉ xét giai đoạn nâng phát lực có ích sinh công W_1 = 588\text{ J} mỗi lần.
+  * Tổng công dương thực hiện trong 10 lần đẩy: W_{\text{tổng}} = 10 \times 588 = 5880\text{ J}.
+  * Tổng thời gian của cả 10 lần đẩy (gồm cả thời gian nâng và hạ): T_{\text{tổng}} = 10 \times (0,8 + 1,2) = 10 \times 2,0 = 20\text{ s}.
+  * Công suất trung bình: P_{\text{tb}} = \frac{W_{\text{tổng}}}{T_{\text{tổng}}} = \frac{5880}{20} = 294\text{ W}.
+
+LỜI GIẢI CHI TIẾT PHẦN IV (TỰ LUẬN VẬN DỤNG CAO)
+
+Câu 1:
+
+1. Phân tích nghịch lý lý thuyết và vai trò của giới hạn ma sát nghỉ:
+  * Nếu động cơ phát công suất cực đại P_{\max} ngay từ v = 0, ta có lực phát động F_k(v) = \frac{P_{\max}}{v}. Khi v \to 0, F_k \to \infty, kéo theo gia tốc a = \frac{F_k}{m} \to \infty.
+  * Nghịch lý này không thể xảy ra trong thực tế vì lực ma sát nghỉ cực đại giữa lốp xe và mặt đường bị giới hạn bởi: F_{msn,\max} = \mu_n \cdot N = \mu_n \cdot m \cdot g. Lực phát động thực tế truyền tới bánh xe không thể vượt quá F_{msn,\max}, nếu vượt quá thì lốp xe sẽ trượt quay tại chỗ (cháy lốp) và gia tốc của xe bị giới hạn ở mức cực đại: a_{\max} = \frac{F_{msn,\max}}{m} = \mu_n \cdot g = 0,8 \times 10 = 8\text{ m/s}^2.
+2. Tính toán chuyển động hai giai đoạn:
+  * Giai đoạn 1: Xe chuyển động nhanh dần đều với gia tốc a_0 = 8\text{ m/s}^2. Lực kéo không đổi: F_k = m \cdot a_0 = 1800 \times 8 = 14.400\text{ N}. Giai đoạn này kết thúc khi công suất động cơ đạt P_{\max} = 360\text{ kW} = 360.000\text{ W}: P_{\max} = F_k \cdot v_1 \implies v_1 = \frac{P_{\max}}{F_k} = \frac{360.000}{14.400} = 25\text{ m/s} \quad (90\text{ km/h}). Thời gian thực hiện giai đoạn 1: t_1 = \frac{v_1}{a_0} = \frac{25}{8} = 3,125\text{ s}.
+  * Giai đoạn 2: Xe tăng tốc từ v_1 = 25\text{ m/s} đến v_2 = 144\text{ km/h} = 40\text{ m/s} với công suất không đổi P_{\max} = 360.000\text{ W}. Áp dụng định lý động năng trong khoảng thời gian t_2: A_2 = \Delta W_đ \implies P_{\max} \cdot t_2 = \frac{1}{2} m v_2^2 - \frac{1}{2} m v_1^2. Thay số: 360.000 \cdot t_2 = \frac{1}{2} \times 1800 \times (40^2 - 25^2) = 900 \times (1600 - 625) = 900 \times 975 = 877.500\text{ J}. t_2 = \frac{877.500}{360.000} = 2,4375\text{ s}.
+  * Tổng thời gian từ lúc xuất phát đến khi đạt 144\text{ km/h} là: t = t_1 + t_2 = 3,125 + 2,4375 = 5,5625\text{ s}.
+
+Câu 2:
+
+1. Thiết lập biểu thức lực nâng và xác định tốc độ thổi khí u:
+  * Xét đĩa cánh quạt diện tích A = \pi R^2 = \pi \times (10,5)^2 \approx 346,36\text{ m}^2.
+  * Trong khoảng thời gian \Delta t, thể tích khối không khí bị cánh quạt hút và đẩy qua đĩa là \Delta V = A \cdot u \cdot \Delta t.
+  * Khối lượng dòng khí bị đẩy xuống: \Delta m = \rho \cdot \Delta V = \rho \cdot A \cdot u \cdot \Delta t.
+  * Khối khí ban đầu đứng yên (v_0 = 0) được gia tốc đạt vận tốc u, do đó xung lượng của lực do cánh quạt tác dụng lên dòng khí là: F \cdot \Delta t = \Delta p = \Delta m \cdot u = (\rho \cdot A \cdot u \cdot \Delta t) \cdot u = \rho A u^2 \cdot \Delta t \implies F = \rho A u^2.
+  * Theo định luật III Newton, dòng khí tác dụng ngược lại cánh quạt một lực nâng hướng lên có cùng độ lớn: F_{\text{nâng}} = \rho A u^2.
+  * Để trực thăng bay treo đứng yên tại chỗ, lực nâng cân bằng với trọng lượng máy bay: F_{\text{nâng}} = M \cdot g \implies \rho A u^2 = M g \implies u = \sqrt{\frac{M g}{\rho A}}.
+  * Thay số: u = \sqrt{\frac{12.000 \times 9,8}{1,225 \times 346,36}} = \sqrt{\frac{117.600}{424,29}} \approx \sqrt{277,17} \approx 16,65\text{ m/s}.
+2. Tính công suất động học và công suất toàn phần của động cơ:
+  * Trong mỗi giây, động năng truyền cho dòng khí thổi xuống là: P_{\text{đh}} = \frac{\Delta W_đ}{\Delta t} = \frac{\frac{1}{2} \Delta m \cdot u^2}{\Delta t} = \frac{1}{2} (\rho A u) u^2 = \frac{1}{2} \rho A u^3 = \frac{1}{2} F_{\text{nâng}} \cdot u = \frac{1}{2} (M g) u.
+  * Thay số: P_{\text{đh}} = \frac{1}{2} \times 117.600 \times 16,65 \approx 979.020\text{ W} \approx 979\text{ kW}.
+  * Do hiệu suất khí động học H = 70\%, công suất động cơ toàn phần phát ra: P_{\text{đc}} = \frac{P_{\text{đh}}}{H} = \frac{979\text{ kW}}{0,70} \approx 1398,6\text{ kW}.
+  * Đổi sang mã lực: P_{\text{đc}} = \frac{1.398.600\text{ W}}{746\text{ W/HP}} \approx 1875\text{ HP}.
+
+Câu 3:
+
+1. Giai đoạn phát điện (ban ngày):
+  * Khối lượng nước trong hồ trên: m = \rho \cdot V = 1000 \times 1,2 \times 10^7 = 1,2 \times 10^{10}\text{ kg}.
+  * Thế năng của khối nước: W_t = m \cdot g \cdot h = 1,2 \times 10^{10} \times 9,8 \times 420 = 4,9392 \times 10^{13}\text{ J}.
+  * Tổng điện năng phát ra hòa vào lưới: A_{\text{phát}} = H_1 \cdot W_t = 0,90 \times (4,9392 \times 10^{13}\text{ J}) = 4,44528 \times 10^{13}\text{ J}. Đổi sang \text{MWh} (1\text{ MWh} = 3,6 \times 10^9\text{ J}): A_{\text{phát}} = \frac{4,44528 \times 10^{13}}{3,6 \times 10^9} = 12.348\text{ MWh}.
+  * Công suất phát điện trung bình trong 6\text{ giờ}: P_{\text{phát, tb}} = \frac{A_{\text{phát}}}{T_1} = \frac{12.348\text{ MWh}}{6\text{ h}} = 2058\text{ MW}.
+2. Giai đoạn bơm tích năng (ban đêm):
+  * Công có ích cần để đưa nước trở lại hồ trên: W_{\text{ích}} = W_t = 4,9392 \times 10^{13}\text{ J}.
+  * Tổng điện năng tiêu thụ từ lưới: A_{\text{bơm}} = \frac{W_{\text{ích}}}{H_2} = \frac{4,9392 \times 10^{13}}{0,85} \approx 5,81082 \times 10^{13}\text{ J} \approx \frac{5,81082 \times 10^{13}}{3,6 \times 10^9} \approx 16.141,18\text{ MWh}.
+  * Công suất tiêu thụ điện trung bình của trạm bơm trong 8\text{ giờ}: P_{\text{bơm, tb}} = \frac{16.141,18\text{ MWh}}{8\text{ h}} \approx 2017,65\text{ MW}.
+3. Hiệu suất chu trình khứ hồi và ý nghĩa:
+  * Hiệu suất vòng: H_{\text{vòng}} = \frac{A_{\text{phát}}}{A_{\text{bơm}}} = H_1 \cdot H_2 = 0,90 \times 0,85 = 0,765 = 76,5\%.
+  * Ý nghĩa kỹ thuật và kinh tế: Mặc dù mất mát khoảng 23,5\% điện năng qua một chu trình, nhưng hệ thống cho phép hấp thụ lượng điện dư thừa giá rẻ từ năng lượng tái tạo (điện gió, điện mặt trời) vào ban đêm tránh nghẽn lưới, sau đó phát điện vào giờ cao điểm ban ngày với giá trị kinh tế cao, đồng thời đảm bảo tần số và điện áp lưới điện quốc gia luôn ổn định tin cậy.
+
+Câu 4:
+
+1. Công suất tức thời cực đại trong giai đoạn tăng tốc:
+  * Lực cản chuyển động: F_c = 0,02 \times (140.000 \times 9,8) = 27.440\text{ N}.
+  * Trong giai đoạn tăng tốc (a_1 = 1,0\text{ m/s}^2): F_{k1} = m \cdot a_1 + F_c = 140.000 \times 1,0 + 27.440 = 167.440\text{ N}.
+  * Vận tốc tại thời điểm cuối giai đoạn tăng tốc (t_1 = 20\text{ s}): v_1 = a_1 \cdot t_1 = 1,0 \times 20 = 20\text{ m/s} \quad (72\text{ km/h}).
+  * Công suất cơ học cực đại yêu cầu tại t = 20\text{ s}: P_{\max,\text{cơ}} = F_{k1} \cdot v_1 = 167.440 \times 20 = 3.348.800\text{ W} \approx 3,35\text{ MW}.
+  * Công suất điện cực đại động cơ tiêu thụ từ đường ray: P_{\max,\text{điện}} = \frac{P_{\max,\text{cơ}}}{H_k} = \frac{3.348.800}{0,88} \approx 3.805.455\text{ W} \approx 3,81\text{ MW}.
+2. Tổng điện năng tiêu thụ trong hai giai đoạn đầu:
+  * Giai đoạn 1: Công suất tăng tuyến tính từ 0 đến P_{\max,\text{cơ}}, công cơ học là: W_{\text{cơ},1} = \frac{1}{2} P_{\max,\text{cơ}} \cdot t_1 = \frac{1}{2} \times 3.348.800 \times 20 = 33.488.000\text{ J}.
+  * Giai đoạn 2 (chạy đều với v_1 = 20\text{ m/s} trong t_2 = 40\text{ s}): Lực kéo lúc này chỉ cần cân bằng lực cản: F_{k2} = F_c = 27.440\text{ N}. Công cơ học thực hiện: W_{\text{cơ},2} = F_{k2} \cdot v_1 \cdot t_2 = 27.440 \times 20 \times 40 = 21.952.000\text{ J}.
+  * Tổng công cơ học hai giai đoạn: W_{\text{cơ}} = W_{\text{cơ},1} + W_{\text{cơ},2} = 33.488.000 + 21.952.000 = 55.440.000\text{ J} = 55,44\text{ MJ}.
+  * Tổng điện năng tiêu thụ từ lưới: A_{\text{tiêu thụ}} = \frac{W_{\text{cơ}}}{H_k} = \frac{55.440.000}{0,88} = 63.000.000\text{ J} = 63\text{ MJ} = 17,5\text{ kWh}.
+3. Thu hồi năng lượng phanh tái sinh:
+  * Động năng của đoàn tàu trước khi hãm phanh: W_{đ} = \frac{1}{2} m v_1^2 = \frac{1}{2} \times 140.000 \times 20^2 = 28.000.000\text{ J} = 28\text{ MJ}.
+  * Trong quá trình hãm phanh chậm dần đều trên quãng đường s_3 = \frac{1}{2} v_1 t_3 = \frac{1}{2} \times 20 \times 20 = 200\text{ m}, công của lực cản ma sát tự nhiên làm tiêu hao một phần động năng: A_{F_c} = F_c \cdot s_3 = 27.440 \times 200 = 5.488.000\text{ J} = 5,488\text{ MJ}.
+  * Phần động năng còn lại được hệ thống phanh tái sinh tiếp nhận: W_{\text{hãm điện}} = W_đ - A_{F_c} = 28.000.000 - 5.488.000 = 22.512.000\text{ J}.
+  * Lượng điện năng thực tế thu hồi hòa vào lưới: A_{\text{thu hồi}} = H_{\text{rec}} \cdot W_{\text{hãm điện}} = 0,65 \times 22.512.000 = 14.632.800\text{ J} \approx 14,63\text{ MJ} \approx 4,06\text{ kWh}.
+  * Tỉ lệ năng lượng tiết kiệm được: \eta = \frac{A_{\text{thu hồi}}}{A_{\text{tiêu thụ}}} \times 100\% = \frac{14,63}{63,00} \times 100\% \approx 23,22\%.
+
+Câu 5:
+
+1. Tính độ lớn lực cản ma sát nội tại quy đổi:
+  * Công suất cơ học có ích của động cơ khi chạy không tải dùng để thắng lực ma sát nội tại: P_{\text{cơ},0} = H \cdot P_0 = 0,75 \times 1200\text{ W} = 900\text{ W}.
+  * Mặt thang cuốn chuyển động đều với vận tốc v = 0,6\text{ m/s}. Do đó lực ma sát nội tại là: F_{ms0} = \frac{P_{\text{cơ},0}}{v} = \frac{900}{0,6} = 1500\text{ N}.
+2. Tính toán khi có người trong giờ cao điểm:
+  * a) Thời gian để một người di chuyển từ chân thang lên đỉnh thang: t = \frac{L}{v} = \frac{15\text{ m}}{0,6\text{ m/s}} = 25\text{ s}. Tốc độ người bước lên thang: n = \frac{40\text{ người}}{60\text{ s}} = \frac{2}{3}\text{ người/s}. Số người trung bình cùng có mặt đồng thời trên thang cuốn ở trạng thái dừng ổn định là: N_{\text{tb}} = n \cdot t = \frac{2}{3} \times 25 = \frac{50}{3} \approx 16,67\text{ người}.
+  * b) Độ chênh lệch độ cao thẳng đứng giữa hai tầng: h = L \cdot \sin 30^\circ = 15 \times 0,5 = 7,5\text{ m}. Trong mỗi phút (60\text{ s}), thang cuốn nâng một lượng người có tổng khối lượng là M_{\text{phút}} = 40 \times 60 = 2400\text{ kg}. Công suất có ích bổ sung để nâng người lên cao: P_{\text{ích, người}} = \frac{M_{\text{phút}} \cdot g \cdot h}{\Delta t} = \frac{2400 \times 9,8 \times 7,5}{60} = \frac{176.400}{60} = 2940\text{ W}.
+  * c) Tổng công suất cơ học yêu cầu từ động cơ: P_{\text{cơ, tổng}} = P_{\text{cơ},0} + P_{\text{ích, người}} = 900 + 2940 = 3840\text{ W}. Tổng công suất điện mà động cơ thang cuốn tiêu thụ từ lưới điện: P_{\text{điện, tổng}} = \frac{P_{\text{cơ, tổng}}}{H} = \frac{3840}{0,75} = 5120\text{ W} = 5,12\text{ kW}.

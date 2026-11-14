@@ -64,10 +64,11 @@ Giữ dòng `// source-id: P1/1.1; pdf: 2` tương ứng để script lập danh
 ## Hình vẽ
 
 - `hinh/cong-cu.typ`: hàm vẽ dùng chung (mũi tên vector, đường kích thước, điện tích, trục, bản tích điện, mẫu hàm) cho `hinh-01-dien-truong.typ` và `hinh-02-dien-the.typ`. Đường sức P1/1.5 và các đồ thị được tính từ công thức, không chép tọa độ.
-- `hinh/ve-hinh.typ`: 11 bộ sơ đồ mạch điện (Bài 2.4 có hai mạch), đồ thị điện trường lớp cầu, sơ đồ lực.
-- `hinh/so-do-vat-li.typ` (đổi tên từ `bo-sung.typ`): hình điện tích, hai bản, thanh tích điện, hốc cầu, các lớp điện môi, dây mang dòng, hình thang, khung khuyết và mạch RL. Đây chỉ là mã hình chuyên biệt của tài liệu.
+- `hinh/hinh-03-gauss.typ`, `hinh/hinh-p2-dong-dien.typ`, `hinh/hinh-p3-tu-truong.typ`, `hinh/hinh-p4-cam-ung.typ`: hình đề và hình lời giải (`ve-de-…`, `ve-giai-…`) cho 22 bài tối thiểu từ mục 3 Định luật Gauss trở đi, cùng phong cách với hai tệp trên. Mạch điện Phần 2 dùng linh kiện `element` của `components/drawing/circuit.typ`, dựng lại đúng cấu trúc, cực nguồn và vị trí ampe kế/vôn kế của hình gốc; quỹ đạo P3/3.22, đường đinh ốc P3/3.17 và các đồ thị được vẽ đúng tỉ lệ từ công thức.
+- `hinh/ve-hinh.typ`: sơ đồ mạch điện của các bài Phần 2 ngoài danh sách tối thiểu (2.1, 2.2, 2.6, 2.7, 2.10), đồ thị điện trường lớp cầu, sơ đồ lực.
+- `hinh/so-do-vat-li.typ` (đổi tên từ `bo-sung.typ`): hình điện tích, hai bản, thanh tích điện, hốc cầu, các lớp điện môi, dây mang dòng, hình thang, khung khuyết, mạch RL ngắt điện và hai ống dây P4/4.1 (ba trạng thái: đề, vừa đóng khóa, vừa mở khóa). Đây chỉ là mã hình chuyên biệt của tài liệu.
 - Các hình trên được gọi trực tiếp từ mã Typst/CeTZ, chỉnh sửa được, không qua ảnh trung gian.
-- **7 hình/nhóm hình còn dùng ảnh nguồn**: P1/1.5, P1/3.1, P3/3.13–3.14, P4/4.2–4.4. Giữ chúng để đối chiếu hướng đường sức, mặt kín, ký hiệu mờ và phối cảnh cuộn dây. Không coi các hình này là đã vector hóa. P3/3.3, P4/4.1 (hai ống dây), P1/3.16 (cầu và vỏ cầu) và P3/3.22 (dải từ trường, quỹ đạo vẽ theo tỉ lệ) đã vẽ bằng CeTZ trong `hinh/so-do-vat-li.typ`.
+- **7 hình/nhóm hình còn dùng ảnh nguồn**: P1/1.5, P1/3.1, P3/3.13–3.14, P4/4.2–4.4. Giữ chúng để đối chiếu hướng đường sức, mặt kín, ký hiệu mờ và phối cảnh cuộn dây. Không coi các hình này là đã vector hóa. P4/4.1 (hai ống dây) vẽ bằng CeTZ trong `hinh/so-do-vat-li.typ`; P1/3.16, P3/3.3 và P3/3.22 nằm trong các tệp `hinh-03-gauss.typ`, `hinh-p3-tu-truong.typ`.
 - `hinh/*.png`: hình cắt nguồn; có cả hình đối chiếu không nhúng vào bản cuối.
 - Các hình minh họa được dàn lại, không nhất thiết đúng tỷ lệ. Đồ thị P1/3.9 được tính từ công thức từng miền.
 
@@ -84,7 +85,8 @@ Các ghi chú chi tiết nằm ngay trong bài. Những trường hợp đáng c
 - P2/2.7: đèn được mô hình hóa bằng điện trở ở định mức; điện trở đèn thật phụ thuộc nhiệt độ.
 - P2/2.10–2.11: điện tích ban đầu ở nút nổi cần được quy ước. Riêng P2/2.10 có cả trường hợp mở khóa sau khi đã nạp.
 - P3/3.1: điểm nằm trên đường thẳng chứa dây cho từ trường bằng không; bổ sung đáp án nếu ý định là đường trung trực.
-- P3/3.3: ký hiệu dấu cộng trong vòng tròn ở dây 2 không rõ quy ước; trình bày vector cho cả hai chiều dòng.
+- P3/3.3: ký hiệu dấu cộng trong vòng tròn ở dây 2 không phải ký hiệu chuẩn; lời giải chính hiểu là dòng đi vào mặt phẳng hình (dấu cộng là đuôi mũi tên, thống nhất với hình P3/3.21–3.22), trường hợp ngược lại ghi trong lưu ý của bài.
+- P4/4.1: chiều dòng cảm ứng phụ thuộc chiều quấn và cực pin trên hình gốc (đi dọc dây từ trái sang phải thì dây vòng lên ở mặt trước); lời giải nêu rõ giả thiết này.
 - P3/3.12: dùng tương đối tính cho electron gia tốc qua 100 kV.
 - P3/3.21: chỉ có thể không vượt biên đối diện; hạt vẫn trở lại và ra qua biên ban đầu.
 - P3/3.22: nguồn thiếu hình được dẫn chiếu; ghi rõ giả thiết hạt vào vuông góc biên.
@@ -92,6 +94,8 @@ Các ghi chú chi tiết nằm ngay trong bài. Những trường hợp đáng c
 - P4/4.8: 5 vòng/giây được đổi thành 10π rad/s; pha ban đầu phải được quy ước.
 
 ## Bản bài tập tối thiểu cần làm
+
+Từ mục 3 Định luật Gauss trở đi, 22 bài của bản này có đề ghi đầy đủ theo bản gốc và lời giải trình bày theo từng bước (phân tích, công thức, thay số, kiểm tra, đáp số) kèm hình đề và hình lời giải.
 
 `bai-tap-toi-thieu.typ` chỉ gồm 36 bài được giao: P1 (1.1; 1.4; 1.8; 1.9; 1.10; 1.12; 1.13; 1.15; 1.19; 2.4; 2.6; 2.9; 2.11; 2.12; 3.11; 3.14; 3.16; 4.6; 4.7; 4.8), P2 (2.3; 2.4; 2.5; 2.8; 2.9; 2.11), P3 (3.3; 3.5; 3.6; 3.12; 3.17; 3.22), P4 (4.1; 4.6; 4.8; 4.9). Các tệp trong `toi-thieu/` được **sinh tự động** từ tệp gốc theo dòng `// source-id`; không sửa trực tiếp mà sửa bài gốc rồi chạy lại:
 

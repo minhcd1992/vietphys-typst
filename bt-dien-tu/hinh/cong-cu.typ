@@ -107,6 +107,30 @@
   }
 }
 
+// Ký hiệu vector vuông góc mặt phẳng hình: đi vào (dấu nhân) và đi ra (dấu chấm).
+#let vt-vao(p, r: 0.13, c: mau.xanh, ten: none, vt: "north-east") = {
+  draw.circle(p, radius: r, fill: white, stroke: 0.7pt + c)
+  let d = r * 0.62
+  draw.line((p.at(0) - d, p.at(1) - d), (p.at(0) + d, p.at(1) + d), stroke: 0.7pt + c)
+  draw.line((p.at(0) - d, p.at(1) + d), (p.at(0) + d, p.at(1) - d), stroke: 0.7pt + c)
+  if ten != none { nhan(p, text(fill: c, ten), vt: vt, r: r + 0.05) }
+}
+#let vt-ra(p, r: 0.13, c: mau.xanh, ten: none, vt: "north-east") = {
+  draw.circle(p, radius: r, fill: white, stroke: 0.7pt + c)
+  draw.circle(p, radius: r * 0.3, fill: c, stroke: none)
+  if ten != none { nhan(p, text(fill: c, ten), vt: vt, r: r + 0.05) }
+}
+
+// Mũi tên chỉ chiều (dòng điện, chiều đi) đặt ngay trên nét vẽ tại p, hướng theo góc g.
+#let chieu(p, g, ten: none, vt: "north", c: mau.do, l: 0.17, r: 0.12) = {
+  let u = (calc.cos(g), calc.sin(g))
+  draw.line(_cong(p, u, -l), _cong(p, u, l), stroke: 1pt + c, mark: (end: "stealth", fill: c, scale: 0.55))
+  if ten != none { nhan(p, text(fill: c, ten), vt: vt, r: r) }
+}
+
+// Điểm trên đường tròn tâm o, bán kính r, góc g.
+#let cuc(r, g, o: (0, 0)) = (o.at(0) + r * calc.cos(g), o.at(1) + r * calc.sin(g))
+
 // Mẫu hàm f trên [a, b] thành danh sách điểm (x, f(x)).
 #let ham(f, a, b, n: 60) = range(n + 1).map(i => {
   let x = a + (b - a) * i / n

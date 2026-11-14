@@ -56,6 +56,8 @@ def tach(van_ban: str):
 
 
 def main() -> int:
+    # Bảng mã mặc định của cửa sổ lệnh Windows (cp1252) không in được tiếng Việt.
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     DICH.mkdir(exist_ok=True)
     tong = 0
     for nguon, dich, phan, bai in CHON:
@@ -75,7 +77,8 @@ def main() -> int:
             f"// Không sửa trực tiếp; sửa bài ở tệp gốc rồi chạy lại script.\n"
             + "\n".join(dau) + "\n\n" + phan_than + "\n"
         )
-        (DICH / dich).write_text(noi_dung, encoding="utf-8")
+        # Luôn ghi kết thúc dòng LF như các tệp nguồn, kể cả trên Windows.
+        (DICH / dich).write_text(noi_dung, encoding="utf-8", newline="\n")
         tong += len(bai)
         print(f"{dich}: {len(bai)} bài ({', '.join(phan + '/' + b for b in bai)})")
     print(f"Tổng cộng {tong} bài.")

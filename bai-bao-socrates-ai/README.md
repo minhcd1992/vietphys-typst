@@ -47,6 +47,19 @@ Không phụ thuộc vào bộ mẫu bài tập hay gói Typst trực tuyến. F
 
 `trich-hinh.py` dùng PyMuPDF để tái tạo ba hình từ PDF nguồn. `trich-tham-khao.py` tái tạo danh mục tham khảo từ các tệp văn bản nguồn.
 
+### Slide phương pháp: công cụ đo, độ tin cậy, xử lí dữ liệu, định tính
+
+Cần bài gốc tại `nguon/x7vq-17rq.pdf` (không đưa lên git). Từ thư mục gốc repo:
+
+```powershell
+python bai-bao-socrates-ai/danh-dau-phuong-phap.py              # tô màu bài gốc + cắt ảnh vào slide-phuong-phap/hinh/
+python bai-bao-socrates-ai/danh-dau-phuong-phap.py --kiem-tra   # chỉ kiểm tra các cụm neo trên nguon/trang-XX.txt
+python bai-bao-socrates-ai/cat-bang-phu-luc.py                  # cắt Bảng I–IV, Hình 1–3 và trích phụ lục S2, S3 (cần 2 PDF phụ lục trong nguon/)
+typst compile bai-bao-socrates-ai/slide-phuong-phap/slide.typ bai-bao-socrates-ai/slide-phuong-phap/slide-phuong-phap.pdf
+```
+
+Kết quả: `bai-bao-goc-danh-dau-phuong-phap.pdf` (29 đoạn đánh dấu theo mã CC, GT, TC, QT, XL, PM, DT; rê chuột lên vùng tô để đọc ghi chú) và bộ slide 15 trang.
+
 ## Thuật ngữ dùng thống nhất
 
 | Nguyên ngữ / viết tắt | Bản dịch |
