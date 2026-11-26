@@ -1,9 +1,7 @@
 // TỆP SINH TỰ ĐỘNG bởi scripts/trich-bai-toi-thieu.py từ phan-1-tinh-dien/03-gauss.typ.
 // Không sửa trực tiếp; sửa bài ở tệp gốc rồi chạy lại script.
 #import "../../vietphys.typ": *
-#import "../hinh/so-do-vat-li.typ": ve
 #import "../hinh/hinh-03-gauss.typ": *
-#import "../hinh/ve-hinh.typ": do-thi-vo-cau
 
 #vp-q-counter.update(0)
 #vp-set-question-style(prefix: "Bài", lines: 0)
@@ -13,17 +11,18 @@
 #vp-question(
   [
 Một quả cầu bán kính $R$ tích điện đều với mật độ điện khối $rho$.
+    #set enum(numbering: "a)")
+    + Tính cường độ điện trường tại một điểm nằm bên trong quả cầu.
+    + Một hốc cầu được khoét bên trong quả cầu. Chứng minh rằng điện trường ở tất cả các điểm trong hốc là đều.
   ],
   type: "essay",
   num-style: _ => "3.11",
   source: [PDF gốc, trang 13],
-  listEs: (
-    [Tính cường độ điện trường tại một điểm nằm bên trong quả cầu.],
-    [Một hốc cầu được khoét bên trong quả cầu. Chứng minh rằng điện trường ở tất cả các điểm trong hốc là đều.],
-  ),
   image: fig(ve-de-cau-hoc-3-11),
   image-side: "right",
   sol: [
+Phân bố có đối xứng cầu nên câu a) dùng định luật Gauss; câu b) dùng kết quả câu a) kết hợp nguyên lí chồng chất.
+
 #block(sticky: true)[*a) Điện trường tại một điểm bên trong quả cầu*]
 
 #grid(
@@ -81,20 +80,21 @@ Vậy điện trường tại mọi điểm trong hốc là điện trường đ
   [
 Một vùng phân bố đối xứng cầu tích điện không đồng nhất với mật độ điện tích khối có dạng
 $ rho(r) = cases(rho_0 (1 - r\/R) & "khi" r <= R, 0 & "khi" r >= R) $
-trong đó $rho_0 = (3 Q) / (pi R^3)$ là một hằng số dương.
+trong đó $rho_0 = 3 Q \/ (pi R^3)$ là một hằng số dương.
+    #set enum(numbering: "a)")
+    + Chứng minh rằng tổng điện tích trong phân bố nói trên là $Q$.
+    + Chứng minh rằng cường độ điện trường trong miền $r >= R$ tương tự với cường độ điện trường gây ra bởi điện tích $Q$ đặt tại $r = 0$.
+    + Xác định biểu thức cường độ điện trường trong miền $r <= R$.
+    + Xác định giá trị của $r$ mà tại đó cường độ điện trường cực đại, và tìm giá trị cực đại đó.
   ],
   type: "essay",
   num-style: _ => "3.14",
   source: [PDF gốc, trang 14],
-  listEs: (
-    [Chứng minh rằng tổng điện tích trong phân bố nói trên là $Q$.],
-    [Chứng minh rằng cường độ điện trường trong miền $r >= R$ tương tự với cường độ điện trường gây ra bởi điện tích $Q$ đặt tại $r = 0$.],
-    [Xác định biểu thức cường độ điện trường trong miền $r <= R$.],
-    [Xác định giá trị của $r$ mà tại đó cường độ điện trường cực đại, và tìm giá trị cực đại đó.],
-  ),
   image: fig(ve-de-mat-do-3-14),
   image-side: "right",
   sol: [
+Phân bố có đối xứng cầu nên dùng định luật Gauss với mặt Gauss là mặt cầu tâm $O$. Trước hết cần tính điện tích nằm trong một mặt cầu bán kính $r <= R$ bất kì.
+
 #block(sticky: true)[*Bước chuẩn bị – Điện tích chứa trong mặt cầu bán kính $r <= R$.*]
 
 #grid(

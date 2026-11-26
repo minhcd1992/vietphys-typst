@@ -102,3 +102,28 @@
     ]
   ]
 })
+
+// Nhãn nhỏ đặt trong dòng chữ hoặc tiêu đề, ví dụ #vp-badge[NÂNG CAO] hay #vp-badge(fill: green)[MỚI].
+// Nền được nới bằng `outset` (không phải `inset` + `baseline`) nên chữ trong nhãn ngồi đúng đường chân chữ
+// của dòng, nhãn không bị lệch xuống và không làm giãn khoảng cách dòng. Cỡ chữ tính theo `em` để nhãn
+// tự co giãn theo chữ xung quanh (câu hỏi, bảng, tiêu đề).
+#let vp-badge(
+  body,
+  fill: rgb("#c2410c"),
+  color: white,
+  size: 0.72em,
+  weight: "bold",
+  tracking: 0.02em,
+  radius: 2pt,
+  pad-x: 0.35em,
+  pad-top: 0.3em,
+  pad-bottom: 0.22em,
+  stroke: none,
+) = box(
+  fill: fill,
+  stroke: stroke,
+  radius: radius,
+  inset: (x: pad-x),
+  outset: (top: pad-top, bottom: pad-bottom),
+  text(size: size, weight: weight, fill: color, tracking: tracking, body),
+)

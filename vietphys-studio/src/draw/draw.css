@@ -1,0 +1,29 @@
+body { font-family: "Segoe UI", system-ui, sans-serif; }
+.dr-app { height: 100vh; display: flex; flex-direction: column; overflow: hidden; background: #f8fafc; }
+.dr-bar { display: flex; align-items: center; gap: 6px; padding: 7px 12px; background: #f8f9fc; border-bottom: 1px solid #dde2ea; font-size: 13px; color: #1f2937; flex: none; }
+.dr-bar > button, .dr-bar > select { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #dde2ea; background: #fff; border-radius: 6px; padding: 5px 11px; cursor: pointer; height: 32px; }
+.dr-bar > button:hover { background: #e6ecf7; }
+.dr-bar > button.on { background: #d6e2f7; border-color: #1d3b7a; color: #1d3b7a; }
+.dr-bar > button:disabled { opacity: 0.45; cursor: default; }
+.dr-bar > button.done { background: #1d3b7a; border-color: #1d3b7a; color: #fff; font-weight: 600; }
+.dr-bar > button.done:hover { background: #2b55a8; }
+.dr-bar > i { width: 1px; height: 22px; background: #dde2ea; }
+.dr-bar .grow { flex: 1; }
+.dr-pens { display: inline-flex; gap: 4px; align-items: center; padding: 0 4px; }
+.dr-pens button, .dr-pens label { width: 20px; height: 20px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #cbd3df; cursor: pointer; overflow: hidden; }
+.dr-pens button.on { box-shadow: 0 0 0 2px #1d3b7a; }
+.dr-pens label { border-radius: 5px; }
+.dr-pens input { opacity: 0; width: 100%; height: 100%; }
+.dr-main { flex: 1; display: flex; min-height: 0; position: relative; }
+.dr-canvas { flex: 1; min-width: 0; position: relative; overflow: hidden; }
+.dr-ink { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 25; touch-action: none; }
+.dr-ink.pen { cursor: crosshair; }
+.dr-ink.erase { cursor: cell; }
+.dr-panel { width: 340px; flex: none; border-left: 1px solid #dde2ea; background: #fff; display: flex; flex-direction: column; min-height: 0; }
+.dr-panel.code { width: 440px; }
+.dr-panel h5 { font-size: 12px; font-weight: 600; color: #6b7280; padding: 9px 14px; border-bottom: 1px solid #eef1f6; }
+.dr-result { flex: 1; overflow: auto; display: grid; place-items: center; padding: 14px; color: #9aa5b8; font-size: 13px; }
+.dr-result img { max-width: 100%; zoom: 1.333; }
+.dr-result pre { white-space: pre-wrap; color: #b91c1c; font-size: 12px; align-self: start; }
+/* Nhãn riêng của DrawCetz không cần khi đã nằm trong app. */
+.dr-app > header .bg-clip-text, .dr-app > header .bg-linear-to-tr, .dr-app > header span.font-mono { display: none; }

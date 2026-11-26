@@ -1,0 +1,117 @@
+{
+  "name": "vietphys-studio",
+  "productName": "Vietphys Studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Trình soạn thảo tài liệu Vật lí theo cấu trúc vietphys, xuất PDF và Word.",
+  "author": "Chung Diệu Minh",
+  "license": "MIT",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "prepare-resources": "node scripts/prepare.mjs",
+    "dev": "vite build && electron .",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "start": "electron .",
+    "dist": "node scripts/prepare.mjs && tsc --noEmit && vite build && electron-builder --win"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@tiptap/core": "^3.35.0",
+    "@tiptap/extension-bold": "^3.35.0",
+    "@tiptap/extension-document": "^3.35.0",
+    "@tiptap/extension-highlight": "^3.35.0",
+    "@tiptap/extension-italic": "^3.35.0",
+    "@tiptap/extension-list": "^3.35.0",
+    "@tiptap/extension-paragraph": "^3.35.0",
+    "@tiptap/extension-strike": "^3.35.0",
+    "@tiptap/extension-subscript": "^3.35.0",
+    "@tiptap/extension-superscript": "^3.35.0",
+    "@tiptap/extension-table": "^3.35.0",
+    "@tiptap/extension-text-align": "^3.35.0",
+    "@tiptap/extension-text-style": "^3.35.0",
+    "@tiptap/pm": "^3.35.0",
+    "@tiptap/react": "^3.35.0",
+    "@tiptap/starter-kit": "^3.35.0",
+    "@types/react": "^19.3.2",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "docx": "^9.16.0",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.80.0",
+    "mathlive": "^0.111.4",
+    "pdfjs-dist": "^6.5.438",
+    "prosemirror-search": "^1.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "temml": "^0.14.0",
+    "tex2typst": "^0.6.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "build": {
+    "appId": "vn.vietphys.studio",
+    "productName": "Vietphys Studio",
+    "electronVersion": "45.5.0",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**",
+      "out/**",
+      "assets/**",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/typst",
+        "to": "typst"
+      },
+      {
+        "from": "resources/packages",
+        "to": "packages"
+      },
+      {
+        "from": "resources/library",
+        "to": "library"
+      },
+      {
+        "from": "resources/fonts",
+        "to": "fonts"
+      }
+    ],
+    "fileAssociations": [
+      {
+        "ext": "vps",
+        "name": "Tài liệu Vietphys",
+        "role": "Editor"
+      }
+    ],
+    "win": {
+      "icon": "assets/icon.png",
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "language": "1066",
+      "artifactName": "Vietphys-Studio-${version}-cai-dat.${ext}",
+      "shortcutName": "Vietphys Studio"
+    },
+    "portable": {
+      "artifactName": "Vietphys-Studio-${version}-portable.${ext}"
+    },
+    "electronLanguages": [
+      "vi",
+      "en-US"
+    ]
+  }
+}

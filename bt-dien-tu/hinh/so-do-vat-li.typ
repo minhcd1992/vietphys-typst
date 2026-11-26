@@ -145,14 +145,6 @@
     line((0,0),(1.2,0.9));content((0.45,0.6),$R$)
     line((0,0),(4,0),stroke:dut);nut((3.6,0),$P$);content((2.4,-0.3),$z$)
     content((0,-2),[Sơ đồ các khoảng cách: trục thực vuông góc mặt vòng])
-  } else if id=="tu-song-song" {
-    rect((0,0),(2,1.6),fill:rgb("fff0c2"),stroke:none);rect((2,0),(4,1.6),fill:rgb("e4f1f7"),stroke:none)
-    line((0,0),(4,0),stroke:2pt);line((0,1.6),(4,1.6),stroke:2pt)
-    content((1,0.8),$kappa_1$);content((3,0.8),$kappa_2$);content((1,-0.4),$A/2$);content((3,-0.4),$A/2$);content((4.4,0.8),$d$)
-  } else if id=="tu-cau" {
-    circle((0,0),radius:2,fill:rgb("e4f1f7"));circle((0,0),radius:1.35,fill:rgb("fff0c2"));circle((0,0),radius:0.65,fill:luma(92%))
-    line((0,0),(2,0),stroke:dut);content((0.45,-0.2),$a$);content((1.1,-0.2),$b$);content((1.8,-0.2),$c$)
-    content((0,0.95),$kappa_1$);content((0,1.65),$kappa_2$)
   } else if id=="hai-day" {
     line((-1.5,0),(6.2,0));cham((0,0),$A$,dau:[$dot$]);cham((4,0),$B$,dau:[$times$]);content((0,0.55),$I_1$);content((4,0.55),$I_2$)
     for (x,lab) in ((-1,$M_1$),(1.6,$M_2$),(5.2,$M_3$)) {nut((x,0),lab)}

@@ -16,8 +16,8 @@
   set text(size: size)
   canvas(length: length, body)
 }
-// Bọc hình vào figure không đánh số.
-#let fig(body, caption: none) = figure(body, caption: caption, kind: image, numbering: none, supplement: none)
+// Bọc hình vào figure không đánh số; không tách hình với chú thích khi sang trang.
+#let fig(body, caption: none) = align(center, block(breakable: false, figure(body, caption: caption, kind: image, numbering: none, supplement: none)))
 
 #let _cong(p, v, s) = (p.at(0) + v.at(0) * s, p.at(1) + v.at(1) * s)
 #let _don-vi(a, b) = {

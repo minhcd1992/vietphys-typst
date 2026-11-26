@@ -27,15 +27,6 @@
     draw.content(p(0,s:if pos {0.38} else {-0.38}),label)
   }
 }
-#let do-thi-vo-cau() = canvas({
-  import draw: *
-  let f(x)=if x < 0.1 {0} else if x <= 0.2 {1e-6/(3*8.854e-12)*(x - 0.1*0.1*0.1/(x*x))} else {1e-6*(0.2*0.2*0.2-0.1*0.1*0.1)/(3*8.854e-12*x*x)}
-  line((0,0),(7,0),mark:mui); line((0,0),(0,3.8),mark:mui)
-  line(..range(301).map(i=>{let x=i/1000; (x*21,f(x)/2000)}),stroke:1.3pt+rgb("267587"))
-  for x in (0.1,0.2,0.3) {line((x*21,0),(x*21,-0.08));content((x*21,-0.18),str(calc.round(x*100)),anchor:"north")}
-  for y in (2,4,6) {line((-0.08,y/2),(0.08,y/2));content((-0.15,y/2),str(y),anchor:"east")}
-  content((7,-0.18),[$r$ (cm)],anchor:"north"); content((0,4.0),[$E$ (kV/m)],anchor:"south")
-})
 #let luc-cau() = canvas({
   import draw: *
   line((-1.3,2.7),(0,0)); circle((0,0),radius:0.13,fill:luma(90%))

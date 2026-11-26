@@ -1,0 +1,21 @@
+PHẦN I. TRẮC NGHIỆM
+Câu 1. [NB] Đơn vị của tần số góc là
+A. rad/s.  B. Hz.  C. s.  D. rad.
+Đáp án: A
+Lời giải: Theo định nghĩa $omega = 2 pi f$.
+Câu 2: Gia tốc $a = -\omega^2 x$ có
+*A. độ lớn cực đại ở biên.
+B. độ lớn cực đại ở vị trí cân bằng.
+C. giá trị không đổi.
+D. chiều không đổi.
+PHẦN II. ĐÚNG SAI
+Câu 1. Cho các phát biểu:
+a) Li độ biến thiên điều hòa. (Đ)
+b) Gia tốc không đổi. (S)
+c) Vận tốc sớm pha so với li độ. (Đ)
+d) Cơ năng thay đổi. (S)
+PHẦN III. TRẢ LỜI NGẮN
+Câu 1. Tính chu kì con lắc lò xo có $k = 100 "N/m"$, $m = 0,25 "kg"$ theo giây, làm tròn hai chữ số thập phân.
+Đáp án: 0,31
+PHẦN IV. TỰ LUẬN
+Câu 1. Trình bày cách đo gia tốc rơi tự do.

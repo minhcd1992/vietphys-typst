@@ -4,13 +4,16 @@ Chuyển soạn từ **BT-DienTu-SV in.pdf**, tài liệu *Bài tập học ph�
 
 Đã soạn **113 bài**, gồm đầy đủ các ý hỏi, công thức, phép thế số và lời giải. Các câu thiếu điều kiện được giải theo giả thiết nêu rõ tại bài, hoặc trình bày các khả năng. Lời giải được biên soạn mới, **không phải đáp án chính thức** của tác giả tài liệu.
 
-Đề được diễn đạt lại gọn, chuẩn hóa lỗi chính tả và ký hiệu; một số đoạn dẫn nhập được lược bớt. Đây không phải bản chép nguyên văn từng dòng. Dữ kiện trong các hình cần để tính toán đã được đưa vào lời văn hoặc sơ đồ. Các bài trùng nội dung vẫn giữ theo số gốc. Để định danh duy nhất, dùng phần và số bài, ví dụ `P1/2.1` khác `P2/2.1`.
+Đề được diễn đạt lại gọn, chuẩn hóa lỗi chính tả và ký hiệu; một số đoạn dẫn nhập được lược bớt. Đây không phải bản chép nguyên văn từng dòng. Riêng các bài P1 mục 2, 3, 4 (Điện thế, Gauss, Tụ điện) và 22 bài tối thiểu từ mục 3 trở đi ghi đề đầy đủ theo bản gốc. Dữ kiện trong các hình cần để tính toán đã được đưa vào lời văn hoặc sơ đồ. Các bài trùng nội dung vẫn giữ theo số gốc. Để định danh duy nhất, dùng phần và số bài, ví dụ `P1/2.1` khác `P2/2.1`.
 
 ## Mở và sử dụng
 
 - `main.typ`: mở bằng Typst Preview để sửa toàn bộ tài liệu.
 - `bt-dien-tu-loi-giai.pdf`: bản đề kèm lời giải chi tiết.
 - `bt-dien-tu-de-bai.pdf`: bản chỉ có đề, dùng giao bài hoặc in.
+- `cong-thuc-tinh-dien.typ`: công thức, tích phân, khai triển Taylor đã dùng trong Phần 1 (biên dịch như `main.typ`, với `--root .`).
+- `de-trac-nghiem.typ`: sáu đề trắc nghiệm tính toán tĩnh điện (chương 1–4, 10 câu, 60 phút; đề 4 và 5 nâng cao, đề 6 gồm các bài lạ); hình ở `hinh/hinh-05-trac-nghiem.typ`. Thêm `--input loi-giai=khong` để xuất bản đề bài.
+- `on-tap-tu-truong.typ`: ôn tập Chương III. Từ trường, Vật lí 12 CT GDPT 2018, viết theo từng bài SGK Kết nối tri thức (Bài 14–20). Mỗi bài có yêu cầu cần đạt, kiến thức cơ bản, kiến thức nâng cao (MIT 8.02, tài liệu HSG), ghi nhớ, ví dụ có lời giải và luyện tập ba dạng (trắc nghiệm, đúng/sai, trả lời ngắn); cuối có bảng công thức và bảng đáp án. Hình dùng lại một số hình của `tai-lieu-hsg/tu-truong.typ`. Thêm `--input loi-giai=khong` để bỏ lời giải (vẫn giữ bảng đáp án).
 - `danh-muc.csv`: danh mục đủ 113 bài, phần, trang nguồn và tệp chứa bài.
 - `cau-hinh.typ`: chỉ chứa các tùy chọn truyền cho `vp-workbook`, `vp-header`, `vp-footer` và theme tiêu đề có sẵn; không định nghĩa môi trường bài tập riêng.
 
@@ -41,7 +44,7 @@ Cả **113 bài gọi trực tiếp `vp-question(..., type: "essay", sol: [...])
 
 - `vp-workbook` quản lý dàn trang và chế độ lời giải; `vp-header`, `vp-footer`, `vp-heading-theme-native` quản lý đầu/chân trang và tiêu đề.
 - `source` giữ trang PDF nguồn. `num-style` của từng câu giữ đúng số gốc, kể cả khi trích riêng một bài.
-- `listEs` đánh số tự động a), b)… cho 38 bài có các ý hỏi độc lập; những nhãn chỉ dùng để chỉ hình hoặc bài ghép vẫn nằm trong đề.
+- `listEs` đánh số tự động a), b)… cho các ý hỏi độc lập; bài có hình bên phải (P1 mục 2–4) đặt ý hỏi ngay trong đề bằng `#set enum(numbering: "a)")` để chữ chạy cạnh hình.
 - `sol` đưa lời giải vào kho `vp-sol-store` của gói; `show-solutions` bật/tắt hiển thị. `lines: 0` qua `vp-set-question-style` giúp bản đề không tự thêm dòng viết.
 - `image` và `image-side: "bottom"` của câu hỏi nhận hình CeTZ hoặc `vp-image`. Hình CeTZ dùng `figure` chuẩn của Typst; ảnh nguồn dùng `vp-image(path(...))` để giải quyết đường dẫn đúng tại tệp gọi.
 - `vp-knowledge-box(type: "note", ...)` trình bày các giả thiết và lưu ý về đề.
@@ -63,12 +66,13 @@ Giữ dòng `// source-id: P1/1.1; pdf: 2` tương ứng để script lập danh
 
 ## Hình vẽ
 
-- `hinh/cong-cu.typ`: hàm vẽ dùng chung (mũi tên vector, đường kích thước, điện tích, trục, bản tích điện, mẫu hàm) cho `hinh-01-dien-truong.typ` và `hinh-02-dien-the.typ`. Đường sức P1/1.5 và các đồ thị được tính từ công thức, không chép tọa độ.
+- `hinh/cong-cu.typ`: hàm vẽ dùng chung (mũi tên vector, đường kích thước, điện tích, trục, bản tích điện, mẫu hàm) cho `hinh-01-dien-truong.typ`, `hinh-02-dien-the.typ`, `hinh-03-gauss.typ` và `hinh-04-tu-dien.typ`. Đường sức P1/1.5 và các đồ thị được tính từ công thức, không chép tọa độ.
+- `hinh/hinh-02-dien-the.typ` (22 bài Điện thế), `hinh/hinh-03-gauss.typ` (16 bài Gauss và P1/4.6–4.8), `hinh/hinh-04-tu-dien.typ` (P1/4.1–4.5, 4.9, 4.10): hình đề dựng theo hình gốc, hình lời giải và đồ thị tính từ công thức, đúng tỉ lệ khi đề cho số liệu.
 - `hinh/hinh-03-gauss.typ`, `hinh/hinh-p2-dong-dien.typ`, `hinh/hinh-p3-tu-truong.typ`, `hinh/hinh-p4-cam-ung.typ`: hình đề và hình lời giải (`ve-de-…`, `ve-giai-…`) cho 22 bài tối thiểu từ mục 3 Định luật Gauss trở đi, cùng phong cách với hai tệp trên. Mạch điện Phần 2 dùng linh kiện `element` của `components/drawing/circuit.typ`, dựng lại đúng cấu trúc, cực nguồn và vị trí ampe kế/vôn kế của hình gốc; quỹ đạo P3/3.22, đường đinh ốc P3/3.17 và các đồ thị được vẽ đúng tỉ lệ từ công thức.
-- `hinh/ve-hinh.typ`: sơ đồ mạch điện của các bài Phần 2 ngoài danh sách tối thiểu (2.1, 2.2, 2.6, 2.7, 2.10), đồ thị điện trường lớp cầu, sơ đồ lực.
-- `hinh/so-do-vat-li.typ` (đổi tên từ `bo-sung.typ`): hình điện tích, hai bản, thanh tích điện, hốc cầu, các lớp điện môi, dây mang dòng, hình thang, khung khuyết, mạch RL ngắt điện và hai ống dây P4/4.1 (ba trạng thái: đề, vừa đóng khóa, vừa mở khóa). Đây chỉ là mã hình chuyên biệt của tài liệu.
+- `hinh/ve-hinh.typ`: sơ đồ mạch điện của các bài Phần 2 ngoài danh sách tối thiểu (2.1, 2.2, 2.6, 2.7, 2.10), sơ đồ lực.
+- `hinh/so-do-vat-li.typ` (đổi tên từ `bo-sung.typ`): hình điện tích, hai bản, thanh tích điện, hốc cầu, dây mang dòng, hình thang, khung khuyết, mạch RL ngắt điện và hai ống dây P4/4.1 (ba trạng thái: đề, vừa đóng khóa, vừa mở khóa). Đây chỉ là mã hình chuyên biệt của tài liệu.
 - Các hình trên được gọi trực tiếp từ mã Typst/CeTZ, chỉnh sửa được, không qua ảnh trung gian.
-- **7 hình/nhóm hình còn dùng ảnh nguồn**: P1/1.5, P1/3.1, P3/3.13–3.14, P4/4.2–4.4. Giữ chúng để đối chiếu hướng đường sức, mặt kín, ký hiệu mờ và phối cảnh cuộn dây. Không coi các hình này là đã vector hóa. P4/4.1 (hai ống dây) vẽ bằng CeTZ trong `hinh/so-do-vat-li.typ`; P1/3.16, P3/3.3 và P3/3.22 nằm trong các tệp `hinh-03-gauss.typ`, `hinh-p3-tu-truong.typ`.
+- **Các hình còn dùng ảnh nguồn**: P3/3.13–3.14, P4/4.2–4.4. Giữ chúng để đối chiếu ký hiệu mờ và phối cảnh cuộn dây. Không coi các hình này là đã vector hóa. P4/4.1 (hai ống dây) vẽ bằng CeTZ trong `hinh/so-do-vat-li.typ`; P1/3.16, P3/3.3 và P3/3.22 nằm trong các tệp `hinh-03-gauss.typ`, `hinh-p3-tu-truong.typ`.
 - `hinh/*.png`: hình cắt nguồn; có cả hình đối chiếu không nhúng vào bản cuối.
 - Các hình minh họa được dàn lại, không nhất thiết đúng tỷ lệ. Đồ thị P1/3.9 được tính từ công thức từng miền.
 

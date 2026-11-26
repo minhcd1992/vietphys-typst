@@ -24,6 +24,11 @@ Hai tài liệu mẫu dùng làm điểm xuất phát:
 - [workbook.typ](examples/workbook.typ): sách bài tập đủ bốn dạng câu hỏi.
 - [demo-on-tap.typ](examples/demo-on-tap.typ): đề cương ôn tập có lý thuyết, ví dụ, luyện tập và lời giải.
 
+Trình tạo preamble trực quan: mở [preamble-builder/index.html](preamble-builder/index.html)
+trong trình duyệt, chọn loại tài liệu và các option (có ảnh xem trước render từ chính gói),
+rồi sao chép hoặc tải preamble. Sau khi đổi API hoặc giao diện mẫu, render lại ảnh và kiểm tra
+preamble của mọi preset bằng `python preamble-builder/build_previews.py` (thêm `--check` để chỉ biên dịch).
+
 ## Bắt đầu nhanh
 
 ```typst

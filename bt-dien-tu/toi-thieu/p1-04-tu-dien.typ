@@ -1,8 +1,8 @@
 // TỆP SINH TỰ ĐỘNG bởi scripts/trich-bai-toi-thieu.py từ phan-1-tinh-dien/04-tu-dien.typ.
 // Không sửa trực tiếp; sửa bài ở tệp gốc rồi chạy lại script.
 #import "../../vietphys.typ": *
-#import "../hinh/so-do-vat-li.typ": ve
 #import "../hinh/hinh-03-gauss.typ": *
+#import "../hinh/hinh-04-tu-dien.typ": *
 
 #vp-q-counter.update(0)
 #vp-set-question-style(prefix: "Bài", lines: 0)
@@ -12,15 +12,14 @@
 #vp-question(
   [
 Một quả cầu kim loại bán kính $R = 1 thin "m"$ mang điện tích $q = 10^(-6) thin "C"$. Hãy tính:
+    #set enum(numbering: "a)")
+    + Điện dung của quả cầu.
+    + Điện thế của quả cầu.
+    + Năng lượng trường tĩnh điện của quả cầu.
   ],
   type: "essay",
   num-style: _ => "4.6",
   source: [PDF gốc, trang 16],
-  listEs: (
-    [Điện dung của quả cầu.],
-    [Điện thế của quả cầu.],
-    [Năng lượng trường tĩnh điện của quả cầu.],
-  ),
   image: fig(ve-de-cau-kim-loai-4-6),
   image-side: "right",
   sol: [
@@ -62,14 +61,13 @@ $ W = integral_R^infinity (epsilon_0) / 2 ((k q) / r^2)^2 4 pi r^2 dif r = 2 pi 
 #vp-question(
   [
 Một điện tích $q$ phân bố đều trong thể tích hình cầu bán kính $R$. Biết hằng số điện môi bên trong và bên ngoài quả cầu là $epsilon_0$. Hãy xác định:
+    #set enum(numbering: "a)")
+    + Năng lượng điện trường bên trong.
+    + Năng lượng bên ngoài quả cầu và năng lượng toàn phần.
   ],
   type: "essay",
   num-style: _ => "4.7",
   source: [PDF gốc, trang 16],
-  listEs: (
-    [Năng lượng điện trường bên trong.],
-    [Năng lượng bên ngoài quả cầu và năng lượng toàn phần.],
-  ),
   image: fig(ve-de-cau-deu-4-7),
   image-side: "right",
   sol: [
@@ -77,7 +75,7 @@ Một điện tích $q$ phân bố đều trong thể tích hình cầu bán kí
 
 *Bước 1 – Điện trường.* Mật độ điện khối $rho = q \/ (4 pi R^3 \/ 3)$. Chọn mặt Gauss là mặt cầu đồng tâm bán kính $r$:
 
-- Với $r <= R$: điện tích bên trong $q_"trong" = rho dot 4/3 pi r^3 = q r^3 \/ R^3$, nên
+- Với $r <= R$: điện tích bên trong $q_"trong" = rho dot 4 pi r^3 \/ 3 = q r^3 \/ R^3$, nên
 $ E_"trong" dot 4 pi r^2 = (q r^3) / (epsilon_0 R^3) quad => quad E_"trong" = (k q r) / R^3. $
 - Với $r >= R$: $q_"trong" = q$, nên
 $ E_"ngoài" = (k q) / r^2. $
@@ -106,7 +104,7 @@ $ W = W_"trong" + W_"ngoài" = (k q^2) / R (1 / 10 + 1 / 2) = (3 k q^2) / (5 R) 
 
 #block(sticky: true)[*Nhận xét và kiểm tra.*]
 - $W_"trong" \/ W_"ngoài" = 1\/5$: phần lớn năng lượng ($5\/6$) nằm ở vùng không gian bên ngoài quả cầu.
-- Có thể kiểm tra bằng công thức $W = 1/2 integral rho V dif V$ với điện thế bên trong quả cầu $V(r) = k q (3 R^2 - r^2) \/ (2 R^3)$:
+- Có thể kiểm tra bằng công thức $W = (1\/2) integral rho V dif tau$ ($dif tau$ là phần tử thể tích) với điện thế bên trong quả cầu $V(r) = k q (3 R^2 - r^2) \/ (2 R^3)$:
 $ W = 1/2 dot (3 q) / (4 pi R^3) integral_0^R (k q (3 R^2 - r^2)) / (2 R^3) 4 pi r^2 dif r = (3 k q^2) / (4 R^6) (R^5 - R^5 / 5) = (3 k q^2) / (5 R). $
 Hai cách cho cùng kết quả.
   ],
@@ -115,7 +113,7 @@ Hai cách cho cùng kết quả.
 // source-id: P1/4.8; pdf: 16
 #vp-question(
   [
-Một tụ điện phẳng chứa đầy không khí gồm hai tấm kim loại đặt song song và cách nhau một khoảng $d$ có điện dung $C_0$. Một tấm điện môi có hằng số điện môi $kappa$ và dày $d\/3$ được thêm vào giữa các tấm phẳng như hình bên. Hãy chứng minh rằng điện dung tương đương của hệ tụ trên có biểu thức là $C = ((3 kappa) / (2 kappa + 1)) C_0$.
+Một tụ điện phẳng chứa đầy không khí gồm hai tấm kim loại đặt song song và cách nhau một khoảng $d$ có điện dung $C_0$. Một tấm điện môi có hằng số điện môi $kappa$ và dày $d\/3$ được thêm vào giữa các tấm phẳng như hình bên. Hãy chứng minh rằng điện dung tương đương của hệ tụ trên có biểu thức là $ C = ((3 kappa) / (2 kappa + 1)) C_0. $
   ],
   type: "essay",
   num-style: _ => "4.8",
@@ -134,8 +132,8 @@ Gọi $A$ là diện tích mỗi bản. Tụ không khí ban đầu có $C_0 = e
 *Bước 1 – Tích điện cho tụ.* Giả sử hai bản mang điện tích $+Q$ và $-Q$, mật độ điện mặt $sigma = Q \/ A$.
 
 *Bước 2 – Điện trường trong từng lớp.* Điện trường đều, vuông góc với hai bản:
-- trong lớp không khí: $E_0 = sigma / epsilon_0$;
-- trong lớp điện môi, điện trường giảm $kappa$ lần: $E = sigma / (kappa epsilon_0)$.
+- trong lớp không khí: $E_0 = sigma \/ epsilon_0$;
+- trong lớp điện môi, điện trường giảm $kappa$ lần: $E = sigma \/ (kappa epsilon_0)$.
 
 *Bước 3 – Hiệu điện thế giữa hai bản.* Cộng độ giảm thế trên lớp điện môi (dày $d\/3$) và lớp không khí (dày $2d\/3$):
 $ U = E dot d / 3 + E_0 dot (2 d) / 3 = (sigma d) / (3 epsilon_0) (1 / kappa + 2) = (Q d) / (3 epsilon_0 A) dot (2 kappa + 1) / kappa. $

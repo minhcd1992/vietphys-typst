@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Thêm `vp-badge`: nhãn nhỏ trong dòng chữ/tiêu đề (ví dụ “NÂNG CAO”); nền nới bằng `outset` nên chữ ngồi đúng đường chân chữ, không lệch xuống và không giãn dòng.
 - Thêm `vp-header-modern`: header hiện đại kiểu thanh ứng dụng, huy hiệu gradient chứa icon hoặc monogram, phụ đề in hoa giãn chữ, tự hiện chip “CHƯƠNG n” và tên bài hiện tại; hai kiểu `"line"` và `"card"`. Cẩm nang dùng mẫu này làm đầu trang.
 - Bỏ 15 mẫu `vp-header-theme-01` … `15`; dùng `vp-header-modern` thay thế. `vp-manual-header-standard()` nay là `vp-header-modern` với tiêu đề Vietphys.
 - Viết lại cẩm nang `examples/huong-dan-day-du.typ` bằng chính các mẫu của gói: mỗi chương một kiểu banner (`chap_modern`, `chap_hexagon`, `default`) kèm `vp-chapter-outline`, mục lục `vp-book-outline`, header `vp-manual-header-fancy`, footer `vp-footer-kage-enso`. Mỗi ví dụ là một thẻ code ngắn đặt cạnh sản phẩm dựng bằng `eval` từ đúng đoạn code đó; header và banner chương xem qua trang A4 thu nhỏ. Rút từ 114 xuống 55 trang.

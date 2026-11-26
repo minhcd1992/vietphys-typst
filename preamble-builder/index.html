@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vietphys Preamble Builder</title>
+  <meta name="description" content="Chọn trực quan mọi tùy chọn của gói vietphys và chèn nhanh preamble Typst cho từng loại tài liệu.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-in">
+      <div class="brand"><div class="brand-mark">V</div><div>Vietphys Preamble Builder<small>Chọn option → sao chép preamble Typst</small></div></div>
+      <div class="spacer"></div>
+      <button class="btn" id="btn-reset" title="Quay về preset của loại tài liệu đang chọn">↺ Đặt lại</button>
+      <button class="btn" id="btn-theme" title="Đổi giao diện sáng/tối">◐</button>
+      <button class="btn primary" id="btn-copy-top">⧉ Sao chép preamble</button>
+    </div>
+    <nav class="nav" id="nav"></nav>
+  </div>
+
+  <div class="layout">
+    <main class="form" id="form"></main>
+    <aside class="out">
+      <div class="outbox">
+        <div class="tabs">
+          <button class="tab on" data-pane="code">Code</button>
+          <button class="tab" data-pane="sketch">Phác trang</button>
+          <button class="tab" data-pane="howto">Biên dịch</button>
+          <span class="spacer"></span>
+          <button class="btn small" id="btn-download">⤓ .typ</button>
+          <button class="btn small primary" id="btn-copy">⧉ Sao chép</button>
+        </div>
+        <div class="pane on" id="pane-code"><pre class="code" id="code"></pre></div>
+        <div class="pane" id="pane-sketch"></div>
+        <div class="pane" id="pane-howto"></div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </aside>
+  </div>
+  <div class="toast" id="toast"></div>
+  <div class="lightbox" id="lightbox"><img alt=""></div>
+
+  <script src="generator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
