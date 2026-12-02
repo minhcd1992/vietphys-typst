@@ -21,6 +21,8 @@ Quy tắc chung của cả repo nằm ở `../GEMINI.md` — vẫn áp dụng (b
 
 ## 3. Chạy, build
 
+Cài trên máy mới (công cụ, font, DrawCetz, gói Typst): xem `CAI-DAT-MAY-MOI.md`.
+
 ```bash
 npm install                 # lần đầu
 npm run prepare-resources   # chép typst.exe, gói vietphys, font, thư viện vào resources/ (thư mục này không commit)
