@@ -106,7 +106,7 @@ export function ImportTextDialog({ onInsert, onClose }: { onInsert: (nodes: PMNo
   return (
     <Modal title="Nhập đề từ văn bản" cls="import-dialog" onClose={onClose}
       footer={<><span className="note">{r.count ? `${r.count} câu: ${[['mcq', 'trắc nghiệm'], ['tf', 'đúng/sai'], ['short', 'trả lời ngắn'], ['essay', 'tự luận']].filter(([k]) => kinds[k]).map(([k, l]) => kinds[k] + ' ' + l).join(', ')}` : 'Chưa nhận ra câu nào'}</span><button onClick={onClose}>Hủy</button><button className="primary" disabled={!r.count} onClick={() => { onInsert(r.nodes); onClose(); }}>Chèn vào tài liệu</button></>}>
-      <p className="note">Dán đề chép từ Word, PDF hoặc web. App tự nhận “Câu 1.”, phương án A–D, ý a)–d), “Đáp án:”, “Lời giải:”. Phương án đúng có thể đánh dấu * phía trước; công thức đặt trong $…$.</p>
+      <p className="note">Dán đề chép từ Word, PDF hoặc web. App tự nhận “Câu 1.”, phương án A–D, ý a)–d), “Đáp án:”, “Lời giải:”. Phương án đúng có thể đánh dấu * phía trước, hoặc dán bảng “Đáp án: 1A 2C …” ở cuối; công thức LaTeX/Typst đặt trong $…$. Đề dính liền một dòng cũng tách được.</p>
       <textarea className="big" autoFocus value={text} onChange={(e) => setText(e.target.value)} placeholder={SAMPLE} spellCheck={false} />
     </Modal>
   );

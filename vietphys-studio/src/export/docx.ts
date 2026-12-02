@@ -1,7 +1,7 @@
 // Xuất Word: văn bản, bảng và công thức đều sửa được trong Word. Hình CeTZ được dựng thành ảnh.
 import {
-  AlignmentType, BorderStyle, Document, ExternalHyperlink, Footer, Header, HeadingLevel, HeightRule, ImageRun, LeaderType, LevelFormat, LineRuleType,
-  Packer, PageBreak, PageNumber, Paragraph, ShadingType, Table, TableCell, TableLayoutType, TableRow, TabStopType,
+  AlignmentType, BorderStyle, Document, ExternalHyperlink, FootnoteReferenceRun, TableOfContents, Footer, Header, HeadingLevel, HeightRule, ImageRun, LeaderType, LevelFormat, LineRuleType,
+  Packer, PageBreak, PageNumber, Paragraph, ShadingType, Tab, Table, TableCell, TableLayoutType, TableRow, TabStopType,
   TextRun, VerticalAlign, WidthType,
 } from 'docx';
 import JSZip from 'jszip';
@@ -9,6 +9,9 @@ import G from '../gen.ts';
 import { typstToLatex } from '../math/convert.ts';
 import { latexToOmml } from '../math/omml.ts';
 import { CALLOUTS, hexColor, Writer } from './typst.ts';
+import { parseBib } from '../editor/refs.ts';
+import { inlineTypstText } from '../editor/rawtypst.ts';
+import { faChar } from '../editor/faicon.ts';
 import type { Figure, GenState, PMNode } from '../types.ts';
 
 type Block = Paragraph | Table;
@@ -49,9 +52,15 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
   const lead = /em$/.test(page.leading) ? parseFloat(page.leading) : 0.65;
   const line = Math.round(240 * Math.min(2, Math.max(1, (0.7 + lead) / 1.15)));
   const [pw, ph] = PAPER[page.paper] || PAPER.a4;
-  const mx = toCm(page.marginX, 2), mt = toCm(page.marginTop, 2.5), mb = toCm(page.marginBottom, 2.5);
-  const fullWidth = cm2tw(pw / 10 - 2 * mx);
+  const ml = toCm(page.marginLeft || page.marginX, 2), mr = toCm(page.marginRight || page.marginX, 2), mt = toCm(page.marginTop, 2.5), mb = toCm(page.marginBottom, 2.5);
+  const fullWidth = cm2tw(pw / 10 - ml - mr);
   const omml: string[] = [];
+  const footnotes: string[] = []; // nội dung chú thích chân trang, theo thứ tự xuất hiện
+  // Nguồn tài liệu tham khảo (theo thứ tự trong tệp .bib) để trích dẫn thành [1], [2]…; bảng có chú thích đánh số Bảng 1, 2…
+  let tableNo = 0;
+  const bibKeys: string[] = [];
+  const findBib = (x: PMNode) => { if (x.type === 'bibliography' && x.attrs?.asset && assets[x.attrs.asset] && !bibKeys.length) { try { bibKeys.push(...parseBib(decodeURIComponent(escape(atob(assets[x.attrs.asset])))).map((e) => e.key)); } catch { /* tệp hỏng */ } } (x.content || []).forEach(findBib); };
+  findBib(doc);
   const ctx = document.createElement('canvas').getContext('2d')!;
   ctx.font = `${size / 2}pt "${font}"`;
   const spacing = (before = 0, after = 100) => ({ before, after, line, lineRule: LineRuleType.AUTO });
@@ -67,6 +76,19 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
     return nodes.flatMap((n): any[] => {
       if (n.type === 'mathInline') return [mathRun(latexOf(n.attrs))];
       if (n.type === 'hardBreak') return [new TextRun({ text: '', break: 1 })];
+      if (n.type === 'tab') return [new TextRun({ children: [new Tab()], ...base })];
+      // Word không có tham chiếu tự đánh số theo nhãn Typst: ghi chữ đã chụp lúc chèn; trích dẫn ghi [khoá].
+      if (n.type === 'faIcon') { const a: any = n.attrs || {}; return [new TextRun({ ...base, text: faChar(a.cp || 'f005'), font: a.style === 'b' ? 'Font Awesome 7 Brands Regular' : a.style === 'r' ? 'Font Awesome 7 Free Regular' : 'Font Awesome 7 Free Solid', ...(a.color ? { color: String(a.color).replace('#', '') } : {}), ...(a.size ? { size: Math.round(a.size * 2) } : {}) })]; }
+      if (n.type === 'inlineTypst') return [new TextRun({ text: inlineTypstText(n.attrs?.code || ''), ...base })];
+      if (n.type === 'xref') return [new TextRun({ text: String(n.attrs?.text || n.attrs?.target || ''), ...base })];
+      if (n.type === 'cite') return [new TextRun({ text: '[' + (n.attrs?.keys || []).map((k: string) => (bibKeys.includes(k) ? String(bibKeys.indexOf(k) + 1) : k)).join(', ') + (n.attrs?.supplement ? ', ' + n.attrs.supplement : '') + ']', ...base })];
+      if (n.type === 'inlineImage') {
+        const a: any = n.attrs || {};
+        if (!a.asset || !assets[a.asset] || !/\.(png|jpe?g|gif)$/i.test(a.asset)) return [];
+        return [new ImageRun({ type: /\.jpe?g$/i.test(a.asset) ? 'jpg' : /\.gif$/i.test(a.asset) ? 'gif' : 'png', data: bytes(assets[a.asset]), transformation: { width: Math.round((Number(a.width) || 20) * 4 / 3), height: Math.round((Number(a.height) || 12) * 4 / 3) } })];
+      }
+      if (n.type === 'checkbox') return [new TextRun({ text: n.attrs?.checked ? '☑' : '☐', ...base })];
+      if (n.type === 'footnote') { const id = footnotes.length + 1; footnotes.push(String(n.attrs?.text || '')); return [new FootnoteReferenceRun(id)]; }
       if (n.type !== 'text') return [];
       const o: any = { text: n.text, ...base };
       let href: string | null = null;
@@ -85,6 +107,7 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
           if (a.color) o.color = hex(a.color);
           if (a.fontSize) o.size = Math.round(parseFloat(a.fontSize) * (/px$/.test(a.fontSize) ? 1.5 : 2));
           if (a.fontFamily) o.font = a.fontFamily.split(',')[0].replace(/["']/g, '');
+          if (a.tracking && /^-?[\d.]+pt$/.test(a.tracking)) o.characterSpacing = Math.round(parseFloat(a.tracking) * 20);
         }
       }
       const r = new TextRun(o);
@@ -192,6 +215,7 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
   }
 
   async function tableBlock(n: PMNode, width: number): Promise<Block[]> {
+    if (n.attrs?.look === 'cells') return wordTable(n, width);
     const rows = n.content || [];
     const colw: (number | null)[] = [];
     for (const c of rows[0]?.content || []) for (let i = 0; i < (c.attrs?.colspan || 1); i++) colw.push(c.attrs?.colwidth?.[i] || null);
@@ -207,14 +231,65 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
       for (const c of r.content || []) {
         const header = c.type === 'tableHeader';
         const kids = await blocks(c.content || [], width / Math.max(1, widths.length), header ? (theme ? { bold: true, color: 'FFFFFF' } : { bold: true }) : {}, n.attrs?.center || header ? AlignmentType.CENTER : undefined);
-        const fill = header ? (theme ? C.main : 'F0F0F0') : theme && ri % 2 === 0 ? mix('#' + C.main, 255, 0.95) : null;
-        cells.push(cell(kids, { columnSpan: c.attrs?.colspan || 1, rowSpan: c.attrs?.rowspan || 1, verticalAlign: VerticalAlign.CENTER,
+        const own = c.attrs?.fill ? hex(c.attrs.fill) : null;
+        const fill = own || (header ? (theme ? C.main : 'F0F0F0') : theme && ri % 2 === 0 ? mix('#' + C.main, 255, 0.95) : null);
+        cells.push(cell(kids, { columnSpan: c.attrs?.colspan || 1, rowSpan: c.attrs?.rowspan || 1, verticalAlign: c.attrs?.valign === 'top' ? VerticalAlign.TOP : c.attrs?.valign === 'bottom' ? VerticalAlign.BOTTOM : VerticalAlign.CENTER,
           margins: { top: 60, bottom: 20, left: 100, right: 100 }, shading: fill ? { type: ShadingType.CLEAR, fill, color: 'auto' } : undefined }));
       }
-      trs.push(new TableRow({ children: cells, cantSplit: true, tableHeader: ri === 0 && (r.content || []).every((c) => c.type === 'tableHeader') }));
+      const minH = Number(r.attrs?.minHeight) || 0;
+      trs.push(new TableRow({ children: cells, cantSplit: true, tableHeader: ri === 0 && (r.content || []).every((c) => c.type === 'tableHeader'), ...(minH ? { height: { value: cm2tw(minH), rule: HeightRule.ATLEAST } } : {}) }));
     }
     return [new Table({ layout: TableLayoutType.FIXED, width: { size: width, type: WidthType.DXA }, columnWidths: widths, rows: trs,
       borders: { top: bd, bottom: bd, left: bd, right: bd, insideHorizontal: bd, insideVertical: bd } }), gap()];
+  }
+
+  // Nét viền riêng "độ dày pt|màu|kiểu" → viền Word (độ dày tính bằng 1/8 pt).
+  const penBorder = (k: string) => {
+    const [w, c, st] = String(k).split('|');
+    return { style: st === 'dashed' ? BorderStyle.DASHED : st === 'dotted' ? BorderStyle.DOTTED : st === 'dash-dotted' ? BorderStyle.DOT_DASH : BorderStyle.SINGLE, size: Math.max(2, Math.round((Number(w) || 0.5) * 8)), color: hex(c || '#000000') };
+  };
+  // Bảng mở từ Word: giữ độ rộng cột (twip), viền từng ô (t r b l), chiều cao hàng tối thiểu, lề ô mặc định của Word.
+  async function wordTable(n: PMNode, width: number): Promise<Block[]> {
+    const rows = n.content || [];
+    const cols: number[] = [];
+    const taken: boolean[][] = rows.map(() => []);
+    rows.forEach((r, ri) => {
+      let c = 0;
+      for (const cell of r.content || []) {
+        while (taken[ri][c]) c++;
+        const w: number[] = cell.attrs?.colwidth || [];
+        for (let i = 0; i < (cell.attrs?.colspan || 1); i++) if (cols[c + i] == null && w[i]) cols[c + i] = w[i] * 15;
+        for (let dr = 0; dr < (cell.attrs?.rowspan || 1); dr++) for (let dc = 0; dc < (cell.attrs?.colspan || 1); dc++) if (taken[ri + dr]) taken[ri + dr][c + dc] = true;
+        c += cell.attrs?.colspan || 1;
+      }
+    });
+    const nCols = Math.max(cols.length, ...taken.map((t) => t.length));
+    const avg = cols.filter(Boolean).reduce((a, b) => a + b, 0) / Math.max(1, cols.filter(Boolean).length) || width / Math.max(1, nCols);
+    const widths = Array.from({ length: nCols }, (_, i) => Math.round(cols[i] || avg));
+    const line = { style: BorderStyle.SINGLE, size: 4, color: '000000' };
+    const trs: TableRow[] = [];
+    for (const r of rows) {
+      const cells: TableCell[] = [];
+      for (const c of r.content || []) {
+        const ca: any = c.attrs || {};
+        const b = String(ca.borders ?? 'trbl');
+        const w = (ca.colwidth || []).reduce((x: number, y: number) => x + y * 15, 0) || avg;
+        const kids = await blocks(c.content || [], w);
+        cells.push(cell(kids, {
+          columnSpan: ca.colspan || 1, rowSpan: ca.rowspan || 1,
+          verticalAlign: ca.valign === 'horizon' ? VerticalAlign.CENTER : ca.valign === 'bottom' ? VerticalAlign.BOTTOM : VerticalAlign.TOP,
+          margins: { top: 0, bottom: 0, left: 108, right: 108 },
+          shading: ca.fill ? { type: ShadingType.CLEAR, fill: hex(ca.fill), color: 'auto' } : undefined,
+          borders: Object.fromEntries((['t', 'r', 'b', 'l'] as const).map((k) => [{ t: 'top', r: 'right', b: 'bottom', l: 'left' }[k], !b.includes(k) ? none : ca.pens?.[k] ? penBorder(ca.pens[k]) : line])),
+        }));
+      }
+      const h = Number(r.attrs?.minHeight) || 0;
+      trs.push(new TableRow({ children: cells, ...(h ? { height: { value: cm2tw(h), rule: HeightRule.ATLEAST } } : {}) }));
+    }
+    const ind = Number(n.attrs?.indent) || 0;
+    return [new Table({ layout: TableLayoutType.FIXED, width: { size: widths.reduce((a, b) => a + b, 0), type: WidthType.DXA }, columnWidths: widths, rows: trs,
+      ...(ind ? { indent: { size: cm2tw(ind), type: WidthType.DXA } } : {}),
+      borders: { top: none, bottom: none, left: none, right: none, insideHorizontal: none, insideVertical: none } })];
   }
 
   async function question(n: PMNode, width: number): Promise<Block[]> {
@@ -381,7 +456,20 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
       switch (n.type) {
         case 'paragraph': {
           const al = a.textAlign === 'center' ? AlignmentType.CENTER : a.textAlign === 'right' ? AlignmentType.RIGHT : align || (a.textAlign === 'left' ? AlignmentType.LEFT : AlignmentType.JUSTIFIED);
-          out.push(para(runs(n.content, base), { alignment: al }));
+          // Thụt lề đoạn đặt bằng thước: trái, phải, dòng đầu (âm là thụt treo), đơn vị cm.
+          const ind: any = {};
+          if (a.indentLeft) ind.left = cm2tw(a.indentLeft);
+          if (a.indentRight) ind.right = cm2tw(a.indentRight);
+          if (a.indentFirst > 0) ind.firstLine = cm2tw(a.indentFirst);
+          else if (a.indentFirst < 0) ind.hanging = cm2tw(-a.indentFirst);
+          // Khoảng cách trước/sau đoạn (pt → 1/20 pt), giãn dòng.
+          const sp: any = { ...spacing() };
+          if (a.spaceBefore != null) sp.before = Math.round(a.spaceBefore * 20);
+          if (a.spaceAfter != null) sp.after = Math.round(a.spaceAfter * 20);
+          if (a.leading != null) sp.line = Math.round(240 * Math.max(1, (0.7 + Number(a.leading)) / 1.15));
+          // Điểm dừng tab (đoạn mở từ Word): vị trí tính từ lề trái như Word.
+          const stops = (a.tabs?.stops || []).map((t: any) => ({ type: t.align === 'right' ? TabStopType.RIGHT : t.align === 'center' ? TabStopType.CENTER : TabStopType.LEFT, position: cm2tw(t.pos), ...(t.leader ? { leader: t.leader === 'dot' ? LeaderType.DOT : t.leader === 'hyphen' ? LeaderType.HYPHEN : LeaderType.UNDERSCORE } : {}) }));
+          out.push(para(runs(n.content, base), { alignment: al, spacing: sp, ...(Object.keys(ind).length ? { indent: ind } : {}), ...(stops.length ? { tabStops: stops } : {}) }));
           break;
         }
         case 'heading': {
@@ -396,6 +484,8 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
         case 'bulletList': case 'orderedList': out.push(...await listBlocks(n, width, 0, base)); break;
         case 'mathBlock': out.push(para([mathRun(latexOf(a), true)], { alignment: AlignmentType.CENTER })); break;
         case 'figure': {
+          // Đường kẻ đặt tự do (#place, từ Word) không chiếm chỗ: không đổi thành ảnh trống trong Word.
+          if (a.kind === 'typst' && /^#place\(/.test(String(a.code || ''))) break;
           const pic = await picture(a, width);
           if (pic) out.push(para([pic], { alignment: a.align === 'left' ? AlignmentType.LEFT : a.align === 'right' ? AlignmentType.RIGHT : AlignmentType.CENTER, keepNext: !!a.caption }));
           if (a.caption) {
@@ -404,7 +494,27 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
           }
           break;
         }
-        case 'table': out.push(...await tableBlock(n, width)); break;
+        case 'table':
+          if (a.caption) out.push(para([new TextRun({ text: `Bảng ${++tableNo}: `, bold: true }), new TextRun({ text: String(a.caption) })], { alignment: AlignmentType.CENTER, keepNext: true }));
+          out.push(...await tableBlock(n, width));
+          break;
+        case 'bibliography': {
+          // Danh mục đọc thẳng từ tệp .bib (Word không tự định dạng theo kiểu trích dẫn của Typst).
+          out.push(para([new TextRun({ text: a.title || 'Tài liệu tham khảo', bold: true, size: size + 4, color: C.dark })], { keepNext: true, spacing: spacing(200, 100) }));
+          const bib = a.asset && assets[a.asset] ? decodeURIComponent(escape(atob(assets[a.asset]))) : '';
+          parseBib(bib).forEach((e, i) => out.push(para([new TextRun({ text: `[${i + 1}] ` }), new TextRun({ text: [e.author, e.title, e.year].filter(Boolean).join(', ') + '.' })], { indent: { left: 400, hanging: 400 } })));
+          break;
+        }
+        // Danh mục hình/bảng: Word cần trường SEQ trong chú thích nên ghi sẵn danh sách theo thứ tự trong bài.
+        case 'toc': if (a.target === 'image' || a.target === 'table') {
+          const caps: string[] = [];
+          const walk = (x: PMNode) => { if (a.target === 'image' ? x.type === 'figure' && x.attrs?.caption && (x.attrs.numbered || x.attrs.label) : x.type === 'table' && x.attrs?.caption) caps.push(x.attrs!.caption); (x.content || []).forEach(walk); };
+          walk(doc);
+          out.push(para([new TextRun({ text: a.title || '', bold: true, size: size + 4, color: C.dark })], { keepNext: true, spacing: spacing(200, 100) }));
+          caps.forEach((cap, i) => out.push(para([new TextRun({ text: `${a.target === 'image' ? 'Hình' : 'Bảng'} ${i + 1}: ${cap}` })])));
+          break;
+        } else out.push(new TableOfContents(a.title || 'Mục lục', { hyperlink: true, headingStyleRange: '1-' + (a.depth || 3) }) as any); break;
+        case 'vpColumns': case 'vpLandscape': out.push(...await blocks(n.content || [], width)); break;
         case 'horizontalRule': out.push(para([], { border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: '969696', space: 1 } } })); break;
         case 'pageBreak': out.push(new Paragraph({ children: [new PageBreak()] })); break;
         case 'columns': {
@@ -446,6 +556,8 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
           break;
         }
         case 'vpBox': {
+          // Khối chỉ dành cho một bản (ghi chú giáo viên…) không đưa vào bản kia.
+          if ((a.show === 'teacher' && !teacher) || (a.show === 'student' && teacher)) break;
           if (CALLOUTS[a.kind]) {
             const col = (a.color || CALLOUTS[a.kind].color) === 'theme' ? C.main : hex(a.color || CALLOUTS[a.kind].color);
             const [first, ...rest] = n.content || [];
@@ -464,6 +576,14 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
           break;
         }
         case 'vpQuestion': out.push(...await question(n, width)); break;
+        case 'vpGroup': {
+          // Nhóm câu: câu dẫn (theo số câu thật), đoạn dẫn chung rồi đến các câu.
+          const qs = (n.content || []).filter((c) => c.type === 'vpQuestion');
+          const lead = (n.content || []).find((c) => c.type === 'groupLead');
+          if (a.autoLabel !== false && qs.length) out.push(para([new TextRun({ text: `Sử dụng các thông tin sau cho câu ${qNum + 1}${qs.length === 2 ? ' và câu ' + (qNum + 2) : qs.length > 2 ? ' đến câu ' + (qNum + qs.length) : ''}.`, bold: true })], { keepNext: true }));
+          out.push(...(await blocks(lead?.content || [], width)).map((b) => b), ...await blocks(qs, width));
+          break;
+        }
         case 'vpKeys': out.push(...keysBlocks()); break;
         case 'vpSolutions': out.push(...solutionBlocks()); break;
         default: if (n.content) out.push(...await blocks(n.content, width, base));
@@ -499,6 +619,8 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
   if (state.end.keys) children.push(...keysBlocks());
 
   const file = new Document({
+    features: { updateFields: true },
+    footnotes: Object.fromEntries(footnotes.map((t, i) => [i + 1, { children: [new Paragraph({ children: [new TextRun({ text: t, size: size - 4 })] })] }])),
     title: state.docTitle || state.wbTitle || 'Tài liệu', creator: state.docAuthor || 'Vietphys Studio',
     styles: { default: {
       document: { run: { font, size, color: '333333' } },
@@ -507,7 +629,7 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
     } },
     numbering: { config: numberingConfig },
     sections: [{
-      properties: { page: { size: { width: cm2tw(pw / 10), height: cm2tw(ph / 10) }, margin: { top: cm2tw(mt), bottom: cm2tw(mb), left: cm2tw(mx), right: cm2tw(mx), header: cm2tw(mt * 0.45), footer: cm2tw(mb * 0.4) } } },
+      properties: { page: { size: { width: cm2tw(pw / 10), height: cm2tw(ph / 10) }, margin: { top: cm2tw(mt), bottom: cm2tw(mb), left: cm2tw(ml), right: cm2tw(mr), header: cm2tw(mt * 0.45), footer: cm2tw(mb * 0.4) } } },
       headers: header ? { default: new Header({ children: [header] }) } : undefined,
       footers: footer ? { default: new Footer({ children: [footer] }) } : undefined,
       children,

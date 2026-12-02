@@ -97,7 +97,7 @@ export function fromPreset(id: string): { state: GenState; doc: PMNode } {
   return { state, doc: { type: 'doc', content: id === 'toi-gian' ? [p()] : [...start, ...(BODY[id] || BODY['toi-gian'])(), p()] } };
 }
 
-// ---------- Tài liệu ôn tập theo bài (theo cấu trúc bt-dien-tu/on-tap-tu-truong.typ) ----------
+// ---------- Tài liệu ôn tập theo bài (theo cấu trúc du-an/bt-vat-ly-12/on-tap-tu-truong.typ) ----------
 const badge = (text: string, color = '#C2410C'): PMNode => ({ type: 'text', text, marks: [{ type: 'badge', attrs: { color } }] });
 const callout = (kind: string, title: string, ...c: PMNode[]): PMNode => ({ type: 'vpBox', attrs: { kind, title, color: null }, content: c });
 const bullets = (...items: string[]): PMNode => ({ type: 'bulletList', content: items.map((x) => ({ type: 'listItem', content: [p(x)] })) });
@@ -157,4 +157,26 @@ export function reviewChapter(): { state: GenState; doc: PMNode } {
     ...reviewLesson(15, 'Lực từ tác dụng lên dây dẫn mang dòng điện'),
     p(),
   ] } };
+}
+
+// ---------- Khung dạy học: hoạt động, thực hành, tiêu chí đánh giá ----------
+const field = (label: string, rest = '…'): PMNode => ({ type: 'paragraph', content: [{ type: 'text', text: label, marks: [{ type: 'bold' }] }, ...(rest ? [{ type: 'text', text: ' ' + rest }] : [])] });
+// Khối hoạt động học: mục tiêu, nhiệm vụ, tổ chức, thời lượng, sản phẩm, đánh giá.
+export function activityFrame(n: number | string = 1): PMNode {
+  return callout('activity', `Hoạt động ${n}. Tên hoạt động`,
+    field('Mục tiêu:'), field('Nhiệm vụ của học sinh:'), field('Tổ chức thực hiện:'),
+    field('Thời lượng:', '… phút'), field('Sản phẩm học tập:'), field('Đánh giá:'));
+}
+// Phiếu thực hành Vật lí: dụng cụ, bố trí, dự đoán, tiến hành, số liệu, xử lý, kết luận.
+export function practiceFrame(): PMNode {
+  return callout('experiment', 'Thực hành: Tên thí nghiệm',
+    field('Mục đích:'), field('Dụng cụ:', ''), bullets('…', '…'),
+    field('Sơ đồ bố trí:', '(chèn hình)'), field('Dự đoán:'),
+    field('Tiến hành:', ''), { type: 'orderedList', content: ['…', '…'].map((x) => ({ type: 'listItem', content: [p(x)] })) },
+    field('Bảng số liệu:', ''), themedTable(['Lần đo', 'Đại lượng 1', 'Đại lượng 2', 'Kết quả'], [['1', '', '', ''], ['2', '', '', ''], ['3', '', '', '']]),
+    field('Xử lý số liệu:'), field('Kết luận:'));
+}
+// Bảng tiêu chí đánh giá (rubric).
+export function rubricTable(): PMNode[] {
+  return [h(2, 'Tiêu chí đánh giá'), themedTable(['Tiêu chí', 'Mức 1', 'Mức 2', 'Mức 3', 'Điểm'], [['…', '…', '…', '…', ''], ['…', '…', '…', '…', ''], ['…', '…', '…', '…', '']])];
 }

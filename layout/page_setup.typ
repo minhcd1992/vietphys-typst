@@ -19,6 +19,8 @@
   font-size: vp-settings.base-size,
   heading-theme: vp-heading-theme-modern,
   hierarchy: auto,
+  // Phân số trong dòng: "large" (mặc định cũ) in cỡ riêng dòng như \dfrac; "normal" in cỡ vừa dòng chữ như LaTeX.
+  frac-size: "large",
   body
 ) = {
   // 1. Cấu hình Trang giấy
@@ -48,7 +50,7 @@
   show figure: set block(breakable: true)
   
   // 5. Cấu hình Toán học (Hiển thị phân số to và sửa dấu phẩy thập phân)
-  show math.frac: math.display
+  show math.frac: it => if frac-size == "large" { math.display(it) } else { it }
   show math.comma: ","
   
   // 6. Render nội dung

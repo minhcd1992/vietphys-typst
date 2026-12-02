@@ -122,7 +122,7 @@ Tạo *Tài liệu trống*, dựng lại theo `mau-day-du.pdf`. Mã trùng mã 
   ([8.1], [Thử cả 8 màu, từng mẫu đầu trang, chân trang, tiêu đề.], [Trang đổi ngay, không báo lỗi.]),
   ([8.2], [*Bố cục*: khổ A5, lề, cỡ chữ, giãn dòng; trả lại A4.], [Dàn trang theo.]),
   ([8.3], [*Câu hỏi → Nhập từ văn bản*: dán nội dung `tep-phu\de-van-ban.txt`.], [Báo 5 câu: 2 trắc nghiệm, 1 đúng/sai, 1 trả lời ngắn, 1 tự luận.]),
-  ([8.4], [*Nhập tệp .typ*: `bt-vat-ly-12\30-cau-d-s-klt-01.typ` và `sbt-vat-li-10\chuong-02-dong-luc-hoc\bai-10.typ`.], [30 câu và 35 câu, có hình.]),
+  ([8.4], [*Nhập tệp .typ*: `du-an/bt-vat-ly-12\30-cau-d-s-klt-01.typ` và `du-an/sbt-vat-li-10\chuong-02-dong-luc-hoc\bai-10.typ`.], [30 câu và 35 câu, có hình.]),
   ([8.5], [Chép một đoạn có đậm, màu, bảng từ Word rồi dán.], [Giữ đậm, nghiêng, màu, bảng, danh sách. Công thức của Word chưa giữ được.]),
   ([8.6], [*Khung đề 2025*.], [18 trắc nghiệm, 4 đúng/sai, 6 trả lời ngắn.]),
   ([8.7], [*Xuất bản → Cả hai bản*.], [Hai PDF giống trang đang xem.]),
@@ -146,7 +146,7 @@ Tạo *Tài liệu trống*, dựng lại theo `mau-day-du.pdf`. Mã trùng mã 
   ([10.4], [#k[Ctrl+F] tìm chữ nằm ở trang khác; thay hết.], [Nhảy tới và mở đúng khối.]),
   ([10.5], [#k[Ctrl+A], đổi font, #k[Esc].], [Cả tài liệu đổi.]),
   ([10.6], [Dán ảnh chụp màn hình bằng #k[Ctrl+V]; kéo thả ảnh từ Explorer.], [Ảnh vào tài liệu.]),
-  ([10.7], [Nhập `sbt-vat-li-10\de-kiem-tra\kiem-tra-gk-i.typ` (200 câu), gõ ở giữa.], [Gõ mượt; trang cập nhật sau vài giây.]),
+  ([10.7], [Nhập `du-an/sbt-vat-li-10\de-kiem-tra\kiem-tra-gk-i.typ` (200 câu), gõ ở giữa.], [Gõ mượt; trang cập nhật sau vài giây.]),
   ([10.8], [Rút mạng rồi soạn, xuất.], [Chạy bình thường.]),
 )
 

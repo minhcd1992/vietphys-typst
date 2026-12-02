@@ -324,22 +324,22 @@
   const ENGINE = {
     setup: {
       page: { paper: 'a4', marginX: '2cm', marginTop: '2.5cm', marginBottom: '2.5cm', font: 'Times New Roman', fontSize: '13pt',
-        leading: '1.2em', headerAscent: '', footerDescent: '' },
+        leading: '1.2em', headerAscent: '', footerDescent: '', fracSize: 'large' },
       hierarchy: 'auto', theme: 'ocean', heading: 'modern', header: 'none', footer: 'none',
       ex: { showAnswers: false, showSolutions: false, showLevels: true, showSources: true, qSpacing: '', stemSpacing: '12pt',
-        lineSpacing: '1.2em', linesAbove: '8pt', keepFirstLine: false, keepTogether: [], instructionGap: '12pt', tfInset: '' },
+        lineSpacing: '1.2em', linesAbove: '8pt', keepFirstLine: false, keepTogether: [], instructionGap: '12pt', tfInset: '', optionGap: '' },
     },
     workbook: {
       page: { paper: 'a4', marginX: '2cm', marginTop: '2cm', marginBottom: '1.6cm', font: 'Times New Roman', fontSize: '14pt',
-        leading: '0.55em', headerAscent: '23pt', footerDescent: '6pt' },
+        leading: '0.55em', headerAscent: '23pt', footerDescent: '6pt', fracSize: 'large' },
       hierarchy: 'book', theme: 'ocean', heading: 'wbdefault', header: 'wbdefault', footer: 'wbdefault',
       ex: { showAnswers: false, showSolutions: false, showLevels: false, showSources: false, qSpacing: '6pt', stemSpacing: '7pt',
-        lineSpacing: '1.8em', linesAbove: '16pt', keepFirstLine: true, keepTogether: ['short'], instructionGap: '14pt', tfInset: '(x: 5pt, y: 7pt)' },
+        lineSpacing: '1.8em', linesAbove: '16pt', keepFirstLine: true, keepTogether: ['short'], instructionGap: '14pt', tfInset: '(x: 5pt, y: 7pt)', optionGap: '' },
     },
   };
   const EX_KEYS = { showAnswers: 'show-answers', showSolutions: 'show-solutions', showLevels: 'show-levels', showSources: 'show-sources',
     qSpacing: 'q-spacing', stemSpacing: 'stem-spacing', lineSpacing: 'line-spacing', linesAbove: 'lines-above',
-    keepFirstLine: 'keep-first-line', keepTogether: 'keep-together', instructionGap: 'instruction-gap', tfInset: 'tf-inset' };
+    keepFirstLine: 'keep-first-line', keepTogether: 'keep-together', instructionGap: 'instruction-gap', tfInset: 'tf-inset', optionGap: 'option-gap' };
 
   function tplVals(table) {
     const out = {};
@@ -354,14 +354,14 @@
       importMode: 'local', importPath: '../vietphys.typ',
       docTitle: '', docAuthor: '',
       wbTitle: 'SÁCH BÀI TẬP', wbSubtitle: 'LUYỆN TẬP THEO CHỦ ĐỀ',
-      page: clone(E.page),
+      page: { ...clone(E.page), fracSize: 'normal' },
       theme: { mode: 'preset', preset: E.theme, color: '#184C99' },
       hierarchy: E.hierarchy,
       header: { kind: E.header, vals: tplVals(HEADERS) },
       footer: { kind: E.footer, vals: tplVals(FOOTERS) },
       heading: { kind: E.heading, vals: tplVals(HEADINGS) },
       teacher: false, teacherKey: 'gv',
-      ex: clone(E.ex),
+      ex: { ...clone(E.ex), optionGap: 'leading' },
       qs: defaultsOf(QSTYLE),
       labels: defaultsOf(LABELS),
       start: {
@@ -514,18 +514,24 @@
     return withArgs(t.fn, args, indent);
   }
 
+  // Lề trái, phải riêng (marginLeft, marginRight) là tùy chọn; không có thì cả hai bằng marginX.
+  const marginL = (p) => p.marginLeft || p.marginX;
+  const marginR = (p) => p.marginRight || p.marginX;
   function marginCode(p) {
-    if (p.marginTop === p.marginBottom) return '(x: ' + p.marginX + ', y: ' + p.marginTop + ')';
-    return '(x: ' + p.marginX + ', top: ' + p.marginTop + ', bottom: ' + p.marginBottom + ')';
+    const l = marginL(p), r = marginR(p);
+    if (l !== r) return '(left: ' + l + ', right: ' + r + ', top: ' + p.marginTop + ', bottom: ' + p.marginBottom + ')';
+    if (p.marginTop === p.marginBottom) return '(x: ' + l + ', y: ' + p.marginTop + ')';
+    return '(x: ' + l + ', top: ' + p.marginTop + ', bottom: ' + p.marginBottom + ')';
   }
 
   function pageArgs(s, indent) {
     const E = ENGINE[s.engine], p = s.page, d = E.page, a = [];
     if (p.paper !== d.paper) a.push('paper: ' + q(p.paper));
-    if (p.marginX !== d.marginX || p.marginTop !== d.marginTop || p.marginBottom !== d.marginBottom) a.push('margin: ' + marginCode(p));
+    if (marginL(p) !== d.marginX || marginR(p) !== d.marginX || p.marginTop !== d.marginTop || p.marginBottom !== d.marginBottom) a.push('margin: ' + marginCode(p));
     if (p.font !== d.font) a.push('font: ' + (p.font.trim().startsWith('(') ? p.font : q(p.font)));
     if (p.fontSize !== d.fontSize) a.push('font-size: ' + p.fontSize);
     if (p.leading !== d.leading) a.push('leading: ' + p.leading);
+    if (p.fracSize && p.fracSize !== d.fracSize) a.push('frac-size: ' + q(p.fracSize));
     if (p.headerAscent !== d.headerAscent && p.headerAscent !== '') a.push('header-ascent: ' + p.headerAscent);
     if (p.footerDescent !== d.footerDescent && p.footerDescent !== '') a.push('footer-descent: ' + p.footerDescent);
     if (s.theme.mode === 'color') {
@@ -547,8 +553,8 @@
         if (v.slice().sort().join() !== d[k].slice().sort().join()) a.push(tk + ': (' + v.map(q).join(', ') + (v.length === 1 ? ',' : '') + ')');
         continue;
       }
-      if (String(v) === String(d[k]) || v === '') continue;
-      a.push(tk + ': ' + (typeof v === 'boolean' ? v : v));
+      if (v === undefined || String(v) === String(d[k]) || v === '') continue;
+      a.push(tk + ': ' + (k === 'optionGap' && !/^[\d.]/.test(String(v)) ? q(v) : v));
     }
     return a;
   }

@@ -106,6 +106,19 @@ Tham khảo [quy định manifest](https://github.com/typst/packages/blob/main/d
 [giấy phép](https://github.com/typst/packages/blob/main/docs/licensing.md) và
 [các file cần gửi](https://github.com/typst/packages/blob/main/docs/tips.md#what-to-commit-what-to-exclude).
 
+## Cấu trúc kho
+
+```
+vietphys.typ, typst.toml        điểm vào gói
+components/ layout/ themes/     mã nguồn gói
+examples/ tests/ scripts/       mẫu, kiểm thử, công cụ của gói
+preamble-builder/               trình tạo phần đầu tài liệu (Studio dùng chung)
+vietphys-studio/                app soạn thảo kiểu Word (hướng dẫn sử dụng: vietphys-studio/huong-dan/)
+du-an/                          mọi dự án tài liệu soạn bằng gói (xem du-an/README.md)
+```
+
+Tài liệu trong `du-an/<dự án>/` nạp gói qua `../../vietphys.typ` và biên dịch từ gốc kho với `--root .`.
+
 ## Tổ chức mã nguồn
 
 | Thành phần | File triển khai |
@@ -119,6 +132,8 @@ Tham khảo [quy định manifest](https://github.com/typst/packages/blob/main/d
 | State và truy vấn tiêu đề hiện tại | `components/document_state.typ` |
 | Hộp kiến thức, ghi chú, ảnh, công thức, đơn vị | `components/knowledge_box.typ`, `boxes.typ`, `media.typ`, `quantities.typ` |
 | Nhãn phần trình bày `vp-section` | `components/section.typ` |
+| Khối dạy học: hộp nhấn, ví dụ, tự luyện, cấp độ, bản GV/HS | `components/teaching.typ` |
+| Tính năng kiểu Word: bảng, ô đánh dấu, chữ hoa đầu, cột, quốc hiệu, chữ ký, chữ chìm; ảnh chụp màn hình đánh số, phím tắt (tài liệu hướng dẫn) | `components/word.typ` |
 | Khổ giấy, lề, font nội dung và chọn theme | `layout/page_setup.typ` |
 | Preset sách bài tập | `layout/workbook.typ` |
 | Header, footer và widget | `layout/headers.typ`, `footers.typ`, `header_widgets.typ` |

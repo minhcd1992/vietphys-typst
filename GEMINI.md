@@ -26,14 +26,14 @@
 - Không tự sinh README mới, báo cáo dài, TODO, kế hoạch, nhật kí phiên, script một lần, file demo/test/backup hoặc bản final-v2 nếu nhiệm vụ không cần chúng.
 - Khi nhập bài, chỉ cần file bài, module hình nếu có, nguồn nguyên văn và nhật kí hiệu đính theo cấu trúc sách. Cập nhật một nhật kí của bài, không tạo nhiều bản theo mỗi lần sửa.
 - Không tạo backup trùng lặp. Nếu thực sự cần bảo toàn bản trước sửa mà Git chưa lưu, lưu một bản có tên rõ trong nguon và giải thích lí do.
-- File phát sinh để kiểm tra đặt trong sbt-vat-li-10/.kiem-tra/bai-NN/. Với tác vụ thư viện không thuộc bài, dùng .kiem-tra/<ten-tac-vu>/ ở gốc. Không rải PNG/PDF/log/script thử vào thư mục bài, examples hoặc gốc dự án.
-- Dùng tên kết quả cố định: hoc-sinh.pdf, giao-vien.pdf; ghi đè kết quả kiểm tra do mình quản lí thay vì tạo chuỗi final/final2/fixed. PDF toàn sách có đường dẫn cố định sbt-vat-li-10/sbt-vat-li-10.pdf.
+- File phát sinh để kiểm tra đặt trong du-an/sbt-vat-li-10/.kiem-tra/bai-NN/. Với tác vụ thư viện không thuộc bài, dùng .kiem-tra/<ten-tac-vu>/ ở gốc. Không rải PNG/PDF/log/script thử vào thư mục bài, examples hoặc gốc dự án.
+- Dùng tên kết quả cố định: hoc-sinh.pdf, giao-vien.pdf; ghi đè kết quả kiểm tra do mình quản lí thay vì tạo chuỗi final/final2/fixed. PDF toàn sách có đường dẫn cố định du-an/sbt-vat-li-10/sbt-vat-li-10.pdf.
 - Theo dõi các file tạm tự tạo trong phiên. Sau khi xem hình, xóa đúng các ảnh/log/script tạm đó. Giữ PDF kiểm tra cuối và sản phẩm người dùng cần; nếu còn file chẩn đoán cần thiết, nói rõ.
 - Không xóa toàn bộ thư mục hoặc mọi file chưa theo dõi để “dọn rác”. Trước khi xóa, xác minh đường dẫn tuyệt đối thuộc vùng dự kiến và file thực sự do phiên này tạo. Trên Windows dùng PowerShell với -LiteralPath, không ghép lệnh xóa qua nhiều shell.
 
 ## Biên soạn và sửa bài Typst
 
-- Đọc sbt-vat-li-10/gemini-gem/KIEN-THUC-VIETPHYS.md và QUY-CHUAN-CODE.md khi viết nội dung/hình. Mã hiện hành có ưu tiên hơn snapshot.
+- Đọc du-an/sbt-vat-li-10/gemini-gem/KIEN-THUC-VIETPHYS.md và QUY-CHUAN-CODE.md khi viết nội dung/hình. Mã hiện hành có ưu tiên hơn snapshot.
 - Không áp dụng định dạng “xuất toàn bộ code trong chat” của Gemini Gem khi đang có quyền sửa workspace. Sửa trực tiếp file, rồi trả liên kết và tóm tắt.
 - File bài import cấu hình hiện có; giữ API, CeTZ 0.3.3 và cơ chế phân trang. Không tự thêm một wrapper riêng cho từng bài: đã có kiem-tra-bai.py và kiem-tra-bai.typ dùng chung.
 - Khi chỉ sửa một bài đã include, không sửa main.typ, chuong.typ, cau-hinh.typ hoặc thư viện nếu không có nguyên nhân liên quan được xác định.
@@ -43,7 +43,7 @@
 
 ## Kiểm chứng và kết thúc
 
-- Với bài NN, chạy từ gốc: python sbt-vat-li-10/gemini-gem/kiem-tra-bai.py NN --book
+- Với bài NN, chạy từ gốc: python du-an/sbt-vat-li-10/gemini-gem/kiem-tra-bai.py NN --book
 - Xem bản học sinh và giáo viên ở các trang bị ảnh hưởng: công thức, ô đáp án, bảng, nhãn hình và ngắt trang. Compiler qua không chứng minh vật lí đúng.
 - Với thay đổi thư viện/script, chạy kiểm tra phù hợp. Không tạo kiểm thử chỉ để sao chép lại triển khai; không chạy lại kiểm tra lớn khi không có thay đổi hay nghi vấn mới.
 - Không sửa assertion/khóa kỳ vọng chỉ để kiểm tra xanh. Tìm nguyên nhân trước.

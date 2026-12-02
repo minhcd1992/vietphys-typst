@@ -1,4 +1,6 @@
 *.pdf
+# PDF đề gốc trong thư mục nguon/ của mỗi dự án là dữ liệu gốc, cần sao lưu.
+!**/nguon/*.pdf
 *.log
 __pycache__/
 *.pyc
@@ -9,7 +11,7 @@ dist/
 
 # Temporary render checks; source images remain tracked.
 .kiem-tra/
-/bt-dien-tu/xuat/*.png
-/bai-bao-socrates-ai/kiem-tra/*.png
+/du-an/bt-dien-tu/xuat/*.png
+/du-an/bai-bao-socrates-ai/kiem-tra/*.png
 /examples/review-hierarchy-*.png
 /examples/academic-*.png

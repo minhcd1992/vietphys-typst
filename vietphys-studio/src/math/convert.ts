@@ -53,6 +53,8 @@ export function normalizeLatex(src: string): string {
     .replace(/\\(dfrac|tfrac|cfrac)(?![a-zA-Z])/g, '\\frac').replace(/\\[lr]vert(?![a-zA-Z])/g, '|').replace(/\\cdotp/g, '\\cdot')
     .replace(/\\displaylines/g, '').replace(/\\(displaystyle|textstyle|limits|nolimits)(?![a-zA-Z])/g, '')
     .replace(/\\vv(?![a-zA-Z])/g, '\\overrightarrow').replace(/\\[lr]Vert(?![a-zA-Z])/g, '\\|')
+    // Đơn vị kiểu 300\text{ K}: bỏ dấu cách trong \text, đặt khoảng mảnh chuẩn giữa số và đơn vị.
+    .replace(/(\d)\s*(?:\\[,;:!]|~|\\ )?\s*\\(?:text|mathrm)\{\s+/g, '$1\\,\\text{').replace(/\\text\{\s+/g, '\\text{')
     .replace(/\\textdegree/g, '\\degree ').replace(/\^\s*(\{\s*\\circ\s*\}|\\circ(?![a-zA-Z]))/g, '\\degree ').replace(/°/g, '\\degree ');
   return s;
 }

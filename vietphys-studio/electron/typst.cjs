@@ -6,6 +6,15 @@ const fs = require('node:fs');
 const fsp = require('node:fs/promises');
 const path = require('node:path');
 
+// Tệp trong kho tên "tree/<đường dẫn>": ghi đúng đường dẫn tương đối như cạnh tệp .typ gốc (mã giữ nguyên chữ).
+function assetTarget(dir, name) {
+  if (name.startsWith('tree/')) {
+    const rel = path.normalize(name.slice(5)).replace(/^([\\/])+/, '');
+    if (rel && !rel.startsWith('..') && !path.isAbsolute(rel)) return path.join(dir, rel);
+  }
+  return path.join(dir, 'assets', path.basename(name));
+}
+
 const LIB = { name: 'vietphys', version: '0.1.0' };
 const RUNTIME = ['typst.toml', 'vietphys.typ', 'components', 'layout', 'themes'];
 
@@ -67,8 +76,8 @@ function createTypst({ resourceDir, dataDir }) {
   async function writeProject(dir, source, assets) {
     await fsp.mkdir(path.join(dir, 'assets'), { recursive: true });
     for (const [name, b64] of Object.entries(assets || {})) {
-      const file = path.join(dir, 'assets', path.basename(name));
-      if (!fs.existsSync(file)) await fsp.writeFile(file, Buffer.from(b64, 'base64'));
+      const file = assetTarget(dir, name);
+      if (!fs.existsSync(file)) { await fsp.mkdir(path.dirname(file), { recursive: true }); await fsp.writeFile(file, Buffer.from(b64, 'base64')); }
     }
     const main = path.join(dir, 'main.typ');
     await fsp.writeFile(main, source, 'utf8');

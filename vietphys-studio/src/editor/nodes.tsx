@@ -4,18 +4,20 @@ import { NodeViewContent, NodeViewWrapper, ReactNodeViewRenderer, type NodeViewP
 import { Fragment } from '@tiptap/pm/model';
 import { TextSelection } from '@tiptap/pm/state';
 import { useEffect, useRef, useState } from 'react';
-import { AlignCenter, AlignLeft, AlignRight, ArrowDown, ArrowUp, Copy, ImagePlus, Pencil, Plus, Settings2, Trash2, X } from 'lucide-react';
+import { AlignCenter, AlignLeft, AlignRight, ArrowDown, ArrowUp, Copy, ImagePlus, Pencil, PenTool, Plus, Settings2, Trash2, X } from 'lucide-react';
 import G from '../gen.ts';
 import { CALLOUTS } from '../export/typst.ts';
 import { assets } from '../store.ts';
 import { mimeOf } from '../export/docx.ts';
 import { Writer } from '../export/typst.ts';
 import type { Figure } from '../types.ts';
+import { BankBadge } from '../ui/Bank.tsx';
 
 // Giao diện đăng ký các hộp thoại dùng trong khối.
 export const blockUi: {
   editFigure: ((f: Partial<Figure> & Record<string, any>, done: (f: any) => void, opts?: { forQuestion?: boolean }) => void) | null;
   draw: ((f: any, done: (f: any) => void) => void) | null;
+  groupAdd?: ((pos: number) => void) | null; ungroup?: ((pos: number) => void) | null;
 } = { editFigure: null, draw: null };
 
 const stop = (e: React.SyntheticEvent) => e.stopPropagation();
@@ -97,14 +99,18 @@ export const VpInstructions = Node.create({
 
 // ---------- Hộp kiến thức ----------
 export const BOX_KINDS: [string, string][] = [['definition', 'Định nghĩa'], ['theorem', 'Định lí'], ['note', 'Ghi chú'], ['warning', 'Lưu ý'], ['sticky', 'Giấy nhớ'], ...Object.entries(CALLOUTS).map(([k, v]): [string, string] => [k, v.label])];
-function BoxView({ node, updateAttributes, deleteNode }: NodeViewProps) {
+// Bản xuất có khối: mọi bản, chỉ bản giáo viên, chỉ bản học sinh.
+export const SHOWS: [string, string][] = [['always', 'Mọi bản'], ['teacher', 'Chỉ bản GV'], ['student', 'Chỉ bản HS']];
+function BoxView({ node, updateAttributes, deleteNode, getPos }: NodeViewProps) {
   return (
-    <NodeViewWrapper className={'vp-box kind-' + (CALLOUTS[node.attrs.kind] ? 'callout' : node.attrs.kind)} style={CALLOUTS[node.attrs.kind] ? { '--c': (node.attrs.color || CALLOUTS[node.attrs.kind].color) === 'theme' ? 'var(--theme)' : node.attrs.color || CALLOUTS[node.attrs.kind].color } as any : undefined}>
+    <NodeViewWrapper className={'vp-box kind-' + (CALLOUTS[node.attrs.kind] ? 'callout' : node.attrs.kind) + ' show-' + (node.attrs.show || 'always')} data-show={node.attrs.show === 'teacher' ? 'Chỉ bản giáo viên' : node.attrs.show === 'student' ? 'Chỉ bản học sinh' : undefined} style={CALLOUTS[node.attrs.kind] ? { '--c': (node.attrs.color || CALLOUTS[node.attrs.kind].color) === 'theme' ? 'var(--theme)' : node.attrs.color || CALLOUTS[node.attrs.kind].color } as any : undefined}>
       <div className="vp-box-head" contentEditable={false} onKeyDown={stop}>
         <TextInput className="bare box-title" value={node.attrs.title} onChange={(v) => updateAttributes({ title: v })} placeholder="Tiêu đề hộp" />
         <span className="block-tools">
           {node.attrs.kind === 'callout' && <input type="color" title="Màu khung" value={node.attrs.color || CALLOUTS.callout.color} onChange={(e) => updateAttributes({ color: e.target.value.toUpperCase() })} />}
-          <select value={node.attrs.kind} onChange={(e) => { const k = e.target.value, old = CALLOUTS[node.attrs.kind]?.title; updateAttributes({ kind: k, color: null, ...(CALLOUTS[k] && (!node.attrs.title || node.attrs.title === old) ? { title: CALLOUTS[k].title } : {}) }); }}>{BOX_KINDS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
+          <select value={node.attrs.kind} onChange={(e) => { const k = e.target.value, old = CALLOUTS[node.attrs.kind]?.title; updateAttributes({ kind: k, color: null, ...(k === 'teacher' ? { show: 'teacher' } : node.attrs.kind === 'teacher' ? { show: 'always' } : {}), ...(CALLOUTS[k] && (!node.attrs.title || node.attrs.title === old) ? { title: CALLOUTS[k].title } : {}) }); }}>{BOX_KINDS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
+          <select value={node.attrs.show || 'always'} title="Khối này hiện ở bản nào" onChange={(e) => updateAttributes({ show: e.target.value })}>{SHOWS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
+          <BankBadge id={node.attrs.bankId} rev={node.attrs.bankRev} getPos={getPos as any} />
           <button onMouseDown={keep} onClick={() => deleteNode()} title="Xóa hộp"><Trash2 size={14} /></button>
         </span>
       </div>
@@ -114,7 +120,7 @@ function BoxView({ node, updateAttributes, deleteNode }: NodeViewProps) {
 }
 export const VpBox = Node.create({
   name: 'vpBox', group: 'block', content: 'flow+', defining: true, isolating: true,
-  addAttributes: () => simpleAttrs({ kind: 'definition', title: '', color: null }),
+  addAttributes: () => simpleAttrs({ kind: 'definition', title: '', color: null, show: 'always', bankId: null, bankRev: null }),
   parseHTML: () => [{ tag: 'div[data-vp-box]' }],
   renderHTML: ({ HTMLAttributes }) => ['div', mergeAttributes(HTMLAttributes, { 'data-vp-box': '' }), 0],
   addNodeView() { return ReactNodeViewRenderer(BoxView); },
@@ -123,8 +129,11 @@ export const VpBox = Node.create({
 // ---------- Hình ----------
 const snippetCache = new Map<string, { svg?: string; error?: string }>();
 export const clearSnippets = () => snippetCache.clear();
+// Phần khai báo của tài liệu nhập từ .typ độc lập (màu, hàm riêng…) để hình mã Typst xem trước được trong khung soạn.
+let snippetPrelude = '';
+export const setSnippetPrelude = (p: string) => { if (p !== snippetPrelude) { snippetPrelude = p; snippetCache.clear(); } };
 export function useSnippet(f: Figure | null): { svg?: string; error?: string; loading?: boolean } {
-  const key = f && f.kind !== 'image' ? JSON.stringify([f.kind, f.code, f.scale]) : '';
+  const key = f && f.kind !== 'image' ? JSON.stringify([f.kind, f.code, f.scale, f.kind === 'typst' ? snippetPrelude : '']) : '';
   const [r, setR] = useState<{ svg?: string; error?: string; loading?: boolean }>(() => snippetCache.get(key) || { loading: !!key });
   useEffect(() => {
     if (!key || !f) return;
@@ -133,8 +142,21 @@ export function useSnippet(f: Figure | null): { svg?: string; error?: string; lo
     setR((old) => ({ ...old, loading: true }));
     let alive = true;
     const t = setTimeout(async () => {
-      const code = f.kind !== 'typst' ? '#' + new Writer({}).figureExpr(f) : `#block(width: 480pt)[\n${f.code || ''}\n]`;
-      const res = await window.vps.typst.snippet({ code, assets: assets.all() });
+      // Thiết lập trang (#set page, #page) không được nằm trong khối: xem trước nguyên mã.
+      const body = String(f.code || '');
+      const wrap = (c: string) => (/#(set\s+)?page\b/.test(c) ? `${snippetPrelude}\n${c}` : `${snippetPrelude}#block(width: 480pt)[\n${c}\n]`);
+      const code = f.kind !== 'typst' ? '#' + new Writer({}).figureExpr(f) : wrap(body);
+      let res = await window.vps.typst.snippet({ code, assets: assets.all() });
+      // Hàm riêng có ngắt trang/thiết lập trang bên trong (slide, trang bìa…): xem trước không bọc khối.
+      if (!res.ok && f.kind === 'typst' && /not allowed inside of containers/.test(res.error || '')) res = await window.vps.typst.snippet({ code: `${snippetPrelude}\n${body}`, assets: assets.all() });
+      // Tham chiếu tới nhãn ở chỗ khác trong tài liệu: khung xem trước chỉ có khối này, ghi tạm tên nhãn.
+      // (@nhãn thành chữ xám; nhãn được link(...) tới thì đặt một mốc ẩn mang nhãn đó.)
+      const stub = body.replace(/(^|[^\p{L}\d\\])@([\p{L}\d_:.-]*[\p{L}\d_])/gu, '$1#text(fill: gray)[$2]').replace(/\bref\(<([^>]+)>\)/g, 'text(fill: gray)[$1]');
+      const missing = new Set<string>();
+      for (let k = 0; k < 4 && !res.ok && f.kind === 'typst' && /label `<[^>]+>` does not exist/.test(res.error || ''); k++) {
+        for (const m of (res.error || '').matchAll(/label `<([^>]+)>` does not exist/g)) missing.add(m[1]);
+        res = await window.vps.typst.snippet({ code: wrap(stub) + [...missing].map((l) => `\n#metadata(none) <${l}>`).join(''), assets: assets.all() });
+      }
       const val = res.ok ? { svg: 'data:image/svg+xml;utf8,' + encodeURIComponent(res.data!) } : { error: res.error };
       snippetCache.set(key, val);
       if (alive) setR(val);
@@ -159,10 +181,22 @@ export function FigurePreview({ fig, fit }: { fig: Figure; fit?: boolean }) {
 function FigureView({ node, updateAttributes, deleteNode, selected }: NodeViewProps) {
   const a = node.attrs as any;
   const edit = () => (a.kind === 'draw' ? blockUi.draw : blockUi.editFigure)?.(a, (f: any) => updateAttributes(f));
+  // Đường kẻ đặt tự do (#place … line(…), từ Word): vẽ đúng chỗ, không chiếm dòng như khi dựng.
+  const pl = a.kind === 'typst' ? /^#place\((top \+ left|left), dx: (-?[\d.]+)cm, dy: (-?[\d.]+)cm(?: - ([\d.]+)em)?, line\(length: ([\d.]+)cm, stroke: ([\d.]+)pt\)\)$/.exec(String(a.code || '').trim()) : null;
+  if (pl) {
+    const inCell = pl[1] === 'top + left';
+    return (
+      <NodeViewWrapper className={'vp-figure vp-placed' + (inCell ? ' in-cell' : '') + (selected ? ' selected' : '')} data-drag-handle onDoubleClick={edit}>
+        <div className="vp-placed-line" contentEditable={false} title="Đường kẻ (nhấp đúp để sửa mã; Delete để xóa)"
+          style={{ left: pl[2] + 'cm', top: `calc(${pl[3]}cm - ${pl[4] || 0}em)`, width: pl[5] + 'cm', borderTopWidth: Math.max(1, Number(pl[6]) * 1.33) + 'px' }} />
+      </NodeViewWrapper>
+    );
+  }
   return (
     <NodeViewWrapper className={'vp-figure' + (selected ? ' selected' : '')} style={{ textAlign: a.align }} data-drag-handle onDoubleClick={edit}>
       {a.kind === 'typst' && <span className="code-badge" contentEditable={false}>Typst</span>}
       <FigurePreview fig={a} />
+      {selected && a.kind === 'draw' && <button className="fig-edit-big" contentEditable={false} onMouseDown={keep} onClick={edit} title="Mở bảng vẽ lớn để sửa (hoặc nhấp đúp vào hình)"><PenTool size={15} />Sửa trên bảng vẽ</button>}
       <div className="block-tools" contentEditable={false}>
         {(a.kind === 'draw' || a.kind === 'cetz') && <label className="range" title="Cỡ hình"><input type="range" min={0.4} max={2} step={0.05} value={a.scale || 1} onChange={(e) => updateAttributes({ scale: Number(e.target.value) })} />{Math.round((a.scale || 1) * 100)}%</label>}
         {a.kind === 'image' && <label className="range" title="Độ rộng"><input type="range" min={10} max={100} step={5} value={a.width} onChange={(e) => updateAttributes({ width: Number(e.target.value), natural: false })} />{a.width}%</label>}
@@ -223,10 +257,12 @@ function QuestionView({ node, updateAttributes, deleteNode, editor, getPos, sele
   const pos = () => getPos() as number;
   const move = (dir: -1 | 1) => {
     const p = pos(), { doc, tr } = editor.state;
-    const i = doc.resolve(p).index();
+    const $p = doc.resolve(p), parent = $p.parent;
+    const i = $p.index();
     const other = i + dir;
-    if (other < 0 || other >= doc.childCount) return;
-    const sib = doc.child(other);
+    if (other < 0 || other >= parent.childCount) return;
+    const sib = parent.child(other);
+    if (parent.type.name === 'vpGroup' && sib.type.name !== 'vpQuestion') return; // không vượt lên trên đoạn dẫn
     const [from, to, frag] = dir < 0 ? [p - sib.nodeSize, p + node.nodeSize, [node, sib]] : [p, p + node.nodeSize + sib.nodeSize, [sib, node]];
     editor.view.dispatch(tr.replaceWith(from, to, Fragment.fromArray(frag as any)).scrollIntoView());
   };
@@ -258,6 +294,7 @@ function QuestionView({ node, updateAttributes, deleteNode, editor, getPos, sele
         <span className="spacer" />
         <button onMouseDown={keep} title="Ảnh / hình vẽ kèm câu hỏi" className={a.fig ? 'on' : ''}
           onClick={() => blockUi.editFigure?.(a.fig || { kind: 'cetz', code: '' }, (f) => updateAttributes({ fig: f }), { forQuestion: true })}><ImagePlus size={14} /></button>
+        <BankBadge id={a.bankId} rev={a.bankRev} getPos={getPos as any} />
         <button onMouseDown={keep} title="Tùy chọn câu" className={open ? 'on' : ''} onClick={() => setOpen(!open)}><Settings2 size={14} /></button>
         <button onMouseDown={keep} title="Lên" onClick={() => move(-1)}><ArrowUp size={14} /></button>
         <button onMouseDown={keep} title="Xuống" onClick={() => move(1)}><ArrowDown size={14} /></button>
@@ -295,7 +332,7 @@ function QuestionView({ node, updateAttributes, deleteNode, editor, getPos, sele
 
 export const VpQuestion = Node.create({
   name: 'vpQuestion', group: 'block', content: 'qStem (qOption+ | qStatement+)? qSolution', defining: true, isolating: true, draggable: true,
-  addAttributes: () => simpleAttrs({ qtype: 'mcq', ans: '', level: null, source: null, points: null, lines: null, boxes: 4, prefix: null, keepTogether: false, fig: null, imageSide: 'right', imageRatio: 0.45, imageScope: 'stem' }),
+  addAttributes: () => simpleAttrs({ qtype: 'mcq', ans: '', level: null, source: null, points: null, lines: null, boxes: 4, prefix: null, keepTogether: false, fig: null, imageSide: 'right', imageRatio: 0.45, imageScope: 'stem', bankId: null, bankRev: null, topic: null, lockPos: false, lockOptions: false }),
   parseHTML: () => [{ tag: 'div[data-vp-question]' }],
   renderHTML: ({ HTMLAttributes }) => ['div', mergeAttributes(HTMLAttributes, { 'data-vp-question': '' }), 0],
   addNodeView() { return ReactNodeViewRenderer(QuestionView); },
@@ -416,21 +453,49 @@ export const QStatement = Node.create({
 });
 
 // ---------- Đáp án, lời giải, ngắt trang, cột ----------
-function AutoView({ node, updateAttributes, deleteNode, selected }: NodeViewProps) {
+// Đáp án từng câu trong tài liệu (để khối Bảng đáp án hiện đúng nội dung sẽ in, như Word).
+function answerList(doc: any): { n: number; type: string; ans: string }[] {
+  const out: { n: number; type: string; ans: string }[] = [];
+  let n = 0;
+  doc.descendants((q: any) => {
+    if (q.type.name === 'vpInstructions' && q.attrs.reset) n = 0;
+    if (q.type.name !== 'vpQuestion') return true;
+    n++;
+    const t = q.attrs.qtype;
+    let ans = '';
+    if (t === 'mcq') q.forEach((c: any, _o: number, i: number) => { if (c.type.name === 'qOption' && c.attrs.correct) ans = String.fromCharCode(64 + i); });
+    else if (t === 'tf') { const v: string[] = []; q.forEach((c: any) => { if (c.type.name === 'qStatement') v.push(c.attrs.value || '·'); }); ans = v.join(''); }
+    else ans = q.attrs.ans || '';
+    out.push({ n, type: t, ans });
+    return false;
+  });
+  return out;
+}
+function AutoView({ node, updateAttributes, deleteNode, selected, editor }: NodeViewProps) {
   const keys = node.type.name === 'vpKeys';
+  const list = keys ? answerList(editor.state.doc) : [];
+  const groups = (['mcq', 'tf', 'short', 'essay'] as const).map((t) => [t, list.filter((x) => x.type === t)] as const).filter(([, l]) => l.length);
+  const NAME: Record<string, string> = { mcq: 'Trắc nghiệm', tf: 'Đúng/Sai', short: 'Trả lời ngắn', essay: 'Tự luận' };
   return (
-    <NodeViewWrapper className={'vp-auto' + (selected ? ' selected' : '')} data-drag-handle>
-      <span>{keys ? 'Bảng đáp án nhanh' : 'Hướng dẫn giải chi tiết'}</span>
-      <select value={node.attrs.scope} onChange={(e) => updateAttributes({ scope: e.target.value })}>
-        <option value="all">Toàn tài liệu</option><option value="chapter">Chương hiện tại</option><option value="lesson">Bài hiện tại</option><option value="batch">Từ lần in trước</option>
-      </select>
-      <button onMouseDown={keep} onClick={() => deleteNode()} title="Xóa"><Trash2 size={14} /></button>
+    <NodeViewWrapper className={'vp-auto' + (keys ? ' keys' : '') + (selected ? ' selected' : '')} data-drag-handle title="Khối tự sinh: nội dung lấy từ các câu hỏi trong bài">
+      <div className="vp-auto-bar" contentEditable={false}>
+        <b>{keys ? 'BẢNG ĐÁP ÁN NHANH' : 'HƯỚNG DẪN GIẢI CHI TIẾT'}</b>
+        <select value={node.attrs.scope} onChange={(e) => updateAttributes({ scope: e.target.value })} title="Phạm vi câu hỏi">
+          <option value="all">Toàn tài liệu</option><option value="chapter">Chương hiện tại</option><option value="lesson">Bài hiện tại</option><option value="batch">Từ lần in trước</option>
+        </select>
+        {keys && <label title="Số cột của bảng trắc nghiệm">Cột TN <select value={node.attrs.mcqColumns || '5'} onChange={(e) => updateAttributes({ mcqColumns: e.target.value })}>{['3', '4', '5', '6', '8', '10'].map((x) => <option key={x}>{x}</option>)}</select></label>}
+        {keys && <label title="Số cột của bảng trả lời ngắn">Cột TLN <select value={node.attrs.shortColumns || '4'} onChange={(e) => updateAttributes({ shortColumns: e.target.value })}>{['2', '3', '4', '5', '6'].map((x) => <option key={x}>{x}</option>)}</select></label>}
+        <button onMouseDown={keep} onClick={() => deleteNode()} title="Xóa khối"><Trash2 size={14} /></button>
+      </div>
+      {keys && (groups.length ? groups.map(([t, l]) => <div key={t} className="vp-auto-keys"><i>{NAME[t]}</i>{l.map((x) => <span key={x.n} className={x.ans ? '' : 'miss'}><em>{x.n}</em>{x.ans || '?'}</span>)}</div>)
+        : <div className="vp-auto-note">Chưa có câu hỏi nào — đáp án sẽ tự điền khi thêm câu.</div>)}
+      {!keys && <div className="vp-auto-note">Lời giải của các câu hỏi trong bài được gom và in tại đây.</div>}
     </NodeViewWrapper>
   );
 }
 const auto = (name: string) => Node.create({
   name, group: 'block', atom: true, draggable: true,
-  addAttributes: () => simpleAttrs({ scope: 'all' }),
+  addAttributes: () => simpleAttrs(name === 'vpKeys' ? { scope: 'all', mcqColumns: '5', shortColumns: '4' } : { scope: 'all' }),
   parseHTML: () => [{ tag: `div[data-${name.toLowerCase()}]` }],
   renderHTML: ({ HTMLAttributes }) => ['div', mergeAttributes(HTMLAttributes, { ['data-' + name.toLowerCase()]: '' })],
   addNodeView() { return ReactNodeViewRenderer(AutoView); },
@@ -446,9 +511,14 @@ export const PageBreak = Node.create({
 });
 export const Columns = Node.create({
   name: 'columns', group: 'block flow', content: 'column{2,4}', isolating: true,
-  addAttributes: () => simpleAttrs({ spec: null }),
+  addAttributes: () => simpleAttrs({ spec: null, gap: null }),
   parseHTML: () => [{ tag: 'div[data-columns]' }],
-  renderHTML: ({ HTMLAttributes }) => ['div', mergeAttributes(HTMLAttributes, { 'data-columns': '', class: 'vp-columns' + (/auto/.test(HTMLAttributes['data-spec'] || '') ? ' uneven' : '') }), 0],
+  renderHTML: ({ node, HTMLAttributes }) => {
+    // Tỉ lệ cột (1fr, 2fr…) và khoảng cách hiện đúng như bản in.
+    const fr = String(node.attrs.spec || '').match(/[\d.]+(?=fr)/g);
+    const style = [fr && fr.length === node.childCount ? `--col-tpl: ${fr.map((x) => x + 'fr').join(' ')}` : '', node.attrs.gap ? `gap: ${node.attrs.gap}` : ''].filter(Boolean).join('; ');
+    return ['div', mergeAttributes(HTMLAttributes, { 'data-columns': '', class: 'vp-columns' + (/auto/.test(HTMLAttributes['data-spec'] || '') ? ' uneven' : '') + (style.includes('--col-tpl') ? ' ratio' : ''), ...(style ? { style } : {}) }), 0];
+  },
 });
 export const Column = Node.create({
   name: 'column', content: 'flow+', isolating: true,
@@ -457,7 +527,7 @@ export const Column = Node.create({
 });
 
 // ---------- Ví dụ có lời giải ----------
-function ExampleView({ node, updateAttributes, deleteNode }: NodeViewProps) {
+function ExampleView({ node, updateAttributes, deleteNode, getPos }: NodeViewProps) {
   const a = node.attrs as any;
   return (
     <NodeViewWrapper className="vp-example">
@@ -468,6 +538,7 @@ function ExampleView({ node, updateAttributes, deleteNode }: NodeViewProps) {
           <select value={a.show} onChange={(e) => updateAttributes({ show: e.target.value })} title="Lời giải hiện ở bản nào">
             <option value="always">Lời giải: mọi bản</option><option value="teacher">Lời giải: chỉ bản giáo viên</option>
           </select>
+          <BankBadge id={a.bankId} rev={a.bankRev} getPos={getPos as any} />
           <button onMouseDown={keep} onClick={() => deleteNode()} title="Xóa ví dụ"><Trash2 size={14} /></button>
         </span>
       </div>
@@ -477,7 +548,7 @@ function ExampleView({ node, updateAttributes, deleteNode }: NodeViewProps) {
 }
 export const VpExample = Node.create({
   name: 'vpExample', group: 'block', content: 'exStem exSolution', defining: true, isolating: true, draggable: true,
-  addAttributes: () => simpleAttrs({ num: '', label: 'Ví dụ', show: 'always' }),
+  addAttributes: () => simpleAttrs({ num: '', label: 'Ví dụ', show: 'always', bankId: null, bankRev: null }),
   parseHTML: () => [{ tag: 'div[data-vp-example]' }],
   renderHTML: ({ HTMLAttributes }) => ['div', mergeAttributes(HTMLAttributes, { 'data-vp-example': '' }), 0],
   addNodeView() { return ReactNodeViewRenderer(ExampleView); },
@@ -501,4 +572,76 @@ export const Badge = Mark.create({
   addAttributes: () => ({ color: { default: '#C2410C', parseHTML: (el: HTMLElement) => el.getAttribute('data-badge') || '#C2410C', renderHTML: (a: any) => ({ 'data-badge': a.color, style: `--b:${a.color}` }) } }),
   parseHTML: () => [{ tag: 'span[data-badge]' }],
   renderHTML: ({ HTMLAttributes }) => ['span', mergeAttributes(HTMLAttributes, { class: 'vp-badge' }), 0],
+});
+
+// ---------- Nhóm câu dùng chung đoạn dẫn ----------
+// Đoạn dẫn (thông tin, hình, bảng) đi liền các câu của nó; khi trộn đề cả nhóm di chuyển cùng nhau.
+export function groupAddQuestion(view: any, pos: number, qtype = 'mcq') {
+  const g = view.state.doc.nodeAt(pos);
+  if (!g) return;
+  const end = pos + g.nodeSize - 1;
+  const q = view.state.schema.nodeFromJSON(questionJSON(qtype));
+  const tr = view.state.tr.insert(end, q);
+  view.dispatch(tr.setSelection(TextSelection.near(tr.doc.resolve(end + 3))).scrollIntoView());
+  view.focus();
+}
+export function ungroup(view: any, pos: number) {
+  const g = view.state.doc.nodeAt(pos);
+  if (!g) return;
+  const out: any[] = [];
+  g.forEach((c: any) => { if (c.type.name === 'groupLead') c.forEach((x: any) => out.push(x)); else out.push(c); });
+  view.dispatch(view.state.tr.replaceWith(pos, pos + g.nodeSize, Fragment.fromArray(out)));
+}
+// Gộp các câu hỏi liền nhau trong vùng chọn (ở cấp tài liệu) thành một nhóm có đoạn dẫn trống.
+export function makeGroup(view: any): boolean {
+  const { state } = view;
+  const { from, to } = state.selection;
+  const doc = state.doc;
+  let first = -1, last = -1;
+  doc.forEach((n: any, p: number, i: number) => { if (p + n.nodeSize > from && p < Math.max(to, from + 1) && n.type.name === 'vpQuestion') { if (first < 0) first = i; last = i; } });
+  if (first < 0) {
+    // Con trỏ không ở câu nào: tạo nhóm mới với hai câu trắc nghiệm.
+    const node = state.schema.nodeFromJSON(groupJSON());
+    const at = state.selection.$from.depth ? state.selection.$from.after(1) : from;
+    view.dispatch(state.tr.insert(at, node).scrollIntoView());
+    return true;
+  }
+  let start = 0, end = 0;
+  const qs: any[] = [];
+  doc.forEach((n: any, p: number, i: number) => { if (i === first) start = p; if (i >= first && i <= last) { if (n.type.name !== 'vpQuestion') return; qs.push(n); end = p + n.nodeSize; } });
+  const lead = state.schema.nodes.groupLead.create(null, state.schema.nodes.paragraph.create());
+  view.dispatch(state.tr.replaceWith(start, end, state.schema.nodes.vpGroup.create(null, [lead, ...qs])).scrollIntoView());
+  return true;
+}
+export const groupJSON = () => ({ type: 'vpGroup', attrs: {}, content: [{ type: 'groupLead', content: [{ type: 'paragraph' }] }, questionJSON('mcq'), questionJSON('mcq')] });
+
+function GroupView({ node, editor, getPos, updateAttributes }: NodeViewProps) {
+  let n = 0;
+  node.forEach((c) => { if (c.type.name === 'vpQuestion') n++; });
+  return (
+    <NodeViewWrapper className="vp-group">
+      <div className="g-bar" contentEditable={false} onKeyDown={stop}>
+        <span className="q-grip" data-drag-handle title="Kéo để di chuyển cả nhóm">⋮⋮</span>
+        <b>Nhóm {n} câu dùng chung đoạn dẫn</b>
+        <label title="Tự ghi câu dẫn với số câu"><input type="checkbox" checked={node.attrs.autoLabel !== false} onChange={(e) => updateAttributes({ autoLabel: e.target.checked })} />tự ghi “Sử dụng các thông tin sau…”</label>
+        <span className="spacer" />
+        <select value="" onChange={(e) => { if (e.target.value) groupAddQuestion(editor.view, getPos() as number, e.target.value); }}><option value="">+ Thêm câu…</option>{QTYPES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
+        <BankBadge id={node.attrs.bankId} rev={node.attrs.bankRev} getPos={getPos as any} />
+        <button onMouseDown={keep} title="Tách nhóm: giữ nguyên đoạn dẫn và các câu" onClick={() => ungroup(editor.view, getPos() as number)}>Tách nhóm</button>
+      </div>
+      <NodeViewContent className="g-content" />
+    </NodeViewWrapper>
+  );
+}
+export const VpGroup = Node.create({
+  name: 'vpGroup', group: 'block', content: 'groupLead vpQuestion+', defining: true, isolating: true, draggable: true,
+  addAttributes: () => simpleAttrs({ autoLabel: true, lockPos: false, bankId: null, bankRev: null }),
+  parseHTML: () => [{ tag: 'div[data-vp-group]' }],
+  renderHTML: ({ HTMLAttributes }) => ['div', mergeAttributes(HTMLAttributes, { 'data-vp-group': '' }), 0],
+  addNodeView() { return ReactNodeViewRenderer(GroupView); },
+});
+export const GroupLead = Node.create({
+  name: 'groupLead', content: 'flow+', defining: true, isolating: true, selectable: false,
+  parseHTML: () => [{ tag: 'div[data-group-lead]' }],
+  renderHTML: ({ HTMLAttributes }) => ['div', mergeAttributes(HTMLAttributes, { 'data-group-lead': '', class: 'g-lead' }), 0],
 });

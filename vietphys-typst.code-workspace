@@ -7,5 +7,16 @@
 			"path": "../Typst document"
 		}
 	],
-	"settings": {}
+	"settings": {
+		// Ẩn thư mục sinh ra khi build/kiểm tra khỏi khung Explorer (tệp vẫn còn trên ổ đĩa).
+		"files.exclude": {
+			"**/.kiem-tra": true,
+			"**/__pycache__": true,
+			"**/node_modules": true,
+			"dist": true,
+			"vietphys-studio/release": true,
+			"vietphys-studio/out": true,
+			"vietphys-studio/resources": true
+		}
+	}
 }

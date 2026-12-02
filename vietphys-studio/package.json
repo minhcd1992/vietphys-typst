@@ -1,7 +1,7 @@
 {
   "name": "vietphys-studio",
   "productName": "Vietphys Studio",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Trình soạn thảo tài liệu Vật lí theo cấu trúc vietphys, xuất PDF và Word.",
   "author": "Chung Diệu Minh",

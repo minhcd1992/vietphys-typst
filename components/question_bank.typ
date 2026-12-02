@@ -54,6 +54,9 @@
 #let _vp-exercise-defaults = (
   q-spacing: auto, stem-spacing: 12pt, line-spacing: 1.2em, lines-above: 8pt,
   keep-first-line: false, keep-together: (), tf-inset: auto, instruction-gap: 12pt,
+  // Khoảng cách giữa các hàng phương án trắc nghiệm. auto: như cũ (thoáng, hợp khi nhiều phương án một hàng);
+  // "leading": bằng giãn dòng của đoạn văn (các dòng cách đều như đề in); hoặc một độ dài.
+  option-gap: auto,
   show-answers: auto, show-solutions: auto, show-levels: auto, show-sources: auto,
 )
 #let _vp-exercise-style = state("vp-exercise-style", _vp-exercise-defaults)
@@ -370,7 +373,7 @@
 #let vp-question(
   stem, listEs: (), items: none, num-style: auto, type: "mcq", options: (), statements: (), ans: none, ans-tf: (), sol: none, level: none, source: none, stem2: none, image-scope: "stem",
   prefix: auto, points: none, data: none,
-  q-spacing: auto, stem-spacing: auto, keep-first-line: auto,
+  q-spacing: auto, stem-spacing: auto, keep-first-line: auto, option-gap: auto,
   line-spacing: auto, lines-above: auto, tf-inset: auto, breakable: auto,
   short-boxes: 4, short-fields: (),
 
@@ -398,6 +401,8 @@
     let line-spacing = if line-spacing == auto { layout-style.line-spacing } else { line-spacing }
     let lines-above = if lines-above == auto { layout-style.lines-above } else { lines-above }
     let tf-inset = if tf-inset == auto { layout-style.tf-inset } else { tf-inset }
+    let option-gap = if option-gap == auto { layout-style.at("option-gap", default: auto) } else { option-gap }
+    let option-gap = if option-gap == "leading" { par.leading } else { option-gap }
     let breakable = if breakable == auto { not layout-style.keep-together.contains(type) } else { breakable }
     let index = vp-q-counter.get().first()
     let num-format = if num-style == auto { vp-q-num-style.get() } else { num-style }
@@ -561,18 +566,19 @@
           // Keep the marker on the first text baseline, including tall fractions.
           // Wrapped lines retain the same indent as the option's first word.
           let marker-width = measure(marker).width
-          box(width: col-width, inset: (y: 6pt),
+          box(width: col-width, inset: (y: if option-gap == auto { 6pt } else { 0pt }),
             par(first-line-indent: 0pt, hanging-indent: marker-width + 3pt)[
               #marker#h(3pt)#opt-content
             ])
         })
       // Inline boxes share their first baseline across each row. Grid top/center
       // alignment cannot keep labels level when only one option has a fraction.
-      grid(
-        columns: (1fr,), row-gutter: 12pt,
+      let rows = grid(
+        columns: (1fr,), row-gutter: if option-gap == auto { 12pt } else { option-gap },
         ..cells.chunks(cols-count).map(row =>
           par(first-line-indent: 0pt, hanging-indent: 0pt)[#row.join(h(12pt))]),
       )
+      if option-gap == auto { rows } else { pad(top: 5pt, bottom: 3pt, rows) }
     }) } else if type == "tf" [
       #_render-tf(statements, tf-style, final-tf-header, tf-header-color, tf-border, tf-row-bg, ans-tf, is-ans, final-tf-correct, final-tf-wrong, final-ans-mark-bg, final-ans-mark-border, final-ans-mark-width, inset: tf-inset, labels: labels)
     ] else if type == "short" [

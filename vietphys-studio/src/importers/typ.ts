@@ -63,6 +63,7 @@ function skipExpr(s: string, i: number): number {
       return el ? skipExpr(s, j + el[0].indexOf('else') + 3 - (el[1] ? 0 : 0)) : j;
     }
     while (j < s.length && s[j] !== '\n' && s[j] !== ';' && s[j] !== ']') {
+      if (s.startsWith('//', j) && s[j - 1] !== ':') break; // chú thích cuối dòng không thuộc câu lệnh
       if (s[j] === '(' || s[j] === '{') j = skipCode(s, j);
       else if (s[j] === '[') j = skipContent(s, j);
       else if (s[j] === '"') j = skipString(s, j);
@@ -134,9 +135,14 @@ const captionText = (markup: string): string => {
 const arr = (v?: string): string[] => (v && v.trim()[0] === '(' ? splitArgs(v.trim().slice(1, -1)).pos : []);
 const unwrap = (v: string): string => (v[0] === '[' ? v.slice(1, -1) : v[0] === '"' ? str(v).replace(/([*_#$])/g, '\\$1') : '#' + v);
 
-const STD = new Set(['align', 'block', 'box', 'grid', 'table', 'text', 'stack', 'rect', 'circle', 'line', 'v', 'h', 'pad', 'place', 'figure', 'strong', 'emph', 'underline', 'list', 'enum', 'par', 'columns', 'colbreak', 'rotate', 'scale', 'hide', 'lorem', 'sym', 'math', 'vp-canvas', 'vp-figure', 'vp-qty', 'vp-unit', 'vp-note', 'vp-knowledge-box', 'vp-formula', 'vp-chapter-outline', 'vp-book-outline', 'cetz', 'luma', 'rgb', 'calc', 'datetime', 'counter', 'upper', 'lower', 'smallcaps', 'linebreak', 'parbreak', 'link', 'footnote', 'polygon', 'ellipse', 'path', 'curve', 'square', 'super', 'sub', 'highlight', 'strike', 'move', 'outline', 'range', 'context', 'measure', 'layout', 'repeat', 'state', 'raw', 'numbering', 'vp-badge']);
+const STD = new Set(['align', 'block', 'box', 'grid', 'table', 'text', 'stack', 'rect', 'circle', 'line', 'v', 'h', 'pad', 'place', 'figure', 'strong', 'emph', 'underline', 'list', 'enum', 'par', 'columns', 'colbreak', 'rotate', 'scale', 'hide', 'lorem', 'sym', 'math', 'vp-canvas', 'vp-figure', 'vp-qty', 'vp-unit', 'vp-note', 'vp-knowledge-box', 'vp-formula', 'vp-chapter-outline', 'vp-book-outline', 'cetz', 'luma', 'rgb', 'calc', 'datetime', 'counter', 'upper', 'lower', 'smallcaps', 'linebreak', 'parbreak', 'link', 'footnote', 'polygon', 'ellipse', 'path', 'curve', 'square', 'super', 'sub', 'highlight', 'strike', 'move', 'outline', 'range', 'context', 'measure', 'layout', 'repeat', 'state', 'raw', 'numbering', 'vp-badge',
+  // Hàm của gói vietphys dựng được độc lập (khối dạy học, kiểu Word, văn bản hành chính).
+  'vp-callout', 'vp-example', 'vp-practice', 'vp-table', 'vp-checkbox', 'vp-radio', 'vp-blank', 'vp-dropcap', 'vp-columns', 'vp-landscape', 'vp-mark', 'vp-pill', 'vp-title-box',
+  'vp-flow-box', 'vp-arrow', 'vp-national-motto', 'vp-doc-header', 'vp-signature', 'vp-watermark', 'vp-level', 'vp-teacher-only', 'vp-student-only']);
 
 type Render = (preamble: string, codes: string[]) => Promise<(string | null)[]>; // mã -> tên ảnh trong kho
+// Nhập tệp con của #include (đường dẫn như viết trong tệp); null khi không đọc được.
+export type Include = (rel: string, mode: 'raw' | 'vietphys') => Promise<{ content: PMNode[]; notes: string[]; questions: number } | null>;
 
 // Đầu trang vp-header(...) và màu tiêu đề của tệp gốc, để bản nhập giữ được diện mạo chính.
 function pageInfo(source: string, colorOf: (v?: string) => string | null): { header?: Record<string, string>; color?: string } {
@@ -161,8 +167,38 @@ function pageInfo(source: string, colorOf: (v?: string) => string | null): { hea
   return out;
 }
 
-export async function importTyp(source: string, loadImage: Loader, render: Render): Promise<{ doc: PMNode; notes: string[]; questions: number; page: { header?: Record<string, string>; color?: string } }> {
+// Tệp Typst độc lập (không dùng gói vietphys): giữ nguyên phần khai báo đầu tệp làm phần đầu tài liệu.
+export interface RawInfo { preamble: string; snippet: string; files: Record<string, string> }
+// Đọc tệp cạnh tệp .typ (base64) và liệt kê tệp trong một thư mục con, theo đường dẫn tương đối.
+export interface FileAccess { read(rel: string): Promise<string | null>; list(relDir: string): Promise<string[]> }
+
+// mode: bỏ trống với tệp chính (tự nhận biết); tệp con của #include nhận chế độ của tệp chính.
+export async function importTyp(source: string, loadImage: Loader, render: Render, include?: Include, mode?: 'raw' | 'vietphys', files?: FileAccess): Promise<{ doc: PMNode; notes: string[]; questions: number; page: { header?: Record<string, string>; color?: string }; raw: RawInfo | null }> {
+  source = source.replace(/\r/g, '');
   const notes = new Set<string>();
+  // Chế độ giữ nguyên: tệp không nạp gói vietphys tự định nghĩa trang, phông, khung… Mọi khai báo #set/#show/#let
+  // ở đầu tệp đi vào phần đầu tài liệu; hàm tự định nghĩa giữ thành khối mã Typst dựng trực tiếp (không đổi thành ảnh).
+  // Tệp nạp tệp .typ cục bộ (thường là cấu hình gọi vietphys) hoặc gộp tệp con thì vẫn nhập theo vietphys.
+  const raw = mode ? mode === 'raw' : !/@local\/vietphys|vietphys\.typ"|\bvp-[a-z]|#import\s+"[^"@]+\.typ"|#include\b/.test(source);
+  let rawHead = '', rawSnippet = '', bodyAt = 0;
+  if (raw && !mode) {
+    let i = 0;
+    for (;;) {
+      while (i < source.length && /\s/.test(source[i])) i++;
+      const k = skipComment(source, i);
+      if (k > i) { i = k; continue; }
+      if (source[i] === '#' && /^#(import|let|set|show)\b/.test(source.slice(i, i + 8))) {
+        const e = skipExpr(source, i), st = source.slice(i, e);
+        rawHead += st + '\n';
+        // Hình xem trước trong khung soạn tự đặt cỡ trang: bỏ #set page và mẫu #show: toàn tài liệu.
+        if (!/^#set page\b|^#show\s*:/.test(st)) rawSnippet += st + '\n';
+        i = source[e] === ';' ? e + 1 : e;
+        continue;
+      }
+      break;
+    }
+    bodyAt = i;
+  }
   let questions = 0;
   const cetzImport = /#import "@preview\/cetz:[\d.]+"[^\n]*/.exec(source)?.[0];
   // Khai báo của tệp gốc, dùng khi dựng những hình gọi hàm riêng.
@@ -174,7 +210,7 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
     else if (source[i] === '`') i = skipRaw(source, i);
     else i += source[i] === '\\' ? 2 : 1;
   }
-  // Quy ước riêng của tệp ôn tập (bt-dien-tu/on-tap-tu-truong.typ): màu đặt tên, khung nhấn, nhãn, ví dụ, phần đề, bảng màu.
+  // Quy ước riêng của tệp ôn tập (du-an/bt-vat-ly-12/on-tap-tu-truong.typ): màu đặt tên, khung nhấn, nhãn, ví dụ, phần đề, bảng màu.
   const colors: Record<string, string> = {};
   for (const m of preamble.matchAll(/#let ([\p{L}_][\p{L}\d_-]*) = rgb\("#?([0-9a-fA-F]{6})"\)/gu)) colors[m[1]] = '#' + m[2].toUpperCase();
   const colorOf = (v?: string): string | null => { if (!v) return null; const t = v.trim(); const lit = /rgb\("#?([0-9a-fA-F]{6})"\)/.exec(t); return lit ? '#' + lit[1].toUpperCase() : colors[t] || null; };
@@ -187,6 +223,7 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
   const kindOf = (title: string) => (/Yêu cầu/i.test(title) ? 'require' : /Ghi nhớ/i.test(title) ? 'remember' : /Lỗi thường gặp|Bẫy/i.test(title) ? 'mistake' : 'callout');
   const pending: { code: string; target: any }[] = [];
   const safe = (code: string): boolean => {
+    if (raw) return true; // phần đầu tài liệu có đủ khai báo: dựng trực tiếp
     const head = /^#([\p{L}_][\p{L}\d_-]*)/u.exec(code.trim());
     if (head && !STD.has(head[1]) && head[1] !== 'import') return false;
     const names = [...code.matchAll(/(?:^|[#(,\s:{])([\p{L}_][\p{L}\d_-]*)(?=[([.])/gu)].map((m) => m[1]);
@@ -196,7 +233,7 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
   };
   const rawFigure = (code: string, wide = false): any => {
     let c = code.trim();
-    if (/cetz\.canvas/.test(c)) c = (cetzImport || '#import "@preview/cetz:0.5.2"') + '\n' + c;
+    if (/cetz\.canvas/.test(c) && !raw) c = (cetzImport || '#import "@preview/cetz:0.5.2"') + '\n' + c;
     if (!safe(c)) {
       const target: any = { kind: 'typst', code: c, natural: true };
       pending.push({ code: wide ? `#block(width: 17cm)[${c}]` : c, target });
@@ -244,6 +281,8 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
         let e = i + 1;
         while (e < s.length && s[e] !== c) e = s[e] === '$' ? skipMath(s, e) : s[e] === '#' ? skipExpr(s, e) : s[e] === '\\' ? e + 2 : e + 1;
         if ((wordBefore && wordAfter) || e >= s.length) { buf += c; i++; }
+        // Giữ nguyên: đoạn đậm/nghiêng chứa công thức hay mã (khoảng trắng giữa chúng cũng đậm) giữ đúng chữ gốc.
+        else if (raw && /[$#`<]|(^|[^\p{L}\d])@[\p{L}_]/u.test(s.slice(i + 1, e))) { flush(); out.push({ type: 'inlineTypst', attrs: { code: s.slice(i, e + 1) } }); i = e + 1; }
         else { flush(); out.push(...inline(s.slice(i + 1, e), [...marks, { type: c === '*' ? 'bold' : 'italic' }])); i = e + 1; }
       } else if (c === '#') {
         const e = skipExpr(s, i), code = s.slice(i, e);
@@ -251,11 +290,25 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
         const call = parseCall(code);
         const body = call ? call.blocks[0] ?? (call.pos[0]?.[0] === '[' ? call.pos[0].slice(1, -1) : undefined) : undefined;
         const mark = call && ({ strong: 'bold', emph: 'italic', underline: 'underline', strike: 'strike', super: 'superscript', sub: 'subscript' } as any)[call.name];
+        if (raw) {
+          // Chỉ đổi thành định dạng khi không có tham số riêng; còn lại giữ nguyên mã.
+          if (mark && body != null && !Object.keys(call!.named).length && call!.pos.length + call!.blocks.length <= 1) { flush(); out.push(...inline(body, [...marks, { type: mark }])); }
+          else if (call?.name === 'linebreak' && !Object.keys(call.named).length) { flush(); out.push({ type: 'hardBreak' }); }
+          else { flush(); out.push({ type: 'inlineTypst', attrs: { code } }); }
+          continue;
+        }
         if (mark && body != null) { flush(); out.push(...inline(body, [...marks, { type: mark }])); }
         else if (call && (badges[call.name] || (call.name === 'vp-badge' && body != null))) {
           const b = badges[call.name] || { text: plain(body!), color: colorOf(call.named.fill) || '#C2410C' };
           flush(); out.push({ type: 'text', text: b.text, marks: [...marks, { type: 'badge', attrs: { color: b.color } }] });
         }
+        // Hàm trong dòng của gói: ô đánh dấu, chú thích chân trang, nhãn cấp độ, nhãn tròn, tô nổi, dòng điền.
+        else if (call?.name === 'vp-checkbox') { flush(); out.push({ type: 'checkbox', attrs: { checked: call.named.checked === 'true' } }); if (call.named.label) out.push(...inline(unwrap(call.named.label), marks)); }
+        else if (call?.name === 'footnote' && body != null) { flush(); out.push({ type: 'footnote', attrs: { text: plain(body) } }); }
+        else if (call?.name === 'vp-level' && call.pos[0]) { const lv = [['CƠ BẢN', '#15803D'], ['NÂNG CAO', '#C2410C'], ['HSG QUỐC GIA', '#B91C1C']][Math.max(0, Math.min(2, Number(call.pos[0]) - 1))]; flush(); out.push({ type: 'text', text: lv[0], marks: [...marks, { type: 'badge', attrs: { color: lv[1] } }] }); }
+        else if (call?.name === 'vp-pill' && body != null) { flush(); out.push({ type: 'text', text: plain(body), marks: [...marks, { type: 'badge', attrs: { color: colorOf(call.named.color) || '#1D3B7A' } }] }); }
+        else if (call?.name === 'vp-mark' && body != null) { flush(); out.push(...inline(body, [...marks, { type: 'highlight', attrs: { color: '#FFF3A3' } }])); }
+        else if (call?.name === 'vp-blank') buf += '………………';
         else if (call?.name === 'text' && body != null) {
           const col = /rgb\("(#?[0-9a-fA-F]{6})"\)/.exec(call.named.fill || '')?.[1];
           const extra = [...(call.named.weight === '"bold"' ? [{ type: 'bold' }] : []), ...(call.named.style === '"italic"' ? [{ type: 'italic' }] : []), ...(col ? [{ type: 'textStyle', attrs: { color: col[0] === '#' ? col : '#' + col } }] : [])];
@@ -266,7 +319,14 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
         else if (/^#"/.test(code)) buf += str(code.slice(1));
         else if (call && safe(code)) math(code);
         else { notes.add('Bỏ qua mã ' + code.slice(0, 50)); buf += call && body != null ? plain(body) : ''; }
-      } else if (c === '`') { const e = skipRaw(s, i); buf += s.slice(i, e).replace(/^`+|`+$/g, ''); i = e; }
+      } else if (c === '`') { const e = skipRaw(s, i); if (raw) { flush(); out.push({ type: 'inlineTypst', attrs: { code: s.slice(i, e) } }); } else buf += s.slice(i, e).replace(/^`+|`+$/g, ''); i = e; }
+      else if (raw && c === '@' && /[\p{L}_]/u.test(s[i + 1] || '') && !/[\p{L}\d]/u.test(s[i - 1] || '')) {
+        const m = /^@[\p{L}\d_:.-]*[\p{L}\d_]/u.exec(s.slice(i))!;
+        flush(); out.push({ type: 'inlineTypst', attrs: { code: m[0] } }); i += m[0].length;
+      } else if (raw && c === '<' && /^<[\p{L}\d_:.-]+>/u.test(s.slice(i))) {
+        const m = /^<[\p{L}\d_:.-]+>/u.exec(s.slice(i))!;
+        flush(); out.push({ type: 'inlineTypst', attrs: { code: m[0] } }); i += m[0].length;
+      }
       else if (c === '~') { buf += ' '; i++; }
       else if (c === '\n') { buf += /\s$/.test(buf) ? '' : ' '; i++; while (/[ \t]/.test(s[i] || '')) i++; }
       else if (c === '"') { const p = s[i - 1] || ' '; buf += /[\s(\[{]/.test(p) ? '“' : '”'; i++; }
@@ -295,6 +355,15 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
     const flushPara = () => {
       const text = buf; buf = '';
       for (const chunk of text.split(/\n[ \t]*\n/)) {
+        // Danh sách nhiều tầng, mục có công thức riêng dòng, danh sách thuật ngữ: giữ nguyên mã cho đúng trình bày.
+        // Danh sách viết liền dưới đoạn văn (không cách dòng) được Typst xếp sát đoạn đó: giữ chung một khối.
+        const listLine = /^\s*([-+]|\d+\.)\s/;
+        const lns = chunk.split('\n').filter((l) => l.trim() && !/^\s*\/\//.test(l));
+        const mixed = lns.some((l) => listLine.test(l)) && lns.some((l, k) => !listLine.test(l) && !/^\s*=+\s/.test(l) && !/^[ \t]+\S/.test(l) && k < lns.length - 1 && listLine.test(lns[k + 1]));
+        if (raw && (mixed || /^\s*\/ /m.test(chunk) || (/^\s*([-+]|\d+\.)\s/m.test(chunk) && /^[ \t]+\S/m.test(chunk)))) {
+          if (chunk.trim()) out.push({ type: 'figure', attrs: { kind: 'typst', code: chunk.trim() } });
+          continue;
+        }
         let lines: string[] = [];
         let list: { type: string; items: string[]; start: number } | null = null;
         const endPara = () => { const t = lines.join('\n'); lines = []; if (t.trim()) { const n = para(t); if (n.content) out.push(n); } };
@@ -302,7 +371,7 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
         for (const ln of chunk.split('\n')) {
           const head = /^\s*(={1,5})\s+(.+)$/.exec(ln);
           const item = /^\s*([-+]|\d+\.)\s+(.+)$/.exec(ln);
-          if (head) { endPara(); endList(); const t = head[2].replace(/<[^>]+>$/, ''); out.push(top ? { type: 'heading', attrs: { level: Math.min(4, head[1].length) }, content: trimInline(inline(t)) } : { type: 'paragraph', content: trimInline(inline(t, [{ type: 'bold' }])) }); }
+          if (head) { endPara(); endList(); const lb = raw ? /<([^>]+)>\s*$/.exec(head[2])?.[1] : undefined; const t = head[2].replace(/<[^>]+>\s*$/, ''); out.push(top ? { type: 'heading', attrs: { level: Math.min(4, head[1].length), ...(lb ? { label: lb } : {}) }, content: trimInline(inline(t)) } : { type: 'paragraph', content: trimInline(inline(t, [{ type: 'bold' }])) }); }
           else if (item && (item[1] !== '+' || !/=\s*$/.test(lines[lines.length - 1] || ''))) { endPara(); const t = item[1] === '-' ? 'bulletList' : 'orderedList'; if (list && list.type !== t) endList(); list = list || { type: t, items: [], start: parseInt(item[1]) || 1 }; list.items.push(item[2]); }
           else if (list && /^\s+\S/.test(ln)) list.items[list.items.length - 1] += '\n' + ln.trim();
           else { if (ln.trim()) endList(); lines.push(ln); }
@@ -327,11 +396,35 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
         const lineEnd = /^[ \t;]*(\n|$)/.test(s.slice(e, e + 40));
         const call = parseCall(code);
         const name = call?.name || '';
+        // Giữ nguyên: mọi lệnh đứng riêng một dòng thành khối mã Typst (kể cả #set/#show giữa bài, #v, khung tự định nghĩa).
+        if (raw && !/^#include\b/.test(code)) {
+          if (lineStart && /^[ \t;]*(\/\/[^\n]*)?(\n|$)/.test(s.slice(e, e + 400))) {
+            flushPara();
+            if (/^#pagebreak\((weak: true)?\)$/.test(code)) { if (top) out.push({ type: 'pageBreak' }); }
+            else {
+              out.push({ type: 'figure', attrs: { kind: 'typst', code } });
+              // Biến, hàm khai báo giữa bài: cũng cần cho khung xem trước của các khối sau.
+              if (/^#(let|import)\b/.test(code)) rawSnippet += code + '\n';
+            }
+            i = s[e] === ';' ? e + 1 : e; continue;
+          }
+          buf += code; i = e; continue;
+        }
         if (/^#(import|include|set|show|let)\b/.test(code)) {
-          if (/^#include/.test(code)) notes.add('Tệp con chưa được nhập: ' + (/"([^"]+)"/.exec(code)?.[1] || ''));
+          if (/^#include/.test(code)) {
+            const rel = /"([^"]+)"/.exec(code)?.[1] || '';
+            const sub = include && rel ? await include(rel, raw ? 'raw' : 'vietphys') : null;
+            if (sub) {
+              flushPara();
+              out.push(...sub.content);
+              questions += sub.questions;
+              sub.notes.forEach((x) => notes.add(x));
+            } else notes.add('Tệp con chưa được nhập: ' + rel);
+          }
           i = e; continue;
         }
-        if (top && call && /^vp-/.test(name)) {
+        // Hàm trong dòng (ô đánh dấu, nhãn…) đứng đầu dòng vẫn thuộc đoạn văn, không phải khối.
+        if (top && call && /^vp-/.test(name) && !/^vp-(checkbox|radio|level|pill|mark|blank|badge|qty|unit)$/.test(name)) {
           flushPara();
           const n = await vpBlock(call, code);
           if (n) out.push(...n);
@@ -425,6 +518,7 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
           i = e; continue;
         }
         if (call && name === 'pagebreak') { flushPara(); if (top) out.push({ type: 'pageBreak' }); i = e; continue; }
+        if (call && name === 'outline' && lineStart && top) { flushPara(); out.push({ type: 'toc', attrs: { title: call.named.title === 'none' ? '' : str(call.named.title) || 'Mục lục', depth: Number(call.named.depth) || 3 } }); i = e; continue; }
         if (call && (name === 'image' || name === 'figure' || name === 'align' || name === 'grid' || name === 'table' || name === 'block' || name === 'vp-figure' || name === 'vp-canvas' || /canvas/.test(name)) && lineStart) {
           flushPara();
           if (name === 'align') {
@@ -508,6 +602,70 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
       case 'vp-instructions': return [{ type: 'vpInstructions', attrs: { reset: named.reset === 'true' }, content: trimInline(inline(body[0] ?? unwrap(pos[0] || '[]'))) }];
       case 'vp-knowledge-box': return [{ type: 'vpBox', attrs: { kind: str(named.type) || 'definition', title: str(named.title) }, content: await flow(named.content) }];
       case 'vp-note': return [{ type: 'vpBox', attrs: { kind: 'sticky', title: str(named.title) || 'Ghi nhớ' }, content: await flow('[' + (body[0] ?? '') + ']') }];
+      // ---- Khối dạy học và kiểu Word của gói ----
+      case 'vp-callout': {
+        const kind = str(named.kind) || 'note';
+        const KT: Record<string, string> = { tip: 'MẸO', trap: 'BẪY THƯỜNG GẶP', insight: 'HIỂU BẢN CHẤT', proof: 'CHỨNG MINH CHI TIẾT', require: 'Yêu cầu cần đạt.', remember: 'Ghi nhớ.', mistake: 'Lỗi thường gặp.', callout: 'Chú ý.', activity: 'Hoạt động.', experiment: 'Thí nghiệm.', hint: 'Gợi ý.', teacher: 'Ghi chú cho giáo viên.' };
+        const full = named['full-title'] != null ? str(named['full-title']) : null;
+        const sub = named.title != null ? str(named.title) : '';
+        const title = full != null ? full : sub ? (['tip', 'trap', 'insight', 'proof'].includes(kind) ? `${KT[kind]} — ${sub}` : sub) : KT[kind] || '';
+        const k = KT[kind] ? kind : 'callout';
+        const show = str(named.visible) || (kind === 'teacher' ? 'teacher' : 'always');
+        return [{ type: 'vpBox', attrs: { kind: k, title, color: colorOf(named.color), show }, content: await flow('[' + (body[0] ?? (pos[0] || '[]').slice(1, -1)) + ']') }];
+      }
+      case 'vp-example': {
+        const show = str(named['show-solution']) === 'teacher' ? 'teacher' : 'always';
+        return [{ type: 'vpExample', attrs: { num: named.num ? str(named.num) : '', label: str(named.label) || 'Ví dụ', show }, content: [{ type: 'exStem', content: await flow(pos[0]) }, { type: 'exSolution', content: await flow(pos[1]) }] }];
+      }
+      case 'vp-practice': {
+        const items: PMNode[] = [];
+        for (const it of pos) {
+          const parts = arr(it.trim());
+          const q = parts.length ? parts[0] : it, a = parts[1];
+          const kids = await itemFlow(q);
+          if (a) kids.push({ type: 'paragraph', content: [{ type: 'text', text: 'Đáp số: ', marks: [{ type: 'italic' }] }, ...trimInline(inline(unwrap(a)))] });
+          items.push({ type: 'listItem', content: kids });
+        }
+        const title = named.title === 'none' ? '' : str(named.title) || 'TỰ LUYỆN';
+        return [...(title ? [{ type: 'paragraph', content: [{ type: 'text', text: title, marks: [{ type: 'bold' }] }] }] : []), { type: 'orderedList', content: items }];
+      }
+      case 'vp-teacher-only': case 'vp-student-only':
+        return [{ type: 'vpBox', attrs: { kind: 'note', title: '', show: name === 'vp-teacher-only' ? 'teacher' : 'student' }, content: await flow('[' + (body[0] ?? '') + ']') }];
+      case 'vp-columns': {
+        const kids = (await blocks(body[0] ?? (pos[1] || '[]').slice(1, -1), true)).filter((n) => n.type !== 'columns');
+        return [{ type: 'vpColumns', attrs: { count: Number(pos[0]) || 2 }, content: kids.length ? kids : [{ type: 'paragraph' }] }];
+      }
+      case 'vp-landscape': {
+        const kids = await blocks(body[0] ?? '', true);
+        return [{ type: 'vpLandscape', content: kids.length ? kids : [{ type: 'paragraph' }] }];
+      }
+      case 'vp-dropcap': {
+        const kids = await flow('[' + (body[0] ?? '') + ']');
+        if (kids[0]?.type === 'paragraph') kids[0] = { ...kids[0], attrs: { ...(kids[0].attrs || {}), dropcap: Number(named.lines) || 2 } };
+        return kids;
+      }
+      case 'vp-table': {
+        const head = arr(named.header);
+        const cols = named.columns ? (/^\d+$/.test(named.columns.trim()) ? Number(named.columns) : arr(named.columns).length) : head.length || 2;
+        const cell = async (x: string, type: string) => {
+          const c = parseCall(x.trim());
+          const isCell = c && c.name === 'table.cell';
+          const inner = isCell ? '[' + (c!.blocks[0] ?? '') + ']' : x.trim()[0] === '[' ? x : '[#' + x + ']';
+          const kids = (await blocks(inner.slice(1, -1), false)).filter((k) => !['heading', 'columns'].includes(k.type));
+          return { type, attrs: { colspan: isCell ? Number(c!.named.colspan) || 1 : 1, rowspan: isCell ? Number(c!.named.rowspan) || 1 : 1, colwidth: null, fill: isCell ? colorOf(c!.named.fill) : null }, content: kids.length ? kids : [{ type: 'paragraph' }] };
+        };
+        const rowsOut: PMNode[] = [];
+        if (head.length) rowsOut.push({ type: 'tableRow', content: await Promise.all(head.map((h) => cell(h, 'tableHeader'))) });
+        let row: PMNode[] = [], used = 0;
+        for (const x of pos) {
+          const c = await cell(x, 'tableCell');
+          row.push(c); used += c.attrs!.colspan;
+          if (used >= cols) { rowsOut.push({ type: 'tableRow', content: row }); row = []; used = 0; }
+        }
+        if (row.length) rowsOut.push({ type: 'tableRow', content: row });
+        const style = str(named.style) || 'theme';
+        return [{ type: 'table', attrs: { center: false, look: style === 'theme' ? 'theme' : style === 'lines' ? 'lines' : style === 'plain' ? 'none' : 'grid', repeatHeader: named['repeat-header'] !== 'false', keepRows: named['keep-rows'] === 'true' }, content: rowsOut }];
+      }
       case 'vp-print-keys': return [{ type: 'vpKeys', attrs: { scope: str(named.scope) || 'all' } }];
       case 'vp-print-solutions': return [{ type: 'vpSolutions', attrs: { scope: str(named.scope) || 'all' } }];
       case 'vp-exercise-layout': case 'vp-question-style': return blocks(body[0] || '', true);
@@ -520,7 +678,29 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
     }
   }
 
-  const content = await blocks(source.replace(/\r/g, ''), true);
+  const content = await blocks(source.slice(bodyAt), true);
+  // Giữ nguyên mã: tệp mà mã đọc theo đường dẫn tương đối (ảnh, dữ liệu, .bib; cả thư mục khi mã ghép đường dẫn như
+  // image("hinh/" + ten)) được đưa vào kho với đúng đường dẫn đó, app đặt lại cạnh tài liệu khi dựng.
+  const tree: Record<string, string> = {};
+  if (raw && !mode && files) {
+    const EXT = /\.(png|jpe?g|gif|svg|webp|pdf|csv|json|ya?ml|toml|xml|bib|csl|txt|cbor|wasm)$/i;
+    const want = new Set<string>(), dirs = new Set<string>();
+    for (const m of source.matchAll(/"((?:[^"\\\n]|\\.)*)"/g)) {
+      const rel = m[1].replace(/^\/+/, '');
+      if (!rel || /^[a-z]+:|^@|\.\./i.test(rel)) continue;
+      if (EXT.test(rel) && !/[*?<>|]/.test(rel)) want.add(rel);
+      else if (/^[\p{L}\d_. \-/]+\/$/u.test(rel)) dirs.add(rel);
+    }
+    for (const d of dirs) for (const n of await files.list(d)) if (EXT.test(n)) want.add(d + n);
+    let total = 0;
+    for (const rel of want) {
+      const b = await files.read(rel);
+      if (b == null) continue;
+      total += b.length;
+      if (total > 200e6) { notes.add('Thư mục của tệp có quá nhiều ảnh/dữ liệu: chỉ nạp một phần'); break; }
+      tree['tree/' + rel] = b;
+    }
+  }
   // Hình gọi hàm riêng: dựng bằng chính tệp gốc; phần không dựng được thì ghi tên.
   if (pending.length) {
     const done = await render(preamble, pending.map((x) => x.code));
@@ -539,5 +719,5 @@ export async function importTyp(source: string, loadImage: Loader, render: Rende
     return { ...n, content: !kids.length && n.content.length ? [{ type: 'paragraph' }] : kids };
   };
   const final = content.filter(keep).map(prune);
-  return { page: pageInfo(source, colorOf), doc: { type: 'doc', content: final.length ? final : [{ type: 'paragraph' }] }, notes: [...notes], questions };
+  return { raw: raw && !mode ? { preamble: rawHead, snippet: rawSnippet, files: tree } : null, page: pageInfo(source, colorOf), doc: { type: 'doc', content: final.length ? final : [{ type: 'paragraph' }] }, notes: [...notes], questions };
 }

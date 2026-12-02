@@ -1,0 +1,380 @@
+BỘ GIÁO DỤC VÀ ĐÀO TẠO
+TRƯỜNG ĐẠI HỌC SƯ PHẠM
+THÀNH PHỐ HỒ CHÍ MINH
+KHOA VẬT LÍ
+ĐỀ CƯƠNG NGHIÊN CỨU KHOA HỌC
+THUYẾT MINH ĐỀ TÀI NGHIÊN CỨU KHOA HỌC CỦA SINH VIÊN
+XÂY DỰNG VÀ SỬ DỤNG TÌNH HUỐNG VỀ LOÀI MÈO 
+TRONG DẠY HỌC BÀI “MOMENT LỰC. CÂN BẰNG CỦA 
+VẬT RẮN” (VẬT LÍ 10) NHẰM PHÁT TRIỂN HỨNG THÚ 
+VÀ NĂNG LỰC VẬN DỤNG KIẾN THỨC CỦA HỌC SINH
+Sinh viên thực hiện:
+Chung Diệu Minh
+Mã số sinh viên:
+51.01.102.011
+Lớp:
+K51 SPLY
+Người hướng dẫn:
+TS. Lê Hải Mỹ Ngân
+THÀNH PHỐ HỒ CHÍ MINH – NĂM 2026
+
+
+KHOA VẬT LÍ · TRƯỜNG ĐHSP TP. HỒ CHÍ MINH
+ĐỀ CƯƠNG NCKH SINH VIÊN
+1–9. THÔNG TIN CHUNG VỀ ĐỀ TÀI
+1. Tên đề tài
+Xây dựng và sử dụng tình huống về loài mèo trong dạy học bài 
+“Moment lực. Cân bằng của vật rắn” (Vật lí 10) nhằm phát triển 
+hứng thú và năng lực vận dụng kiến thức của học sinh
+2. Mã số
+…………………………………………
+3. Lĩnh vực
+Khoa học giáo dục – Phương pháp dạy học Vật lí.
+4. Loại hình
+Nghiên cứu ứng dụng.
+5. Thời gian
+08 tháng; từ tháng ……/…… đến tháng ……/……
+6. Cơ quan chủ trì
+Trường Đại học Sư phạm Thành phố Hồ Chí Minh.
+Đơn vị chuyên môn: Khoa Vật lí.
+7. Sinh viên thực 
+hiện
+Chung Diệu Minh · MSSV: 51.01.102.011
+Lớp: K51 SPLY
+Điện thoại / E-mail: …………………………………………
+Người hướng dẫn
+TS. Lê Hải Mỹ Ngân · Khoa Vật lí – Trường ĐHSP TP.HCM.
+8. Người phối hợp
+GV phổ thông hỗ trợ giảng dạy, thu thập dữ liệu.
+Họ và tên: …………………………………………
+9. Đơn vị phối hợp
+Trường THPT: …………………………………………
+Lớp thực nghiệm: ………… Lớp đối chứng: …………
+Thời gian thực nghiệm: ………………………………
+Khái quát nghiên cứu
+Đề tài sử dụng ảnh, video và mô hình gắn với loài mèo để dạy bài “Moment lực. Cân bằng 
+của vật rắn” (Vật lí 10). Nghiên cứu khảo sát tính khả thi, hứng thú học tập và khả năng vận 
+dụng kiến thức của học sinh qua thực nghiệm tại hai lớp.
+08 tình huống
+→
+03 tiết học
+→
+02 lớp so sánh
+Hình 1: Quy mô dự kiến của đề tài.
+Các chữ viết tắt: GV – giáo viên; HS – học sinh; TN – thực nghiệm; ĐC – đối chứng. Toàn 
+bộ học liệu và công cụ đánh giá được thẩm định, thử nghiệm trước khi sử dụng chính thức.
+Chung Diệu Minh · 51.01.102.011
+1
+
+
+KHOA VẬT LÍ · TRƯỜNG ĐHSP TP. HỒ CHÍ MINH
+ĐỀ CƯƠNG NCKH SINH VIÊN
+10. TÌNH HÌNH NGHIÊN CỨU
+Các nghiên cứu về dạy học theo ngữ cảnh ghi nhận lợi ích đối với thái độ học tập, trong 
+khi mức hiểu kiến thức nhìn chung tương đương cách dạy thông thường.[4] Công trình về hứng 
+thú tình huống cung cấp cơ sở xây dựng các chỉ báo: khơi gợi, duy trì cảm xúc và giá trị cảm 
+nhận.[5]
+Trong nước, nghiên cứu của Dương Diệp Thanh Hiền và Huỳnh Xuân Lâm (2024) cung 
+cấp hướng thiết kế thí nghiệm moment lực phù hợp Chương trình 2018.[6] Đề tài kế thừa các 
+cơ sở trên, tập trung xây dựng ngữ cảnh về mèo xuyên suốt bài học và đánh giá khả năng vận 
+dụng sang tình huống mới.
+11. TÍNH CẤP THIẾT
+Nội dung moment lực đòi hỏi HS xác định đúng lực, trục quay và cánh tay đòn. Những 
+tình huống gần gũi như mèo đẩy cửa hoặc đứng trên ván giúp đặt vấn đề trực quan, phù hợp 
+định hướng vận dụng kiến thức của chương trình môn Vật lí.[1][3]
+Hiện tượng
+gần gũi
+→
+Mô hình
+vật lí
+→
+Vận dụng
+kiến thức
+Hình 2: Định hướng khai thác tình huống thực tiễn.
+12. MỤC TIÊU VÀ GIẢ THUYẾT
+Mục tiêu: xây dựng bộ tình huống và kế hoạch dạy học; đánh giá tính khả thi, khảo sát 
+khác biệt về hứng thú và năng lực vận dụng giữa lớp TN và lớp ĐC.
+Mục tiêu cụ thể
+Minh chứng dự kiến
+Xây dựng học liệu phù hợp bài học.
+08 tình huống; kế hoạch 03 tiết.
+Đánh giá khả năng vận dụng.
+Bài giải tình huống mới, không có mèo.
+Khảo sát hứng thú và tính khả thi.
+Phiếu hỏi; quan sát; phỏng vấn HS.
+Câu hỏi nghiên cứu: bộ tình huống cần được thiết kế và sử dụng thế nào; kết quả vận 
+dụng và hứng thú của hai lớp khác nhau ra sao; điều kiện nào hỗ trợ hoặc cản trở triển khai?
+Giả thuyết: khi tình huống được lựa chọn đúng và kết hợp với thí nghiệm, thảo luận, lớp 
+TN được kỳ vọng có hứng thú và điểm vận dụng cao hơn lớp ĐC. Kiến thức cơ bản được theo 
+dõi như kết quả bổ trợ.
+Chung Diệu Minh · 51.01.102.011
+2
+
+
+KHOA VẬT LÍ · TRƯỜNG ĐHSP TP. HỒ CHÍ MINH
+ĐỀ CƯƠNG NCKH SINH VIÊN
+13. CÁCH TIẾP CẬN VÀ PHƯƠNG PHÁP NGHIÊN CỨU
+13.1. Đối tượng và phạm vi
+Khách thể: quá trình dạy học Vật lí lớp 10. Đối tượng: bộ tình huống về mèo và cách 
+sử dụng trong bài “Moment lực. Cân bằng của vật rắn”. Phạm vi gồm moment lực, quy tắc 
+moment, ngẫu lực và điều kiện cân bằng; tham chiếu Bài 21, bộ Kết nối tri thức với cuộc sống.
+Nghiên cứu dự kiến tại một trường THPT ở TP.HCM, gồm 02 lớp nguyên vẹn, khoảng 
+70–90 HS. Can thiệp kéo dài 03 tiết, mỗi tiết 45 phút; thời gian đo trước và đo sau bố trí riêng.
+13.2. Quy trình nghiên cứu
+Khảo sát
+→
+Thiết kế
+→
+Thử nghiệm →
+Thực nghiệm →
+Phân tích
+Hình 3: Các bước thực hiện đề tài.
+Phân tích tài liệu và khảo sát 10–15 GV để xác định yêu cầu, khó khăn và điều kiện triển 
+khai. Mời 03 chuyên gia thẩm định học liệu, công cụ; thử trên nhóm HS ngoài mẫu, chỉnh sửa 
+và chốt phiên bản trước thực nghiệm.
+13.3. Thiết kế hai nhóm
+ĐO TRƯỚC · Kiến thức nền và vận dụng
+↓
+↓
+LỚP TN
+Tình huống về mèo · 03 tiết
+LỚP ĐC
+Ngữ cảnh thông thường · 03 tiết
+↓
+↓
+ĐO SAU · Kiến thức và vận dụng
+↓
+ĐỐI CHIẾU · Điểm số, hứng thú, quan sát
+Hình 4: Thiết kế bán thực nghiệm, đo trước và sau.
+Hai lớp ưu tiên cùng GV, thống nhất mục tiêu, thời lượng, thí nghiệm, mức độ bài tập và 
+cách đánh giá; khác biệt chủ yếu là ngữ cảnh. Phiếu hứng thú được thực hiện cuối mỗi tiết ở 
+cả hai lớp. Điểm nền và đặc điểm lớp được mô tả trước khi so sánh.
+Với một lớp mỗi điều kiện, ảnh hưởng của lớp và can thiệp chưa tách biệt.[8] Kết quả vì 
+vậy được diễn giải như bằng chứng thăm dò, không khẳng định quan hệ nhân quả hay suy rộng 
+cho toàn bộ HS lớp 10.
+Chung Diệu Minh · 51.01.102.011
+3
+
+
+KHOA VẬT LÍ · TRƯỜNG ĐHSP TP. HỒ CHÍ MINH
+ĐỀ CƯƠNG NCKH SINH VIÊN
+13.4. Học liệu và tiến trình dạy học
+Bộ học liệu gồm 06 tình huống cốt lõi và 02 tình huống mở rộng. Mỗi tình huống có tư 
+liệu, câu hỏi, mô hình vật lí và hướng dẫn giải; ưu tiên đúng kiến thức, gần gũi, rõ nhiệm vụ 
+và an toàn.
+Mã
+Tình huống
+Trọng tâm
+TH1 Mèo đẩy cửa khép hờ.
+Moment lực; cánh tay đòn.
+TH2 Cốc bị gạt ra mép bàn.
+Trọng tâm; ngưỡng lật.
+TH3 Bế mèo gần hoặc xa người.
+Moment của trọng lực.
+TH4 Mèo đứng trên ván nhô ra.
+Quy tắc moment; bài toán định 
+lượng.
+TH5 Mèo đứng lệch trên trụ cào móng.
+Cân bằng; đề xuất chống lật.
+TH6 Vặn nắp hộp thức ăn cho mèo.
+Ngẫu lực; moment ngẫu lực.
+MR1 Mèo trên mặt đỡ hẹp.
+Trọng tâm và miền đỡ; định tính.
+MR2 Video mèo tự xoay khi rơi.
+Mở rộng ngoài nội dung kiểm 
+tra.
+Các tình huống TH2, TH4, TH5 xét trạng thái đứng yên và ngưỡng lật; TH6 dùng mô hình 
+hai lực song song, ngược chiều, bằng nhau. Không dùng cân bằng tĩnh để giải thích toàn bộ 
+chuyển động của mèo; hiện tượng tự xoay khi rơi chỉ đặt câu hỏi mở rộng.[7]
+TIẾT 1
+Moment lực
+TH1 · TH3
+→
+TIẾT 2
+Quy tắc moment, ngẫu lực
+TH4 · TH6
+→
+TIẾT 3
+Cân bằng, vận dụng
+TH2 · TH5
+Hình 5: Phân bố nội dung trong 03 tiết.
+Kế hoạch bài dạy tổ chức theo các hoạt động mở đầu, hình thành kiến thức, luyện tập và 
+vận dụng.[2] HS quan sát, dự đoán, kiểm chứng bằng thí nghiệm, rồi giải thích bằng mô hình 
+và giải bài tập mới. Hai tình huống mở rộng chỉ sử dụng nếu đủ thời gian.
+Quan sát
+→
+Dự đoán
+→
+Kiểm chứng
+→
+Vận dụng
+Hình 6: Chuỗi hoạt động học tập.
+HS được cung cấp cùng bộ tư liệu; không bắt buộc nuôi mèo hay tự quay video. Lớp ĐC 
+thực hiện các hoạt động tương ứng với ngữ cảnh thông thường như cửa, bập bênh và giá đỡ.
+Chung Diệu Minh · 51.01.102.011
+4
+
+
+KHOA VẬT LÍ · TRƯỜNG ĐHSP TP. HỒ CHÍ MINH
+ĐỀ CƯƠNG NCKH SINH VIÊN
+13.5. Công cụ đánh giá
+Nội dung đo
+Công cụ dự kiến
+Thời điểm
+Kiến thức nền
+15 câu trắc nghiệm; 20 phút.
+Trước học.
+Vận dụng
+Kết quả chính
+02 câu tự luận mỗi lần đo: dạng A trước học, dạng B sau học; 
+cùng ma trận, ngữ cảnh không có mèo.
+Trước: 20 phút.
+Sau: 30 phút.
+Kiến thức bài 
+học
+12 câu trắc nghiệm; 15 phút.
+Sau học.
+Hứng thú tình 
+huống
+06 mục hỏi, Likert 5 mức; 03 nhóm: khơi gợi, cảm xúc, giá trị 
+cảm nhận.[5]
+Cuối mỗi tiết.
+Tham gia và 
+phản hồi
+Phiếu quan sát, nhật kí GV; phỏng vấn 6–8 HS lớp TN.
+Trong và sau 
+học.
+Bài kiểm tra sau học gồm 15 phút trắc nghiệm và 30 phút tự luận, tổ chức trong vòng một 
+tuần. Mỗi câu tự luận chấm theo 04 tiêu chí dưới đây, mỗi tiêu chí 0–2 điểm; hai câu có tổng 
+16 điểm, quy đổi về thang 10.
+Mô hình hóa
+→
+Chọn kiến thức
+→
+Lập luận
+→
+Giải thích
+Hình 7: Bốn tiêu chí đánh giá năng lực vận dụng.
+Công cụ được thẩm định và thử trước khi dùng. Phiếu hứng thú là bản dự kiến, chưa chuẩn 
+hóa; kiểm tra độ rõ, phân bố câu trả lời và độ tin cậy phù hợp. Bài làm được mã hóa; hai người 
+chấm độc lập ít nhất 25% số bài để kiểm tra mức nhất trí.
+13.6. Xử lí và diễn giải dữ liệu
+Mô tả phân bố điểm, trung bình, độ lệch chuẩn và chênh lệch giữa hai lớp; đối chiếu điểm 
+nền, từng tiêu chí vận dụng và diễn biến hứng thú. Cỡ khác biệt Hedges’ 𝑔 chỉ dùng mô tả hai 
+lớp quan sát được. Không dùng kiểm định ở cấp HS để khẳng định hiệu quả nhân quả khi mỗi 
+điều kiện chỉ có một lớp.
+Phỏng vấn được mã hóa theo chủ đề, đối chiếu với quan sát và bài làm. Báo cáo số HS có 
+dữ liệu hợp lệ; không thay điểm thiếu bằng 0 và không coi các lần đo của cùng HS là độc lập. 
+Hai dạng A/B cần được thử nghiệm; khi chưa xác nhận độ tương đương, không diễn giải B–A 
+như mức tăng tuyệt đối.
+13.7. Đạo đức và giới hạn nghiên cứu
+Thống nhất kế hoạch với nhà trường; thực hiện quy trình đồng thuận phù hợp của HS và 
+cha mẹ/người giám hộ. Tham gia tự nguyện, dữ liệu dùng mã số; chia sẻ học liệu cho lớp ĐC 
+sau nghiên cứu. Chỉ dùng tư liệu có nguồn, không mang mèo vào lớp hoặc tác động lên mèo 
+để tạo tình huống.
+Mẫu thuận tiện, quy mô hai lớp, can thiệp ngắn và hiệu ứng mới lạ giới hạn khả năng khái 
+quát. Nghiên cứu chưa đánh giá tác động dài hạn.
+Chung Diệu Minh · 51.01.102.011
+5
+
+
+KHOA VẬT LÍ · TRƯỜNG ĐHSP TP. HỒ CHÍ MINH
+ĐỀ CƯƠNG NCKH SINH VIÊN
+14. TIẾN ĐỘ THỰC HIỆN
+Đề tài thực hiện trong 08 tháng. T1–T8 là các tháng tính từ thời điểm bắt đầu; T4 bố trí 
+trùng lịch dạy bài tại trường. Ngày bắt đầu, kết thúc và thời gian thực nghiệm được bổ sung 
+sau khi thống nhất.
+Công việc
+T1
+T2
+T3
+T4
+T5
+T6
+T7
+T8
+Tổng quan, khảo sát
+●
+●
+Thiết kế, thẩm định, thử công cụ
+●
+●
+Dạy thực nghiệm, thu dữ liệu
+●
+Phân tích, viết báo cáo
+●
+●
+●
+Hoàn thiện, nghiệm thu
+●
+●
+15. SẢN PHẨM VÀ ĐỊA CHỈ ỨNG DỤNG
+08 tình huống
+06 cốt lõi · 02 mở rộng
+02 kế hoạch bài dạy
+Lớp TN · Lớp ĐC
+01 bộ công cụ
+Đánh giá và quan sát
+01 báo cáo tổng kết
+Kèm dữ liệu đã mã hóa
+Sản phẩm phục vụ GV tại trường phối hợp và sinh viên Sư phạm Vật lí. Báo cáo gồm cơ 
+sở lí luận, thiết kế học liệu và thực nghiệm sư phạm; trình bày cả kết quả thuận và không thuận 
+giả thuyết.
+16. KINH PHÍ THỰC HIỆN
+Khoản chi
+Dự toán
+Thành tiền (đ)
+In đề, phiếu học tập và khảo sát
+1.000 trang × 500 đ
+500.000
+Vật tư mô hình
+01 bộ × 750.000 đ
+750.000
+Đi lại, thu thập dữ liệu
+10 lượt × 100.000 đ
+1.000.000
+In, đóng báo cáo
+05 bộ × 100.000 đ
+500.000
+Tổng cộng
+2.750.000
+Phần mềm sử dụng miễn phí; tận dụng thiết bị sẵn có. Nguồn kinh phí: ………………
+TP. Hồ Chí Minh, ngày …… tháng …… năm ……
+NGƯỜI HƯỚNG DẪN
+Ký, ghi rõ họ tên
+TS. Lê Hải Mỹ Ngân
+SINH VIÊN THỰC HIỆN
+Ký, ghi rõ họ tên
+Chung Diệu Minh
+Chung Diệu Minh · 51.01.102.011
+6
+
+
+KHOA VẬT LÍ · TRƯỜNG ĐHSP TP. HỒ CHÍ MINH
+ĐỀ CƯƠNG NCKH SINH VIÊN
+TÀI LIỆU THAM KHẢO
+[1] Bộ Giáo dục và Đào tạo. (2018). Chương trình giáo dục phổ thông môn Vật lí (ban hành kèm theo 
+Thông tư số 32/2018/TT-BGDĐT ngày 26/12/2018). Bản đăng trên cổng thông tin giáo dục Hải Phòng.
+[2] Bộ Giáo dục và Đào tạo. (2020). Công văn số 5512/BGDĐT-GDTrH ngày 18/12/2020 về việc xây 
+dựng và tổ chức thực hiện kế hoạch giáo dục của nhà trường; Phụ lục IV: Khung kế hoạch bài dạy. 
+Trang văn bản của Trường THCS Võ Trường Toản.
+[3] Vũ Văn Hùng (Tổng chủ biên), Bùi Gia Thịnh (Chủ biên), Phạm Kim Chung, Tô Giang, Nguyễn 
+Xuân Quang, & Nguyễn Văn Thụ. (2022). Vật lí 10 (Kết nối tri thức với cuộc sống). Nhà xuất bản Giáo 
+dục Việt Nam. ISBN 978-604-0-31092-7.
+[4] Bennett, J., Lubben, F., & Hogarth, S. (2007). Bringing science to life: A synthesis of the research 
+evidence on the effects of context-based and STS approaches to science teaching. Science Education, 
+91(3), 347–370. https://doi.org/10.1002/sce.20186
+[5] Linnenbrink-Garcia, L., Durik, A. M., Conley, A. M., Barron, K. E., Tauer, J. M., Karabenick, S. 
+A., & Harackiewicz, J. M. (2010). Measuring situational interest in academic domains. Educational 
+and Psychological Measurement, 70(4), 647–671. https://doi.org/10.1177/0013164409355699
+[6] Dương Diệp Thanh Hiền, & Huỳnh Xuân Lâm. (2024). Thiết kế, chế tạo bộ thí nghiệm mô men lực 
+và vận dụng trong dạy học Vật lí trung học phổ thông theo chương trình 2018. TNU Journal of Science 
+and Technology, 229(01/S), 96–102. https://doi.org/10.34238/tnu-jst.9208
+[7] Kane, T. R., & Scher, M. P. (1969). A dynamical explanation of the falling cat phenomenon. 
+International Journal of Solids and Structures, 5(7), 663–670. https://doi.org/10.1016/0020-7683(69)
+90086-9
+[8] What Works Clearinghouse. (2022). What Works Clearinghouse procedures and standards 
+handbook, version 5.0. U.S. Department of Education, Institute of Education Sciences. Bản PDF của 
+Institute of Education Sciences.
+Chung Diệu Minh · 51.01.102.011
+7
