@@ -186,7 +186,10 @@ export const extensions = [
       indent: { default: null, parseHTML: (el: HTMLElement) => { const v = el.getAttribute('data-indent'); return v ? Number(v) : null; }, renderHTML: (a: any) => (a.indent ? { 'data-indent': String(a.indent), style: `margin-left:${a.indent}cm` } : {}) } }; },
   // cellMinWidth nhỏ: bảng Word có cột lưới rất hẹp (có cột 0,05 cm); ép bề rộng tối thiểu làm bảng phình tràn lề.
   }).configure({ resizable: true, cellMinWidth: 1 }),
-  TableRow.extend({ addAttributes() { return { ...(this.parent?.() as any), minHeight: { default: null, parseHTML: (el: HTMLElement) => num0(el.getAttribute('data-min-height')), renderHTML: (a: any) => (a.minHeight ? { 'data-min-height': String(a.minHeight), style: `height:${a.minHeight}cm` } : {}) } }; } }),
+  TableRow.extend({ addAttributes() { return { ...(this.parent?.() as any),
+    minHeight: { default: null, parseHTML: (el: HTMLElement) => num0(el.getAttribute('data-min-height')), renderHTML: (a: any) => (a.minHeight ? { 'data-min-height': String(a.minHeight), style: `height:${a.minHeight}cm` } : {}) },
+    cantSplit: { default: null, parseHTML: (el: HTMLElement) => el.hasAttribute('data-cant-split') ? el.getAttribute('data-cant-split') === 'true' : null, renderHTML: (a: any) => (a.cantSplit == null ? {} : { 'data-cant-split': String(a.cantSplit) }) },
+  }; } }),
   TabNode, TabLayout, TableBorderDrag, Tracking, InlineImage, InlineTypst, FaIcon, CaretMark, RefAttrs, Xref, Cite, Bibliography, TableHeader.extend({ content: 'flow+', addAttributes() { return { ...(this.parent?.() as any), ...cellAttrs }; } }), TableCell.extend({ content: 'flow+', addAttributes() { return { ...(this.parent?.() as any), ...cellAttrs }; } }),
   TextAlign.configure({ types: ['paragraph', 'heading'] }),
   TextStyle, Color, FontFamily, FontSize, Highlight.configure({ multicolor: true }), Subscript, Superscript,

@@ -196,6 +196,7 @@ class Writer {
     const cells: string[] = [];
     rows.forEach((r, ri) => (r.content || []).forEach((c) => {
       const a: string[] = [];
+      if (r.attrs?.cantSplit) a.push('breakable: false');
       if ((c.attrs?.colspan ?? 1) > 1) a.push('colspan: ' + c.attrs!.colspan);
       if ((c.attrs?.rowspan ?? 1) > 1) a.push('rowspan: ' + c.attrs!.rowspan);
       const header = c.type === 'tableHeader';
@@ -207,7 +208,7 @@ class Writer {
       // Chiều cao tối thiểu của hàng (kéo đường kẻ ngang): cột trụ vô hình, nội dung cao hơn thì hàng giãn ra.
       const minH = Number(r.attrs?.minHeight) || 0;
       const raw = this.blocks(c.content || []);
-      const body = minH > 0.6 && (c.attrs?.rowspan ?? 1) === 1 ? `#stack(dir: ltr, box(width: 0pt, height: ${cmLen(minH)} - ${look === 'none' ? 6 : 14}pt), block(width: 100%)[${raw}])` : raw;
+      const body = minH > 0.6 && (c.attrs?.rowspan ?? 1) === 1 ? `#grid(columns: (0pt, 1fr), box(width: 0pt, height: ${cmLen(minH)} - ${look === 'none' ? 6 : 14}pt), block(width: 100%)[${raw}])` : raw;
       const style = header ? (theme ? '#set text(weight: "bold", fill: white)\n' : '#set text(weight: "bold")\n') : '';
       const cell = a.length ? `table.cell(${a.join(', ')})[${style}${body}]` : `[${style}${body}]`;
       cells.push(theme && hasHead && ri === 0 ? '\u0000' + cell : cell);
@@ -258,6 +259,7 @@ class Writer {
       for (const c of r.content || []) {
         const ca: any = c.attrs || {};
         const args: string[] = [];
+        if (a.keepRows || r.attrs?.cantSplit) args.push('breakable: false');
         if ((ca.colspan ?? 1) > 1) args.push('colspan: ' + ca.colspan);
         if ((ca.rowspan ?? 1) > 1) args.push('rowspan: ' + ca.rowspan);
         if (ca.fill) args.push('fill: ' + color(ca.fill));
@@ -287,8 +289,8 @@ class Writer {
           const n = Math.max(1, Math.floor(inner / 0.17));
           if (n < 30) body = `#show regex("\\S{${n + 1},}"): it => it.text.clusters().join("\\u{200B}")\n${body}`;
         }
-        // Chiều cao tối thiểu của hàng: một cột trụ vô hình cao đủ, nội dung cao hơn thì hàng giãn ra.
-        if (minH > 2 * py + 0.5 && (ca.rowspan ?? 1) === 1) body = `#stack(dir: ltr, box(width: 0pt, height: ${cmLen(minH - 2 * py)} - 0.47em), block(width: 100%)[${body}])`;
+        // Grid theo dõi đủ các mảnh qua trang; stack ngang chỉ giữ chiều cao mảnh đầu, gây đè hàng sau.
+        if (minH > 2 * py + 0.5 && (ca.rowspan ?? 1) === 1) body = `#grid(columns: (0pt, 1fr), box(width: 0pt, height: ${cmLen(minH - 2 * py)} - 0.47em), block(width: 100%)[${body}])`;
         cells.push(`table.cell(${args.join(', ')})[${body}]`);
       }
     });

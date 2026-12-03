@@ -11,6 +11,7 @@ Cấu trúc chung của kho xem ở [README gốc](../README.md#cấu-trúc-kho)
 
 | Dự án | Đối tượng | Tài liệu chính | Ghi chú |
 |---|---|---|---|
+| `bt-vat-ly-11/` | Lớp 11, CT GDPT 2018 | `giao-thoa-song-dung.typ` | 29 trang; giao thoa cơ, ánh sáng, sóng dừng; 22 hình vector và 43 câu có lời giải |
 | `bt-vat-ly-12/` | Lớp 12, thi tốt nghiệp THPT | `30-cau-*.typ`, `bt-ds-thanh-cd.typ`, `on-tap-tu-truong.typ` | Đúng/sai theo chủ đề; hình ở `hinh-ve*.typ` |
 | `sbt-vat-li-10/` | Lớp 10 | `main.typ` (gộp chương → bài) | Sách bài tập; quy trình nhập bài ở `README.md` và `GEMINI.md` (gốc kho) |
 | `bt-co-c1/` | Bài tập cơ học | `main.typ` (gộp ví dụ và bài tập) | Chương 1 động học chất điểm; hình gốc cắt từ bản scan ở `reference/` |

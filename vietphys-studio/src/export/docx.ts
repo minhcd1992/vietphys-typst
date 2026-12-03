@@ -237,7 +237,7 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
           margins: { top: 60, bottom: 20, left: 100, right: 100 }, shading: fill ? { type: ShadingType.CLEAR, fill, color: 'auto' } : undefined }));
       }
       const minH = Number(r.attrs?.minHeight) || 0;
-      trs.push(new TableRow({ children: cells, cantSplit: true, tableHeader: ri === 0 && (r.content || []).every((c) => c.type === 'tableHeader'), ...(minH ? { height: { value: cm2tw(minH), rule: HeightRule.ATLEAST } } : {}) }));
+      trs.push(new TableRow({ children: cells, cantSplit: n.attrs?.keepRows || (r.attrs?.cantSplit ?? true), tableHeader: ri === 0 && (r.content || []).every((c) => c.type === 'tableHeader'), ...(minH ? { height: { value: cm2tw(minH), rule: HeightRule.ATLEAST } } : {}) }));
     }
     return [new Table({ layout: TableLayoutType.FIXED, width: { size: width, type: WidthType.DXA }, columnWidths: widths, rows: trs,
       borders: { top: bd, bottom: bd, left: bd, right: bd, insideHorizontal: bd, insideVertical: bd } }), gap()];
@@ -284,7 +284,7 @@ export async function exportDocx(state: GenState, doc: PMNode, assets: Record<st
         }));
       }
       const h = Number(r.attrs?.minHeight) || 0;
-      trs.push(new TableRow({ children: cells, ...(h ? { height: { value: cm2tw(h), rule: HeightRule.ATLEAST } } : {}) }));
+      trs.push(new TableRow({ children: cells, cantSplit: n.attrs?.keepRows || r.attrs?.cantSplit || false, ...(h ? { height: { value: cm2tw(h), rule: HeightRule.ATLEAST } } : {}) }));
     }
     const ind = Number(n.attrs?.indent) || 0;
     return [new Table({ layout: TableLayoutType.FIXED, width: { size: widths.reduce((a, b) => a + b, 0), type: WidthType.DXA }, columnWidths: widths, rows: trs,

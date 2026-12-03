@@ -533,13 +533,13 @@ export async function importDocxDocument(b64: string, addImage: (b64: string, ex
     const grid = kids(ch(tbl, 'tblGrid')).filter((g) => g.localName === 'gridCol').map((g) => Number(att(g, 'w') || 0));
     interface Cell { r: number; c: number; span: number; rows: number; node: PMNode; own: Borders; ownPens: Pens; vmerge: string | null }
     const cells: Cell[] = [];
-    const rowsMeta: { height: number | null; exact: boolean }[] = [];
+    const rowsMeta: { height: number | null; exact: boolean; cantSplit: boolean }[] = [];
     const occ: (Cell | null)[][] = [];
     const trs = kids(tbl).filter((x) => x.localName === 'tr');
     for (const [ri, tr] of trs.entries()) {
       const trPr = ch(tr, 'trPr');
       const hEl = ch(trPr, 'trHeight');
-      rowsMeta.push({ height: hEl ? tw2cm(Number(val(hEl) || 0)) : null, exact: att(hEl, 'hRule') === 'exact' });
+      rowsMeta.push({ height: hEl ? tw2cm(Number(val(hEl) || 0)) : null, exact: att(hEl, 'hRule') === 'exact', cantSplit: on(ch(trPr, 'cantSplit')) });
       occ[ri] = [];
       let col = Number(val(ch(trPr, 'gridBefore')) || 0);
       for (const tc of kids(tr).filter((x) => x.localName === 'tc' || x.localName === 'sdt')) {
@@ -613,7 +613,7 @@ export async function importDocxDocument(b64: string, addImage: (b64: string, ex
       const first = rowCells[0]?.c ?? 0;
       const lead: PMNode[] = first > 0 && !occ[ri].slice(0, first).some(Boolean) ? [{ type: 'tableCell', attrs: { colspan: first, rowspan: 1, colwidth: grid.slice(0, first).map((w) => Math.max(0.5, Math.round((w / 15) * 10) / 10)), borders: '', valign: 'top' }, content: [{ type: 'paragraph' }] }] : [];
       const meta = rowsMeta[ri];
-      rows.push({ type: 'tableRow', attrs: { minHeight: meta.height && meta.height > 0.3 ? meta.height : null }, content: [...lead, ...rowCells.map((c) => c.node)] });
+      rows.push({ type: 'tableRow', attrs: { minHeight: meta.height && meta.height > 0.3 ? meta.height : null, cantSplit: meta.cantSplit }, content: [...lead, ...rowCells.map((c) => c.node)] });
     }
     // Vị trí bảng so với vùng chữ: căn giữa/phải theo bề rộng thật (bảng rộng hơn trang chữ thì thò đều ra hai lề như Word).
     const jc = val(ch(tblPr, 'jc'));

@@ -6,6 +6,7 @@ export interface Seg {
   kind: 'normal' | 'sub' | 'sup';
   math: boolean;
   vector?: boolean;
+  bold?: boolean;
 }
 
 const SYM: Record<string, string> = {
@@ -84,15 +85,40 @@ function convertMath(src: string): Seg[] {
   return segs;
 }
 
-/** Split label into renderable segments; `$..$` parts are math. */
+/** Preview Typst strong markup without changing the source used for export. */
 export function labelSegments(text: string): Seg[] {
   const out: Seg[] = [];
-  const parts = text.split('$');
-  parts.forEach((part, i) => {
-    if (!part) return;
-    if (i % 2 === 1) out.push(...convertMath(part));
-    else out.push({ text: part, kind: 'normal', math: false });
-  });
+  const word = (s: string) => /[\p{L}\p{N}]/u.test(s);
+  const closing = (src: string, from: number, mark: string): number => {
+    for (let i = from; i < src.length; i++) {
+      if (src[i] === '\\') { i++; continue; }
+      if (mark === '*' && src[i] === '$') {
+        const end = closing(src, i + 1, '$');
+        if (end >= 0) { i = end; continue; }
+      }
+      if (src[i] === mark && (mark !== '*' || (!/\s/.test(src[i - 1]) && !(word(src[i - 1]) && word(src[i + 1] || ''))))) return i;
+    }
+    return -1;
+  };
+  const parse = (src: string, bold = false) => {
+    let buf = '';
+    const add = (segs: Seg[]) => out.push(...segs.map(s => bold ? { ...s, bold: true } : s));
+    const flush = () => { if (buf) add([{ text: buf, kind: 'normal', math: false }]); buf = ''; };
+    for (let i = 0; i < src.length; i++) {
+      if (src[i] === '\\' && /[*$\\]/.test(src[i + 1] || '')) { buf += src[++i]; continue; }
+      if (src[i] === '$') {
+        const end = closing(src, i + 1, '$');
+        if (end >= 0) { flush(); add(convertMath(src.slice(i + 1, end))); i = end; continue; }
+      }
+      if (!bold && src[i] === '*' && src[i + 1] && !/\s/.test(src[i + 1]) && !(word(src[i - 1] || '') && word(src[i + 1]))) {
+        const end = closing(src, i + 1, '*');
+        if (end > i + 1) { flush(); parse(src.slice(i + 1, end), true); i = end; continue; }
+      }
+      buf += src[i];
+    }
+    flush();
+  };
+  parse(text);
   return out;
 }
 

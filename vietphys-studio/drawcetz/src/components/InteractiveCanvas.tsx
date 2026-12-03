@@ -1045,6 +1045,7 @@ export const InteractiveCanvas: React.FC = () => {
                   textLength={hasVector ? widths[sIdx] : undefined}
                   lengthAdjust={hasVector ? 'spacingAndGlyphs' : undefined}
                   className={seg.math ? 'font-serif italic' : ''}
+                  fontWeight={seg.bold ? 700 : undefined}
                   dy={baselineShift[seg.kind] - (sIdx > 0 ? baselineShift[segs[sIdx - 1].kind] : 0)}
                   fontSize={seg.kind === 'normal' ? fontPx : fontPx * 0.75}
                 >

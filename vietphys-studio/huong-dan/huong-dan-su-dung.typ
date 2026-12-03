@@ -57,6 +57,8 @@ Vietphys Studio là phần mềm soạn tài liệu kiểu Microsoft Word dành 
 
 == Có gì mới trong bản này <moi>
 
+Đã sửa bảng Word có chiều cao hàng tối thiểu khi qua trang để chữ không đè hàng sau; giữ tùy chọn không ngắt từng hàng khi nhập và xuất Word. Nhãn viết dạng `*chữ đậm*` trên bảng vẽ hiển thị đậm, không hiện dấu sao.
+
 #vp-table(columns: (auto, 1fr, auto), header: ([Tính năng], [Dùng thế nào], [Xem]), style: "lines",
   [*Bảng vẽ như phần mềm vẽ*], [Khung biến đổi (kéo co giãn, xoay), Shift/Alt, chuột phải, nhóm, ghép hình (hợp, trừ, giao), gạch chéo, căn hàng, *Mẫu của tôi*; gần 50 vật mẫu mới (cơ, nhiệt, điện, quang, hạt nhân, lượng tử, toán)], [@bang-ve],
   [*Gõ công thức siêu nhanh*], [Gõ `$` là vào công thức, `$` hoặc Enter là ra; `$$` hoặc Ctrl+Shift+M: riêng dòng; bôi đen chữ + Ctrl+M: chữ thành công thức; thẻ *Gần đây*, *★ Của tôi*; gõ tắt `->`, `>=`, `~~`…], [@cong-thuc],
