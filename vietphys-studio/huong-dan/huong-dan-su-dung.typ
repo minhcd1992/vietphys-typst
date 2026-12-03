@@ -58,6 +58,7 @@ Vietphys Studio là phần mềm soạn tài liệu kiểu Microsoft Word dành 
 == Có gì mới trong bản này <moi>
 
 #vp-table(columns: (auto, 1fr, auto), header: ([Tính năng], [Dùng thế nào], [Xem]), style: "lines",
+  [*Bảng vẽ như phần mềm vẽ*], [Khung biến đổi (kéo co giãn, xoay), Shift/Alt, chuột phải, nhóm, ghép hình (hợp, trừ, giao), gạch chéo, căn hàng, *Mẫu của tôi*; gần 50 vật mẫu mới (cơ, nhiệt, điện, quang, hạt nhân, lượng tử, toán)], [@bang-ve],
   [*Gõ công thức siêu nhanh*], [Gõ `$` là vào công thức, `$` hoặc Enter là ra; `$$` hoặc Ctrl+Shift+M: riêng dòng; bôi đen chữ + Ctrl+M: chữ thành công thức; thẻ *Gần đây*, *★ Của tôi*; gõ tắt `->`, `>=`, `~~`…], [@cong-thuc],
   [*Biểu tượng*], [Chèn → *Biểu tượng*: gần 2.000 biểu tượng Font Awesome trong dòng chữ, tìm bằng tiếng Việt, chọn màu, cỡ], [@bieu-tuong],
   [*Ribbon tự co*], [Cửa sổ hẹp: nhóm lệnh tự chuyển nút nhỏ rồi thu thành nút *tên nhóm ▾* — không phải kéo ngang], [@giao-dien],
@@ -224,6 +225,28 @@ Bấm #vp-kbd("Ctrl+M") (hoặc *Chèn → Trong dòng / Riêng dòng*). Hộp s
   (7, [Xem trước, chỉnh *cỡ hình*; hình kéo thả có nút *Sửa trên bảng vẽ*.]), (8, [*Chèn*.]),
 )
 Hình trên trang có chú thích, ô *đánh số* hình tự động, thanh kéo cỡ hình. Hình kèm câu hỏi chèn bằng nút *Thêm hình* ở khung Thuộc tính của câu (xem @cau-hoi).
+
+=== Bảng vẽ: thao tác như phần mềm vẽ <bang-ve>
+
+#hinh("37-bang-ve", width: 100%)
+
+*Ghép hình một bài toán*: *Thư viện vật lý* (góc trên) có gần 150 vật mẫu chia theo chủ đề — cơ (vật nặng, lò xo, ròng rọc, mặt phẳng nghiêng, tường, trần, sàn gạch chéo…), nhiệt (xilanh, áp kế, nhiệt lượng kế), điện – từ (tụ, bóng đèn, nam châm, thanh ray…), quang (tia sáng, gương, thấu kính, kính lúp), hạt nhân (tia α, β, γ, phân hạch), *Lượng tử* (photon, tế bào quang điện, mẫu Bohr, quang phổ) và *Toán học* (thước đo góc, êke, compa, đường tròn lượng giác, trục số, giấy kẻ ô). Gõ tên không dấu để tìm (vd `lo xo`), bấm mẫu rồi bấm lên bảng để đặt.
+
+#vp-table(columns: (auto, 1fr), header: ([Muốn], [Làm]), style: "lines",
+  [Phóng to, thu nhỏ, xoay], [Chọn vật → kéo 8 ô vuông của *khung biến đổi*; kéo chấm tròn phía trên để xoay. Giữ *Shift*: giữ tỉ lệ, xoay từng 15°; giữ *Alt*: co giãn quanh tâm.],
+  [Vẽ đường thẳng đẹp], [Giữ *Shift* khi vẽ: góc tròn 15° (ngang, dọc, 45°…); hình chữ nhật, elip thành vuông, tròn.],
+  [Chọn vật nằm chồng lên nhau], [*Alt + bấm* nhiều lần: lần lượt chọn vật bên dưới; hoặc *chuột phải* → danh sách *Các vật tại đây*.],
+  [Chọn nhiều vật], [*Shift + bấm* thêm/bớt từng vật, hoặc kéo khung trên chỗ trống.],
+  [Dịch chuyển chính xác], [Phím mũi tên (0,1 đơn vị), *Shift* + mũi tên (1 đơn vị); kéo vật kèm *Shift*: chỉ đi ngang hoặc dọc.],
+  [Gộp vật thành một khối], [*Ctrl+G* (Nhóm) — bấm một phần là chọn cả nhóm; *Ctrl+Shift+G* bỏ nhóm; *Ctrl + bấm*: chọn riêng một vật trong nhóm.],
+  [Cắt, ghép hình kín], [Chọn các hình → thanh *Sắp xếp*: *Hợp*, *Trừ* (hình dưới cùng trừ các hình nằm trên — vd vành khuyên, chữ U), *Giao*, *Loại trừ*. Hình ghép tô màu, *gạch chéo* được.],
+  [Gạch chéo mặt đất, mặt tường], [Nhanh nhất: mẫu *Mặt sàn*, *Trần treo*, *Tường bên trái* (kéo dài, xoay tùy ý). Tự vẽ: đa giác kín → khung trái *Gạch vùng đa giác* (khoảng cách, góc, hai hướng); hình ghép → ô *Gạch* trên thanh Sắp xếp.],
+  [Lật, xoay 90°, căn hàng], [Thanh *Sắp xếp*: ⇋ lật ngang, ⇵ lật dọc, ↺90°, *Căn…* (trái, giữa, phải, trên, dưới, chia đều).],
+  [Sao chép], [*Ctrl+C*, *Ctrl+V*, *Ctrl+D* (nhân bản), *Ctrl+X*.],
+  [Kéo khung nhìn], [Giữ *Space* rồi kéo, hoặc kéo bằng chuột giữa; con lăn để phóng to.],
+  [Dùng lại hình tự ghép], [Chọn cả cụm → *★ Lưu mẫu* (hoặc chuột phải → *Lưu vào Mẫu của tôi…*), đặt tên. Lần sau: *Thư viện vật lý* → chủ đề *Mẫu của tôi* → bấm để chèn (chèn vào thành một nhóm).],
+)
+Đường cong, cung tròn, kí hiệu góc, đồ thị hàm số nằm ở các nút *Đường*, *Chú thích*, *Đồ thị* trên thanh công cụ; nét, kiểu nét, màu nét, màu tô chỉnh ở thanh ngay dưới. Mọi thao tác kéo chỉ tính *một lần hoàn tác* (Ctrl+Z).
 
 == Biểu tượng (icon) <bieu-tuong>
 

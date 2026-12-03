@@ -84,9 +84,9 @@ execFileSync(typst, ['compile', path.join(tmp, 'main.typ'), path.join(tmp, '{p}.
 FIGURES.forEach((f, i) => fs.copyFileSync(path.join(tmp, `${i + 1}.svg`), path.join(pub, 'figs', f.id + '.svg')));
 console.log('figures ', FIGURES.length);
 
-// Hình mẫu của DrawCetz.
+// Hình mẫu của DrawCetz (bản đóng gói sẵn trong vietphys-studio/drawcetz; DRAWCETZ_DIR để dùng bản khác).
 const { drawFigures } = await import('./draw-figures.mjs');
-const drawDir = process.env.DRAWCETZ_DIR || path.join(os.homedir(), 'Documents/DrawCetz');
+const drawDir = process.env.DRAWCETZ_DIR || path.join(app, 'drawcetz');
 console.log('drawcetz', await drawFigures({ drawDir, outJson: path.join(app, 'src/drawfigs.generated.json'), outDir: path.join(pub, 'drawfigs'), typst, packages, fonts }), 'hình');
 
 // Ảnh mẫu do app tự có (không thuộc preamble-builder).

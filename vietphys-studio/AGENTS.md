@@ -21,7 +21,7 @@ Quy tắc chung của cả repo nằm ở `../GEMINI.md` — vẫn áp dụng (b
 
 ## 3. Chạy, build
 
-Cài trên máy mới (công cụ, font, DrawCetz, gói Typst): xem `CAI-DAT-MAY-MOI.md`.
+Cài trên máy mới (công cụ, font, gói Typst; có mục các bước cho agent tự thiết lập): xem `CAI-DAT-MAY-MOI.md`.
 
 ```bash
 npm install                 # lần đầu
@@ -33,7 +33,7 @@ npm run dist                # prepare + tsc + vite build + electron-builder → 
 ```
 
 - Typst 0.15.1 đi kèm (`resources/typst/typst.exe`); gói `@local/vietphys:0.1.0`, `@preview/cetz`, `@preview/fontawesome:0.6.2` trong `resources/packages`; font trong `resources/fonts`.
-- Bảng vẽ nhúng mã nguồn **DrawCetz** từ repo riêng `C:/Users/Admin/Documents/DrawCetz` (chỉ đọc) qua alias `@drawcetz` trong `vite.config.mjs` (đổi bằng biến `DRAWCETZ_DIR`).
+- Bảng vẽ dùng mã nguồn **DrawCetz** đóng gói sẵn trong `vietphys-studio/drawcetz/` (`src/` + 6 bộ hình mẫu `audit/`; xem `drawcetz/README.md`), nạp qua alias `@drawcetz` trong `vite.config.mjs`; `DRAWCETZ_DIR` chỉ để thử một bản DrawCetz khác. Thư viện npm của nó (zustand, mathjs, polygon-clipping, lucide-react) nằm trong `package.json` của app. Sửa bảng vẽ thì sửa thẳng trong `drawcetz/src` (repo DrawCetz riêng `github.com/minhcd1992/DrawCetz` có bộ kiểm thử đầy đủ; chép về bằng `node scripts/dong-bo-drawcetz.mjs`). Quy tắc: `shapePrims` (vẽ canvas) và `transpileToCeTZ` (xuất CeTZ) phải cho cùng hình. Kiểm: `node kiem-thu/e2e/ve-hinh.mjs`, `node kiem-thu/kiem-drawcetz-noi-bo.mjs` (bản dựng không được đọc DrawCetz bên ngoài). Bảng vẽ đã có: khung biến đổi + Shift/Alt, Alt+bấm chọn vật chồng, menu chuột phải, nhóm (`group` trên hình), ghép hình (`compound`, `lib/boolean.ts`), lật/xoay/căn (`lib/transform.ts`), *Mẫu của tôi* (`lib/myObjects.ts`, localStorage), ~145 mẫu trong `lib/physicsCatalog.ts`. Không dùng `window.prompt` (Electron không có) — dùng `lib/askText.ts`.
 - `preamble-builder/generator.js` (ở gốc repo, dùng chung với trang web) sinh phần đầu tài liệu từ tùy chọn; app nạp qua `src/gen.ts` (`G`).
 
 ## 4. Kiến trúc

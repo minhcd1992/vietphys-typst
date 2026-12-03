@@ -44,12 +44,11 @@ cd E:\                      # hoặc ổ/thư mục bạn muốn
 git clone https://github.com/minhcd1992/vietphys-typst.git
 cd vietphys-typst
 git checkout studio-2026-12  # nhánh có toàn bộ thay đổi mới nhất của Vietphys Studio
-
-# Bảng vẽ của app dùng mã nguồn DrawCetz — phải nằm đúng ở Documents\DrawCetz
-git clone https://github.com/minhcd1992/DrawCetz.git "$HOME\Documents\DrawCetz"
 ```
 
-(Nếu để DrawCetz ở chỗ khác: đặt biến môi trường `DRAWCETZ_DIR` trỏ tới thư mục đó.)
+Đã clone từ trước thì chỉ cần `git checkout studio-2026-12` rồi `git pull`.
+
+**Không cần DrawCetz riêng nữa**: mã bảng vẽ đã đóng gói sẵn trong `vietphys-studio\drawcetz\` (xem `drawcetz\README.md`). Nếu máy này từng đặt biến môi trường `DRAWCETZ_DIR` thì xóa nó đi (`[Environment]::SetEnvironmentVariable('DRAWCETZ_DIR', $null, 'User')`, mở lại PowerShell) để app dùng bản đóng gói.
 
 ### Bước 4. Tải gói Typst
 
@@ -80,6 +79,25 @@ node kiem-thu\e2e\phim-tat.mjs      # phải ra 25 dòng ĐẠT
 
 Danh sách đầy đủ các kịch bản kiểm thử và kết quả đúng: xem mục 6 trong `AGENTS.md`.
 
+## Dành cho AI agent: tự thiết lập dự án từ đầu
+
+Agent (Claude, Codex…) mở ở thư mục gốc repo làm lần lượt, dừng lại báo người dùng nếu bước nào lỗi:
+
+1. Kiểm công cụ: `git --version`, `node --version` (≥ 20), `typst --version` (0.15.x), `python --version`. Thiếu thì cài theo Bước 1 (cần người dùng đồng ý cài phần mềm).
+2. `git checkout studio-2026-12; git pull`.
+3. Font: kiểm `vietphys-studioesourcesonts` hoặc font đã cài trong Windows có *Font Awesome 7 Free* và *M PLUS Rounded 1c*; thiếu thì nhờ người dùng làm Bước 2 (tải font cần trình duyệt).
+4. `typst compile vietphys-studio\scripts	ai-goi-typst.typ $env:TEMP	ai-goi.pdf` (tải gói Typst).
+5. `cd vietphys-studio; npm install; npm run prepare-resources`.
+6. `node kiem-thu\kiem-drawcetz-noi-bo.mjs` — phải in `tệp lấy từ DrawCetz bên ngoài: 0`.
+7. `npm run dist` — phải ra `release\Vietphys-Studio-0.2.0-cai-dat.exe`.
+8. (Tùy chọn) `npm i -D playwright-core; npx vite build; node kiem-thu\e2ee-hinh.mjs` — phải in `Mẫu của tôi: 1 mẫu` và `lỗi dựng: không | lỗi console: 0`.
+
+Lỗi hay gặp:
+
+- `Không thấy mã bảng vẽ DrawCetz tại …`: biến `DRAWCETZ_DIR` cũ còn trỏ chỗ khác → xóa biến (xem Bước 3), hoặc thư mục `drawcetz\src` chưa có → `git pull`.
+- `Cannot find module 'zustand' / 'polygon-clipping' / 'mathjs'`: chưa chạy `npm install` trong `vietphys-studio`.
+- `thiếu gói …` khi `prepare-resources`: chưa làm bước 4 (cần Internet).
+
 ## Làm việc với AI agent (Codex, Claude…)
 
 Mở agent trong thư mục `vietphys-studio` để nó đọc `AGENTS.md` (bản bàn giao: kiến trúc, quy tắc, các lỗi đã gặp, cách kiểm thử). Nên commit trước mỗi đợt nhờ agent sửa, để dễ quay lại khi cần.
@@ -88,4 +106,4 @@ Mở agent trong thư mục `vietphys-studio` để nó đọc `AGENTS.md` (bả
 
 - Trước khi rời máy: `git add -A`, `git commit -m "…"`, `git push`.
 - Khi ngồi vào máy khác: `git pull` (và `npm install` nếu `package.json` thay đổi, `npm run prepare-resources` nếu gói vietphys trong `components/`, `layout/`, `themes/` thay đổi).
-- DrawCetz là repo riêng: nhớ `git pull` cả trong `Documents\DrawCetz`.
+- Bảng vẽ (DrawCetz) đi cùng repo này trong `vietphys-studio\drawcetz\` nên `git pull` là đủ. Chỉ khi sửa ở repo DrawCetz riêng mới cần chép về: `node scripts\dong-bo-drawcetz.mjs`.

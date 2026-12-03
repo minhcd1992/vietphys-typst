@@ -1,0 +1,3965 @@
+[
+  {
+    "number": 1,
+    "title": "Sóng ngang và phương dao động",
+    "meaning": "Hình chụp tức thời của sóng truyền sang phải; phần tử dao động vuông góc với phương truyền. Mũi tên đứng chỉ phương dao động, không phải vận tốc tại mọi điểm.",
+    "recipe": "Đường → Đường sóng: A=0.55, λ=2, pha=0°, hai đầu (0,0) và (8,0). Thêm đường nền nét đứt, mũi tên truyền và mũi tên hai đầu.",
+    "shapes": [
+      {
+        "id": "waves-modern-0",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-1",
+        "kind": "wave",
+        "p1": [
+          0,
+          0
+        ],
+        "p2": [
+          8,
+          0
+        ],
+        "amplitude": 0.55,
+        "wavelength": 2,
+        "phase": 0,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-2",
+        "kind": "polyline",
+        "pts": [
+          [
+            5.5,
+            1.1
+          ],
+          [
+            7.5,
+            1.1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#15803d",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-3",
+        "kind": "text",
+        "p": [
+          6.5,
+          1.45
+        ],
+        "text": "Truyền sóng",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#15803d",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-4",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.5,
+            -0.9
+          ],
+          [
+            0.5,
+            0.9
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "stealth",
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-5",
+        "kind": "text",
+        "p": [
+          2,
+          1.2
+        ],
+        "text": "Dao động",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Sóng dọc: vùng nén và vùng giãn",
+    "meaning": "Các vạch là phần tử môi trường ở một thời điểm, không phải mặt sóng. Chọn A=0.16 < λ/(2π) để ánh xạ phần tử không vượt nhau.",
+    "recipe": "Đường sóng → Biểu diễn sóng: Sóng dọc; 100 phần tử, vạch dài 0.65, A=0.16, λ=2. Đổi pha để xem vị trí nén/giãn thay đổi.",
+    "shapes": [
+      {
+        "id": "waves-modern-6",
+        "kind": "wave",
+        "p1": [
+          0,
+          0
+        ],
+        "p2": [
+          8,
+          0
+        ],
+        "amplitude": 0.16,
+        "wavelength": 2,
+        "phase": 0,
+        "mode": "longitudinal",
+        "particles": 100,
+        "tickLength": 0.65,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-7",
+        "kind": "text",
+        "p": [
+          1,
+          -0.8
+        ],
+        "text": "Nén",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-8",
+        "kind": "text",
+        "p": [
+          2,
+          -0.8
+        ],
+        "text": "Giãn",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-9",
+        "kind": "polyline",
+        "pts": [
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#15803d",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-10",
+        "kind": "text",
+        "p": [
+          6,
+          1.4
+        ],
+        "text": "Truyền âm",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#15803d",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-11",
+        "kind": "polyline",
+        "pts": [
+          [
+            3.2,
+            -0.8
+          ],
+          [
+            4,
+            -0.8
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "stealth",
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-12",
+        "kind": "text",
+        "p": [
+          4,
+          -1.25
+        ],
+        "text": "Phương dao động",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Sóng dừng trên dây: nút và bụng",
+    "meaning": "Dây dài L=6, hai đầu cố định, ba bó sóng: λ=4. Hai đường biểu diễn hai thời điểm đối pha; các nút giữ nguyên vị trí.",
+    "recipe": "Hai Đường sóng cùng đầu mút, A=0.65, λ=4, pha 0° và 180°. Đường thứ hai nét đứt; đặt Điểm tại x=0,2,4,6 và y=0.",
+    "shapes": [
+      {
+        "id": "waves-modern-13",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-14",
+        "kind": "wave",
+        "p1": [
+          0,
+          0
+        ],
+        "p2": [
+          6,
+          0
+        ],
+        "amplitude": 0.65,
+        "wavelength": 4,
+        "phase": 0,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-15",
+        "kind": "wave",
+        "p1": [
+          0,
+          0
+        ],
+        "p2": [
+          6,
+          0
+        ],
+        "amplitude": 0.65,
+        "wavelength": 4,
+        "phase": 180,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-16",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "Nút",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-17",
+        "kind": "point",
+        "p": [
+          2,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "Nút",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-18",
+        "kind": "point",
+        "p": [
+          4,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "Nút",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-19",
+        "kind": "point",
+        "p": [
+          6,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "Nút",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-20",
+        "kind": "text",
+        "p": [
+          1,
+          1
+        ],
+        "text": "Bụng",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-21",
+        "kind": "text",
+        "p": [
+          3,
+          1
+        ],
+        "text": "Bụng",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-22",
+        "kind": "text",
+        "p": [
+          5,
+          1
+        ],
+        "text": "Bụng",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Phách: chồng hai tần số gần nhau",
+    "meaning": "Tổng hai dao động cùng biên độ, tần số góc 8 và 9: sin(8t)+sin(9t)=2 sin(8.5t) cos(0.5t). Các đường đứt ±2 cos(0.5t) bao dao động.",
+    "recipe": "Dùng ba Đường tham số với x(t)=t; y(t) lần lượt là sin(8*t)+sin(9*t), 2*cos(0.5*t), -2*cos(0.5*t). Miền t từ 0 đến 12.",
+    "shapes": [
+      {
+        "id": "waves-modern-23",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 12,
+        "ymin": -2.3,
+        "ymax": 2.5,
+        "xlabel": "$t$",
+        "ylabel": "$u$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-24",
+        "kind": "parametric",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "t",
+        "yExpr": "sin(8*t)+sin(9*t)",
+        "tmin": 0,
+        "tmax": 12,
+        "samples": 500,
+        "scale": 1,
+        "rotation": 0,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-25",
+        "kind": "parametric",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "t",
+        "yExpr": "2*cos(0.5*t)",
+        "tmin": 0,
+        "tmax": 12,
+        "samples": 500,
+        "scale": 1,
+        "rotation": 0,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-26",
+        "kind": "parametric",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "t",
+        "yExpr": "-2*cos(0.5*t)",
+        "tmin": 0,
+        "tmax": 12,
+        "samples": 500,
+        "scale": 1,
+        "rotation": 0,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Bó sóng với bao Gaussian",
+    "meaning": "Đây là một lát cắt không gian của bó sóng; đường bao exp(−(x−x₀)²/(2σ²)) điều chỉnh biên độ. Hình không mô phỏng vận tốc nhóm hay tán sắc.",
+    "recipe": "Đường sóng từ (0,0) đến (8,0): A=0.9, λ=0.65, pha 90°. Bật Bao Gaussian: tâm 50%, độ rộng σ=15%.",
+    "shapes": [
+      {
+        "id": "waves-modern-27",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-28",
+        "kind": "wave",
+        "p1": [
+          0,
+          0
+        ],
+        "p2": [
+          8,
+          0
+        ],
+        "amplitude": 0.9,
+        "wavelength": 0.65,
+        "phase": 90,
+        "envelope": {
+          "center": 0.5,
+          "width": 0.15
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-29",
+        "kind": "parametric",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "t",
+        "yExpr": ".9*exp(-.5*((t-4)/1.2)^2)",
+        "tmin": 0,
+        "tmax": 8,
+        "samples": 500,
+        "scale": 1,
+        "rotation": 0,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-30",
+        "kind": "parametric",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "t",
+        "yExpr": "-.9*exp(-.5*((t-4)/1.2)^2)",
+        "tmin": 0,
+        "tmax": 8,
+        "samples": 500,
+        "scale": 1,
+        "rotation": 0,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Doppler: nguồn chuyển động sang phải",
+    "meaning": "Mỗi vòng có tâm tại vị trí phát trong quá khứ. Bước bán kính 0.5, bước dịch tâm −0.22 ứng với tốc độ nguồn bằng 0.44 tốc độ sóng. Phía trước có khoảng cách mặt sóng nhỏ hơn.",
+    "recipe": "Tròn / ellipse tâm (−0.22,0), bán kính 0.5. Bật Lặp các vòng: 6 vòng, bước bán kính 0.5, dịch tâm (−0.22,0). Điểm S hiện tại ở (0,0).",
+    "shapes": [
+      {
+        "id": "waves-modern-31",
+        "kind": "circle",
+        "c": [
+          -0.22,
+          0
+        ],
+        "rx": 0.5,
+        "ry": 0.5,
+        "repeat": {
+          "count": 6,
+          "step": [
+            -0.22,
+            0
+          ],
+          "radiusStep": 0.5
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-32",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.1,
+        "label": "$S$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-33",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-34",
+        "kind": "text",
+        "p": [
+          -3.2,
+          3.4
+        ],
+        "text": "Sau nguồn: λ lớn",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-35",
+        "kind": "text",
+        "p": [
+          1.4,
+          3.4
+        ],
+        "text": "Trước nguồn: λ nhỏ",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Giao thoa hai nguồn: bản đồ cường độ",
+    "meaning": "Hai nguồn đồng pha tại (−1,0) và (1,0), số sóng k=6. Cường độ tương đối là bình phương môđun tổng phasor, từ 0 đến 4; bỏ qua suy giảm biên độ theo khoảng cách.",
+    "recipe": "Trường & đường mức: tắt vectơ, bật Tô màu theo f(x,y); miền x=−3..3, y=−2..2, ngưỡng 0..4, độ phân giải 64. Công thức đầy đủ nằm trong hướng dẫn.",
+    "shapes": [
+      {
+        "id": "waves-modern-36",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -3,
+        "xmax": 3,
+        "ymin": -2,
+        "ymax": 2,
+        "fx": "1",
+        "fy": "0",
+        "scalar": "(cos(6*sqrt((x-1)^2+y^2))+cos(6*sqrt((x+1)^2+y^2)))^2+(sin(6*sqrt((x-1)^2+y^2))+sin(6*sqrt((x+1)^2+y^2)))^2",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        },
+        "heatmap": {
+          "min": 0,
+          "max": 4,
+          "low": "#ffffff",
+          "high": "#0284c7",
+          "resolution": 64
+        }
+      },
+      {
+        "id": "waves-modern-37",
+        "kind": "point",
+        "p": [
+          -1,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.08,
+        "label": "$S_1$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-38",
+        "kind": "point",
+        "p": [
+          1,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.08,
+        "label": "$S_2$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-39",
+        "kind": "text",
+        "p": [
+          0,
+          2.4
+        ],
+        "text": "Trắng: 0 · Xanh đậm: 4",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Hai khe Young: đường đi và vân trên màn",
+    "meaning": "Hai khe hẹp kết hợp, màn xa: I/Iₘₐₓ=cos²(πdy/(λD)). Chọn d=1.2, λD=0.8 cho bản đồ vân; đường đỏ chỉ đường đi từ hai khe đến một điểm P, không phải đường sức.",
+    "recipe": "Dùng ba đoạn thẳng chừa hai khe; hai Điểm tại (0,±0.6), nối tới P=(5,0.8). Trường màu miền x=4.8..5.2, y=−2..2: cos(pi*1.2*y/0.8)^2, ngưỡng 0..1.",
+    "shapes": [
+      {
+        "id": "waves-modern-40",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": 4.8,
+        "xmax": 5.2,
+        "ymin": -2,
+        "ymax": 2,
+        "fx": "1",
+        "fy": "0",
+        "scalar": "cos(pi*1.2*y/0.8)^2",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        },
+        "heatmap": {
+          "min": 0,
+          "max": 1,
+          "low": "#ffffff",
+          "high": "#0284c7",
+          "resolution": 64
+        }
+      },
+      {
+        "id": "waves-modern-41",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -2
+          ],
+          [
+            0,
+            -0.72
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-42",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -0.48
+          ],
+          [
+            0,
+            0.48
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-43",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0.72
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-44",
+        "kind": "point",
+        "p": [
+          0,
+          -0.6
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "$S_1$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-45",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -0.6
+          ],
+          [
+            5,
+            0.8
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-46",
+        "kind": "point",
+        "p": [
+          0,
+          0.6
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "$S_2$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-47",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0.6
+          ],
+          [
+            5,
+            0.8
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-48",
+        "kind": "point",
+        "p": [
+          5,
+          0.8
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "$P$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-49",
+        "kind": "text",
+        "p": [
+          0,
+          2.4
+        ],
+        "text": "Hai khe",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-50",
+        "kind": "text",
+        "p": [
+          5,
+          2.4
+        ],
+        "text": "Màn xa",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-51",
+        "kind": "text",
+        "p": [
+          2.6,
+          -1.6
+        ],
+        "text": "Δr ≈ dy/D",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "Nhiễu xạ một khe: vân trung tâm rộng",
+    "meaning": "Trong gần đúng Fraunhofer, u=a sinθ/λ và I/I₀=[sin(πu)/(πu)]². Các cực tiểu tại u=±1,±2,…; ở u=0 giá trị giới hạn bằng 1.",
+    "recipe": "Đường tham số x(t)=t, y(t)=3*(sin(pi*t)/(pi*t))^2, miền −3..3. Để biểu thức không có điểm kỳ dị, ví dụ dùng hai nửa và nối giới hạn ở 0. Trường màu lấy mẫu tâm ô, không trùng 0.",
+    "shapes": [
+      {
+        "id": "waves-modern-52",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": -3.3,
+        "xmax": 3.3,
+        "ymin": 0,
+        "ymax": 3.4,
+        "xlabel": "$u$",
+        "ylabel": "$I$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-53",
+        "kind": "parametric",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "t",
+        "yExpr": "3*(sin(pi*t)/(pi*t))^2",
+        "tmin": -3,
+        "tmax": -0.001,
+        "samples": 500,
+        "scale": 1,
+        "rotation": 0,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-54",
+        "kind": "parametric",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "t",
+        "yExpr": "3*(sin(pi*t)/(pi*t))^2",
+        "tmin": 0.001,
+        "tmax": 3,
+        "samples": 500,
+        "scale": 1,
+        "rotation": 0,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-55",
+        "kind": "polyline",
+        "pts": [
+          [
+            -0.001,
+            2.9999901304
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0.001,
+            2.9999901304
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-56",
+        "kind": "text",
+        "p": [
+          -2,
+          -0.3
+        ],
+        "text": "-2",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-57",
+        "kind": "text",
+        "p": [
+          -1,
+          -0.3
+        ],
+        "text": "-1",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-58",
+        "kind": "text",
+        "p": [
+          0,
+          -0.3
+        ],
+        "text": "0",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-59",
+        "kind": "text",
+        "p": [
+          1,
+          -0.3
+        ],
+        "text": "1",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-60",
+        "kind": "text",
+        "p": [
+          2,
+          -0.3
+        ],
+        "text": "2",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-61",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -3,
+        "xmax": 3,
+        "ymin": -1,
+        "ymax": -0.6,
+        "fx": "1",
+        "fy": "0",
+        "scalar": "(sin(pi*x)/(pi*x))^2",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        },
+        "heatmap": {
+          "min": 0,
+          "max": 1,
+          "low": "#ffffff",
+          "high": "#0284c7",
+          "resolution": 64
+        }
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Quang điện: photon tới và electron thoát",
+    "meaning": "Một photon có hf lớn hơn công thoát Φ có thể giải phóng electron; động năng cực đại Kₘₐₓ=hf−Φ. Đây là sơ đồ tương tác, không thể hiện mọi electron có cùng động năng.",
+    "recipe": "Đa giác tô nhạt làm kim loại; Đường sóng nghiêng có bao Gaussian làm photon; ba mũi tên và Điểm làm electron. Thêm nhãn hf, Φ và Kₘₐₓ.",
+    "shapes": [
+      {
+        "id": "waves-modern-62",
+        "kind": "rect",
+        "a": [
+          0,
+          -1.4
+        ],
+        "b": [
+          0.35,
+          1.4
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#cbd5e1",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-63",
+        "kind": "wave",
+        "p1": [
+          -3,
+          1.8
+        ],
+        "p2": [
+          0,
+          0.3
+        ],
+        "amplitude": 0.12,
+        "wavelength": 0.45,
+        "phase": 0,
+        "envelope": {
+          "center": 0.5,
+          "width": 0.25
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-64",
+        "kind": "polyline",
+        "pts": [
+          [
+            -0.6,
+            0.6
+          ],
+          [
+            0,
+            0.3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-65",
+        "kind": "text",
+        "p": [
+          -2,
+          2.3
+        ],
+        "text": "Photon: hf",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-66",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.35,
+            0.1
+          ],
+          [
+            2,
+            1.2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-67",
+        "kind": "point",
+        "p": [
+          2,
+          1.2
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-68",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.35,
+            0.1
+          ],
+          [
+            2.4,
+            0.2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-69",
+        "kind": "point",
+        "p": [
+          2.4,
+          0.2
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-70",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.35,
+            0.1
+          ],
+          [
+            1.7,
+            -0.9
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-71",
+        "kind": "point",
+        "p": [
+          1.7,
+          -0.9
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-72",
+        "kind": "text",
+        "p": [
+          2.5,
+          1.7
+        ],
+        "text": "Electron",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-73",
+        "kind": "text",
+        "p": [
+          0,
+          -1.9
+        ],
+        "text": "Kim loại · Φ",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-74",
+        "kind": "text",
+        "p": [
+          3,
+          -1.9
+        ],
+        "text": "Kₘₐₓ = hf − Φ",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "title": "Ngưỡng quang điện trên đồ thị",
+    "meaning": "Đường Kₘₐₓ theo tần số có hệ số góc h và cắt trục tần số ở f₀=Φ/h. Dưới f₀ không có quang electron; không kéo đường về vùng động năng âm.",
+    "recipe": "Trục f–K; Đường từ (2,0) đến (6,3), chấm tại (2,0) và nhãn f₀. Các giá trị là đơn vị quy ước, không phải số đo thực nghiệm.",
+    "shapes": [
+      {
+        "id": "waves-modern-75",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 6.5,
+        "ymin": 0,
+        "ymax": 3.7,
+        "xlabel": "$f$",
+        "ylabel": "$K_(max)$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-76",
+        "kind": "polyline",
+        "pts": [
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 1.1,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-77",
+        "kind": "point",
+        "p": [
+          2,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "$f_0$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-78",
+        "kind": "text",
+        "p": [
+          1,
+          1.4
+        ],
+        "text": "Không phát",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-79",
+        "kind": "text",
+        "p": [
+          1,
+          1.05
+        ],
+        "text": "electron",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-80",
+        "kind": "text",
+        "p": [
+          4.5,
+          3.6
+        ],
+        "text": "Hệ số góc h",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "title": "Mức năng lượng hydrogen và photon chuyển mức",
+    "meaning": "Eₙ=−13.6/n² eV, ngưỡng ion hóa E=0. Mũi tên n=3 → n=2 biểu diễn phát photon, hf=E₃−E₂. Trục đứng dùng chung tỉ lệ 0.3 đơn vị/eV.",
+    "recipe": "Dùng Đường ngang cho E=0, −0.85, −1.5111, −3.4, −13.6 eV; nhân các tung độ với 0.3. Mũi tên chuyển mức đi xuống, sóng nhỏ biểu diễn photon phát ra.",
+    "shapes": [
+      {
+        "id": "waves-modern-81",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -4.08
+          ],
+          [
+            4,
+            -4.08
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-82",
+        "kind": "text",
+        "p": [
+          -0.8,
+          -4.08
+        ],
+        "text": "n = 1",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-83",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -1.02
+          ],
+          [
+            4,
+            -1.02
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-84",
+        "kind": "text",
+        "p": [
+          -0.8,
+          -1.02
+        ],
+        "text": "n = 2",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-85",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -0.4533333333333333
+          ],
+          [
+            4,
+            -0.4533333333333333
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-86",
+        "kind": "text",
+        "p": [
+          -0.8,
+          -0.4533333333333333
+        ],
+        "text": "n = 3",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-87",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -0.255
+          ],
+          [
+            4,
+            -0.255
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-88",
+        "kind": "text",
+        "p": [
+          -0.8,
+          0.35
+        ],
+        "text": "n = 4",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-89",
+        "kind": "polyline",
+        "pts": [
+          [
+            -0.35,
+            0.35
+          ],
+          [
+            -0.1,
+            -0.255
+          ],
+          [
+            0,
+            -0.255
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.35,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-90",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-91",
+        "kind": "text",
+        "p": [
+          5.7,
+          0
+        ],
+        "text": "E = 0: ion hóa",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-92",
+        "kind": "polyline",
+        "pts": [
+          [
+            2,
+            -0.4533333333333333
+          ],
+          [
+            2,
+            -1.02
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-93",
+        "kind": "wave",
+        "p1": [
+          2.2,
+          -0.72
+        ],
+        "p2": [
+          5.5,
+          -1.6
+        ],
+        "amplitude": 0.1,
+        "wavelength": 0.5,
+        "phase": 0,
+        "envelope": {
+          "center": 0.5,
+          "width": 0.25
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-94",
+        "kind": "text",
+        "p": [
+          5.8,
+          -2
+        ],
+        "text": "hf = E₃ − E₂",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-95",
+        "kind": "text",
+        "p": [
+          2,
+          -4.6
+        ],
+        "text": "Các mức không cách đều",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "title": "Hạt trong hộp: hàm sóng và mật độ xác suất",
+    "meaning": "Hộp vô hạn dài L=4, trạng thái n=2: ψ=√(2/L) sin(2πx/L). Mật độ |ψ|² không âm và không phải quỹ đạo chuyển động của hạt.",
+    "recipe": "Hai Đường tham số với x=t, y=sqrt(0.5)*sin(pi*t/2) và 0.5*sin(pi*t/2)^2, miền 0..4. Đặt đồ thị thứ hai thấp hơn 2.2 đơn vị.",
+    "shapes": [
+      {
+        "id": "waves-modern-96",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 4.5,
+        "ymin": -0.9,
+        "ymax": 1,
+        "xlabel": "$x$",
+        "ylabel": "$psi$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-97",
+        "kind": "parametric",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "t",
+        "yExpr": "sqrt(.5)*sin(pi*t/2)",
+        "tmin": 0,
+        "tmax": 4,
+        "samples": 500,
+        "scale": 1,
+        "rotation": 0,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-98",
+        "kind": "axes",
+        "p": [
+          0,
+          -2.2
+        ],
+        "xmin": 0,
+        "xmax": 4.5,
+        "ymin": 0,
+        "ymax": 0.9,
+        "xlabel": "$x$",
+        "ylabel": "$abs(psi)^2$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-99",
+        "kind": "parametric",
+        "p": [
+          0,
+          -2.2
+        ],
+        "xExpr": "t",
+        "yExpr": ".5*sin(pi*t/2)^2",
+        "tmin": 0,
+        "tmax": 4,
+        "samples": 500,
+        "scale": 1,
+        "rotation": 0,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-100",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -3
+          ],
+          [
+            0,
+            1.1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-101",
+        "kind": "polyline",
+        "pts": [
+          [
+            4,
+            -3
+          ],
+          [
+            4,
+            1.1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "title": "Orbital 2p: lát cắt mật độ, không phải quỹ đạo",
+    "meaning": "Với trục orbital chọn theo y và đơn vị a₀, lát cắt qua tâm của mật độ 2p tỉ lệ y² exp(−r). Đường y=0 là nút. Bản đồ là lát cắt, không phải mật độ đã tích phân theo chiều nhìn.",
+    "recipe": "Trường màu: f(x,y)=y^2*exp(-sqrt(x^2+y^2)); miền −5..5 cho cả x/y; ngưỡng 0..0.55, độ phân giải 64. Dùng Điểm nhỏ cho hạt nhân và đường đứt y=0.",
+    "shapes": [
+      {
+        "id": "waves-modern-102",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -5,
+        "xmax": 5,
+        "ymin": -5,
+        "ymax": 5,
+        "fx": "1",
+        "fy": "0",
+        "scalar": "y^2*exp(-sqrt(x^2+y^2))",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        },
+        "heatmap": {
+          "min": 0,
+          "max": 0.55,
+          "low": "#ffffff",
+          "high": "#0284c7",
+          "resolution": 64
+        }
+      },
+      {
+        "id": "waves-modern-103",
+        "kind": "polyline",
+        "pts": [
+          [
+            -5,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-104",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.1,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-105",
+        "kind": "text",
+        "p": [
+          0,
+          5.6
+        ],
+        "text": "Lát cắt orbital 2p",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 18,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-106",
+        "kind": "text",
+        "p": [
+          0,
+          -5.7
+        ],
+        "text": "Trắng: nút · Đậm: mật độ lớn",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 18,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "title": "Phân rã alpha: bảo toàn số khối và điện tích",
+    "meaning": "Sơ đồ ví dụ ²³⁸U → ²³⁴Th + ⁴He. Các cụm tròn chỉ tượng trưng hạt nhân, không biểu diễn đủ 238 nucleon hay kích thước thật. Hạt alpha gồm 2 proton và 2 neutron.",
+    "recipe": "Tròn tô nhạt cho hạt nhân mẹ/con; bốn Điểm có màu phân biệt cho alpha; nối bằng mũi tên. Dùng Chữ cho phương trình và chú giải proton/neutron.",
+    "shapes": [
+      {
+        "id": "waves-modern-107",
+        "kind": "circle",
+        "c": [
+          0,
+          0
+        ],
+        "rx": 0.75,
+        "ry": 0.75,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#dbeafe",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-108",
+        "kind": "text",
+        "p": [
+          0,
+          0
+        ],
+        "text": "²³⁸U",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-109",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            0
+          ],
+          [
+            2.6,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-110",
+        "kind": "circle",
+        "c": [
+          3.5,
+          0
+        ],
+        "rx": 0.72,
+        "ry": 0.72,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#dbeafe",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-111",
+        "kind": "text",
+        "p": [
+          3.5,
+          0
+        ],
+        "text": "²³⁴Th",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-112",
+        "kind": "text",
+        "p": [
+          4.7,
+          0
+        ],
+        "text": "+",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-113",
+        "kind": "point",
+        "p": [
+          5.4,
+          -0.16
+        ],
+        "marker": "dot",
+        "radius": 0.14,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-114",
+        "kind": "point",
+        "p": [
+          5.4,
+          0.16
+        ],
+        "marker": "dot",
+        "radius": 0.14,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-115",
+        "kind": "point",
+        "p": [
+          5.72,
+          -0.16
+        ],
+        "marker": "dot",
+        "radius": 0.14,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-116",
+        "kind": "point",
+        "p": [
+          5.72,
+          0.16
+        ],
+        "marker": "dot",
+        "radius": 0.14,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-117",
+        "kind": "text",
+        "p": [
+          5.6,
+          -0.8
+        ],
+        "text": "⁴He: alpha",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-118",
+        "kind": "text",
+        "p": [
+          2.8,
+          -1.6
+        ],
+        "text": "238 = 234 + 4 · 92 = 90 + 2",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-119",
+        "kind": "text",
+        "p": [
+          2.8,
+          1.5
+        ],
+        "text": "Đỏ: proton · Xám: neutron",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "title": "Phân rã phóng xạ và chu kỳ bán rã",
+    "meaning": "Số hạt nhân mẹ trung bình N(t)=N₀·2^(−t/T₁/₂). Với t/T₁/₂ trên trục ngang, tại 1,2,3 chu kỳ còn 1/2,1/4,1/8. Đây là kỳ vọng thống kê.",
+    "recipe": "Đường tham số x=t, y=3*2^(-t), miền 0..5; trục x theo chu kỳ bán rã. Thêm Điểm và đường dóng tại t=0,1,2,3.",
+    "shapes": [
+      {
+        "id": "waves-modern-120",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 5.4,
+        "ymin": 0,
+        "ymax": 3.5,
+        "xlabel": "$t/T_(1/2)$",
+        "ylabel": "$N$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-121",
+        "kind": "parametric",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "t",
+        "yExpr": "3*2^(-t)",
+        "tmin": 0,
+        "tmax": 5,
+        "samples": 500,
+        "scale": 1,
+        "rotation": 0,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-122",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-123",
+        "kind": "point",
+        "p": [
+          0,
+          3
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-124",
+        "kind": "text",
+        "p": [
+          0,
+          -0.3
+        ],
+        "text": "0",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-125",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-126",
+        "kind": "point",
+        "p": [
+          1,
+          1.5
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-127",
+        "kind": "text",
+        "p": [
+          1,
+          -0.3
+        ],
+        "text": "1",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-128",
+        "kind": "polyline",
+        "pts": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0.75
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-129",
+        "kind": "point",
+        "p": [
+          2,
+          0.75
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-130",
+        "kind": "text",
+        "p": [
+          2,
+          -0.3
+        ],
+        "text": "2",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-131",
+        "kind": "polyline",
+        "pts": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            0.375
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-132",
+        "kind": "point",
+        "p": [
+          3,
+          0.375
+        ],
+        "marker": "dot",
+        "radius": 0.055,
+        "label": "",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.08
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-133",
+        "kind": "text",
+        "p": [
+          3,
+          -0.3
+        ],
+        "text": "3",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "waves-modern-134",
+        "kind": "text",
+        "p": [
+          3,
+          2
+        ],
+        "text": "N = N₀ · 2^(−t/T₁/₂)",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.15,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  }
+]

@@ -41,8 +41,10 @@
     "electron-builder": "^26.18.0",
     "jszip": "^3.10.2",
     "lucide-react": "^1.80.0",
+    "mathjs": "^15.3.0",
     "mathlive": "^0.111.4",
     "pdfjs-dist": "^6.5.438",
+    "polygon-clipping": "^0.15.7",
     "prosemirror-search": "^1.1.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -50,7 +52,8 @@
     "temml": "^0.14.0",
     "tex2typst": "^0.6.2",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.3.8",
+    "zustand": "^5.1.0"
   },
   "build": {
     "appId": "vn.vietphys.studio",

@@ -1,0 +1,4065 @@
+[
+  {
+    "number": 1,
+    "title": "Chuyển động nhiệt của các phân tử",
+    "topic": "Nhiệt học",
+    "meaning": "Các vectơ minh họa vận tốc ngẫu nhiên của phân tử. Va chạm với thành bình tạo áp suất; hình không phải một quỹ đạo mô phỏng.",
+    "recipe": "Đa giác bình → chữ nhật piston → nhiều điểm → vectơ hướng và độ dài khác nhau.",
+    "shapes": [
+      {
+        "kind": "rect",
+        "id": "thermal-em-0",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          6,
+          3.5
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#f0f9ff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "rect",
+        "id": "thermal-em-1",
+        "a": [
+          5.6,
+          0
+        ],
+        "b": [
+          6,
+          3.5
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-2",
+        "pts": [
+          [
+            6,
+            1.75
+          ],
+          [
+            7.2,
+            1.75
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-3",
+        "p": [
+          6.1,
+          4
+        ],
+        "text": "Piston",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-4",
+        "p": [
+          0.7,
+          0.6
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-5",
+        "pts": [
+          [
+            0.7,
+            0.6
+          ],
+          [
+            0.95,
+            0.6
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-6",
+        "p": [
+          1.6,
+          2.7
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-7",
+        "pts": [
+          [
+            1.6,
+            2.7
+          ],
+          [
+            1.3714079481822141,
+            2.909393585970857
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-8",
+        "p": [
+          2.5,
+          1.4
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-9",
+        "pts": [
+          [
+            2.5,
+            1.4
+          ],
+          [
+            2.5323746238725953,
+            1.031419094730739
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-10",
+        "p": [
+          3.5,
+          2.8
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-11",
+        "pts": [
+          [
+            3.5,
+            2.8
+          ],
+          [
+            3.7615910652488695,
+            3.1412771814551355
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-12",
+        "p": [
+          4.7,
+          0.6
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-13",
+        "pts": [
+          [
+            4.7,
+            0.6
+          ],
+          [
+            4.217502950660878,
+            0.5145798772007399
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-14",
+        "p": [
+          4.6,
+          2.1
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-15",
+        "pts": [
+          [
+            4.6,
+            2.1
+          ],
+          [
+            4.810963489683123,
+            1.9658567704998913
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-16",
+        "p": [
+          0.7,
+          2.1
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-17",
+        "pts": [
+          [
+            0.7,
+            2.1
+          ],
+          [
+            0.6194566195737362,
+            2.399353910730276
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-18",
+        "p": [
+          3.5,
+          0.5
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-19",
+        "pts": [
+          [
+            3.5,
+            0.5
+          ],
+          [
+            3.329548922657796,
+            0.1716001975748433
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-20",
+        "p": [
+          2.3,
+          2.8
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-21",
+        "pts": [
+          [
+            2.3,
+            2.8
+          ],
+          [
+            2.703864749079654,
+            2.947625419392555
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-22",
+        "pts": [
+          [
+            6.4,
+            1.75
+          ],
+          [
+            7.4,
+            1.75
+          ]
+        ],
+        "closed": false,
+        "label": "$F$",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-23",
+        "p": [
+          2.5,
+          4
+        ],
+        "text": "$p V=N k_B T$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Chu trình trên đồ thị p–V",
+    "topic": "Nhiệt động lực học",
+    "meaning": "Chu trình đi theo chiều kim đồng hồ có công do khí thực hiện dương. Quy ước $Delta U=Q-W$; qua một chu trình, $Delta U=0$ nên $Q_(\"net\")=W_(\"net\")$.",
+    "recipe": "Hệ trục → đa giác tô nhạt và gạch vùng → dãy mũi tên theo chiều đường → nhãn trạng thái.",
+    "shapes": [
+      {
+        "kind": "axes",
+        "id": "thermal-em-24",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 6,
+        "ymin": 0,
+        "ymax": 4.2,
+        "xlabel": "$V$",
+        "ylabel": "$p$",
+        "origin": true,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-25",
+        "pts": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            3.3
+          ],
+          [
+            5,
+            3.3
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "closed": true,
+        "hatch": {
+          "spacing": 0.2,
+          "angle": 45,
+          "cross": false,
+          "color": "#7dd3fc",
+          "thickness": 0.3
+        },
+        "vectors": {
+          "count": 4,
+          "mode": "tangent",
+          "angle": 0,
+          "startLength": 0.5,
+          "endLength": 0.5,
+          "anchor": "center",
+          "start": 0.1,
+          "end": 0.85,
+          "offset": 0,
+          "hidePath": false
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#e0f2fe",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-26",
+        "p": [
+          3,
+          2
+        ],
+        "text": "$W_(\"net\")$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-27",
+        "p": [
+          1,
+          1
+        ],
+        "label": "$A$",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-28",
+        "p": [
+          1,
+          3.3
+        ],
+        "label": "$B$",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-29",
+        "p": [
+          5,
+          3.3
+        ],
+        "label": "$C$",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-30",
+        "p": [
+          5,
+          1
+        ],
+        "label": "$D$",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Dòng năng lượng qua động cơ nhiệt",
+    "topic": "Nhiệt động lực học",
+    "meaning": "Động cơ nhận nhiệt Qh từ nguồn nóng, sinh công W và thải Qc. Trong một chu trình: $W=Q_h-Q_c$, $eta=W/Q_h$.",
+    "recipe": "Chữ nhật và tròn → mũi tên có nhãn → căn các luồng năng lượng.",
+    "shapes": [
+      {
+        "kind": "rect",
+        "id": "thermal-em-31",
+        "a": [
+          1.2,
+          3.6
+        ],
+        "b": [
+          4.8,
+          4.4
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#fee2e2",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-32",
+        "p": [
+          3,
+          4
+        ],
+        "text": "Nguồn nóng",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "circle",
+        "id": "thermal-em-33",
+        "c": [
+          3,
+          2
+        ],
+        "rx": 0.8,
+        "ry": 0.8,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#f1f5f9",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-34",
+        "p": [
+          3,
+          2
+        ],
+        "text": "Động cơ",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "rect",
+        "id": "thermal-em-35",
+        "a": [
+          1.2,
+          -0.4
+        ],
+        "b": [
+          4.8,
+          0.4
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#dbeafe",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-36",
+        "p": [
+          3,
+          0
+        ],
+        "text": "Nguồn lạnh",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-37",
+        "pts": [
+          [
+            3,
+            3.6
+          ],
+          [
+            3,
+            2.85
+          ]
+        ],
+        "closed": false,
+        "label": "$Q_h$",
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-38",
+        "pts": [
+          [
+            3,
+            1.15
+          ],
+          [
+            3,
+            0.4
+          ]
+        ],
+        "closed": false,
+        "label": "$Q_c$",
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-39",
+        "pts": [
+          [
+            3.85,
+            2
+          ],
+          [
+            6.3,
+            2
+          ]
+        ],
+        "closed": false,
+        "label": "$W$",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0d9488",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Truyền nhiệt và các đường đẳng nhiệt",
+    "topic": "Truyền nhiệt",
+    "meaning": "Minh họa nhiệt độ tuyến tính $T(x,y)=80-10x$. Dòng nhiệt dẫn hướng từ nóng sang lạnh; các đường mức có T bằng nhau.",
+    "recipe": "Trường & đường mức → f=80-10*x → các mức 30,50,70 → Fx=1,Fy=0. Đây là mô hình trường được nhập sẵn.",
+    "shapes": [
+      {
+        "kind": "rect",
+        "id": "thermal-em-40",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          6,
+          3
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#f8fafc",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "thermal-em-41",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": 0,
+        "xmax": 6,
+        "ymin": 0,
+        "ymax": 3,
+        "fx": "1",
+        "fy": "0",
+        "scalar": "80-10*x",
+        "showVectors": true,
+        "showContours": true,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          30,
+          50,
+          70
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": true,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.55,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.1,
+          "markWidth": 0.07
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-42",
+        "p": [
+          0,
+          3.6
+        ],
+        "text": "Nóng: 80",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-43",
+        "p": [
+          6,
+          3.6
+        ],
+        "text": "Lạnh: 20",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-44",
+        "p": [
+          3,
+          -0.7
+        ],
+        "text": "$j_Q=-k nabla T$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Lực Coulomb giữa hai điện tích cùng dấu",
+    "topic": "Điện tĩnh",
+    "meaning": "Hai điện tích cùng dấu đẩy nhau. Hai lực tương tác bằng nhau về độ lớn và ngược chiều; $F=k abs(q_1 q_2)/r^2$.",
+    "recipe": "Điểm rỗng có ký hiệu + → hai vectơ lực đối nhau → đường kích thước r.",
+    "shapes": [
+      {
+        "kind": "point",
+        "id": "thermal-em-45",
+        "p": [
+          2,
+          2
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "hollow",
+        "radius": 0.23,
+        "symbol": "$+$",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-46",
+        "p": [
+          5,
+          2
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "hollow",
+        "radius": 0.23,
+        "symbol": "$+$",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-47",
+        "p": [
+          2,
+          2.7
+        ],
+        "text": "$q_1$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-48",
+        "p": [
+          5,
+          2.7
+        ],
+        "text": "$q_2$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-49",
+        "pts": [
+          [
+            1.7,
+            2
+          ],
+          [
+            0.3,
+            2
+          ]
+        ],
+        "closed": false,
+        "label": "$F_(21)$",
+        "labelOffset": -0.25,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-50",
+        "pts": [
+          [
+            5.3,
+            2
+          ],
+          [
+            6.7,
+            2
+          ]
+        ],
+        "closed": false,
+        "label": "$F_(12)$",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "dimension",
+        "id": "thermal-em-51",
+        "p1": [
+          2,
+          2
+        ],
+        "p2": [
+          5,
+          2
+        ],
+        "label": "$r$",
+        "offset": -0.7,
+        "labelOffset": -0.35,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Điện trường và điện thế của điện tích điểm",
+    "topic": "Điện trường và điện thế",
+    "meaning": "Chọn đơn vị sao cho kq=1: $V=1/r$, $bold(E)=bold(r)/r^3$. Mũi tên được chuẩn hóa để thấy hướng; độ dài không thể hiện cường độ.",
+    "recipe": "Trường & đường mức → nhập V và hai thành phần E → đường mức 0.5,0.7,1,1.5 → điểm + ở gốc.",
+    "shapes": [
+      {
+        "id": "thermal-em-52",
+        "kind": "field",
+        "p": [
+          3,
+          2
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -2.5,
+        "xmax": 2.5,
+        "ymin": -2,
+        "ymax": 2,
+        "fx": "x/(x^2+y^2)^(3/2)",
+        "fy": "y/(x^2+y^2)^(3/2)",
+        "scalar": "1/sqrt(x^2+y^2)",
+        "showVectors": true,
+        "showContours": true,
+        "normalize": true,
+        "density": 11,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          0.5,
+          0.7,
+          1,
+          1.5
+        ],
+        "resolution": 64,
+        "contourColor": "#b45309",
+        "contourLabels": true,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.55,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.1,
+          "markWidth": 0.07
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-53",
+        "p": [
+          3,
+          2
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "hollow",
+        "radius": 0.23,
+        "symbol": "$+$",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Lưỡng cực điện",
+    "topic": "Điện trường và điện thế",
+    "meaning": "Điện tích +q bên trái, −q bên phải. Điện thế là tổng đại số; đường V=0 nằm trên trung trực. Mũi tên chỉ hướng trường tại các điểm lấy mẫu.",
+    "recipe": "Trường & đường mức → cộng hai công thức nguồn → nhập các mức âm, 0 và dương → hai điểm điện tích.",
+    "shapes": [
+      {
+        "id": "thermal-em-54",
+        "kind": "field",
+        "p": [
+          3,
+          2
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -3,
+        "xmax": 3,
+        "ymin": -2,
+        "ymax": 2,
+        "fx": "(x+1)/((x+1)^2+y^2)^(3/2)-(x-1)/((x-1)^2+y^2)^(3/2)",
+        "fy": "y/((x+1)^2+y^2)^(3/2)-y/((x-1)^2+y^2)^(3/2)",
+        "scalar": "1/sqrt(((x+1)^2+y^2))-1/sqrt(((x-1)^2+y^2))",
+        "showVectors": true,
+        "showContours": true,
+        "normalize": true,
+        "density": 13,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          -0.5,
+          0,
+          0.5,
+          1
+        ],
+        "resolution": 60,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.55,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.1,
+          "markWidth": 0.07
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-55",
+        "p": [
+          2,
+          2
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "hollow",
+        "radius": 0.23,
+        "symbol": "$+$",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-56",
+        "p": [
+          4,
+          2
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "hollow",
+        "radius": 0.23,
+        "symbol": "$-$",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-57",
+        "p": [
+          3,
+          4.5
+        ],
+        "text": "$V=0$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#b45309",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Điện trường đều giữa hai bản phẳng",
+    "topic": "Điện trường và điện thế",
+    "meaning": "Bỏ qua hiệu ứng mép: trường hướng từ bản dương sang bản âm. Điện thế giảm theo chiều trường, các đường đẳng thế vuông góc với trường.",
+    "recipe": "Hai đường bản → nhãn +/− → trường đều → đường mức song song các bản → nhãn khoảng cách.",
+    "shapes": [
+      {
+        "kind": "polyline",
+        "id": "thermal-em-58",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3.6
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-59",
+        "pts": [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            3.6
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-60",
+        "p": [
+          -0.3,
+          0.35
+        ],
+        "text": "$+$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-61",
+        "p": [
+          6.3,
+          0.35
+        ],
+        "text": "$-$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-62",
+        "p": [
+          -0.3,
+          1.0499999999999998
+        ],
+        "text": "$+$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-63",
+        "p": [
+          6.3,
+          1.0499999999999998
+        ],
+        "text": "$-$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-64",
+        "p": [
+          -0.3,
+          1.75
+        ],
+        "text": "$+$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-65",
+        "p": [
+          6.3,
+          1.75
+        ],
+        "text": "$-$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-66",
+        "p": [
+          -0.3,
+          2.4499999999999997
+        ],
+        "text": "$+$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-67",
+        "p": [
+          6.3,
+          2.4499999999999997
+        ],
+        "text": "$-$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-68",
+        "p": [
+          -0.3,
+          3.15
+        ],
+        "text": "$+$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-69",
+        "p": [
+          6.3,
+          3.15
+        ],
+        "text": "$-$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "thermal-em-70",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": 0.4,
+        "xmax": 5.6,
+        "ymin": 0,
+        "ymax": 3.6,
+        "fx": "1",
+        "fy": "0",
+        "scalar": "6-x",
+        "showVectors": true,
+        "showContours": true,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          1.5,
+          3,
+          4.5
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": true,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.55,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.1,
+          "markWidth": 0.07
+        }
+      },
+      {
+        "kind": "dimension",
+        "id": "thermal-em-71",
+        "p1": [
+          0,
+          0
+        ],
+        "p2": [
+          6,
+          0
+        ],
+        "label": "$d$",
+        "offset": -0.55,
+        "labelOffset": -0.35,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "Đo dòng và điện áp trên điện trở",
+    "topic": "Mạch điện",
+    "meaning": "Ampe kế lý tưởng mắc nối tiếp, vôn kế lý tưởng mắc song song điện trở. $U=I R$; công suất tiêu thụ $P=U I=I^2 R$.",
+    "recipe": "Linh kiện nguồn, R, đồng hồ A/V → Đường nối / dây dẫn → chọn chân và kiểu đi dây vuông góc.",
+    "shapes": [
+      {
+        "kind": "stencil",
+        "id": "thermal-em-72",
+        "type": "voltage-source",
+        "p": [
+          0,
+          1.5
+        ],
+        "label": "$U_s$",
+        "rot": -90,
+        "scale": 1,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "stencil",
+        "id": "thermal-em-73",
+        "type": "meter",
+        "p": [
+          1.5,
+          3
+        ],
+        "label": "$A$",
+        "rot": 0,
+        "scale": 1,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "stencil",
+        "id": "thermal-em-74",
+        "type": "resistor",
+        "p": [
+          3,
+          3
+        ],
+        "label": "$R$",
+        "rot": 0,
+        "scale": 1,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "stencil",
+        "id": "thermal-em-75",
+        "type": "meter",
+        "p": [
+          3,
+          1.6
+        ],
+        "label": "$V$",
+        "rot": 0,
+        "scale": 1,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-76",
+        "p": [
+          5,
+          3
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-77",
+        "p": [
+          5,
+          0
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-78",
+        "p": [
+          0,
+          0
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-79",
+        "from": "thermal-em-72",
+        "to": "thermal-em-73",
+        "fromPort": 0,
+        "toPort": 0,
+        "route": "vh",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-80",
+        "from": "thermal-em-73",
+        "to": "thermal-em-74",
+        "fromPort": 1,
+        "toPort": 0,
+        "route": "straight",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-81",
+        "from": "thermal-em-74",
+        "to": "thermal-em-76",
+        "fromPort": 1,
+        "toPort": 0,
+        "route": "straight",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-82",
+        "from": "thermal-em-76",
+        "to": "thermal-em-77",
+        "fromPort": 0,
+        "toPort": 0,
+        "route": "straight",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-83",
+        "from": "thermal-em-77",
+        "to": "thermal-em-78",
+        "fromPort": 0,
+        "toPort": 0,
+        "route": "straight",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-84",
+        "from": "thermal-em-78",
+        "to": "thermal-em-72",
+        "fromPort": 0,
+        "toPort": 1,
+        "route": "straight",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-85",
+        "from": "thermal-em-74",
+        "to": "thermal-em-75",
+        "fromPort": 0,
+        "toPort": 0,
+        "route": "straight",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-86",
+        "from": "thermal-em-74",
+        "to": "thermal-em-75",
+        "fromPort": 1,
+        "toPort": 1,
+        "route": "straight",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-87",
+        "pts": [
+          [
+            0.9,
+            3.7
+          ],
+          [
+            2.1,
+            3.7
+          ]
+        ],
+        "closed": false,
+        "label": "$I$",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-88",
+        "p": [
+          3,
+          -0.6
+        ],
+        "text": "$P=U I$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Định luật nút Kirchhoff",
+    "topic": "Mạch điện",
+    "meaning": "Trong trạng thái xác lập, dòng vào nút bằng tổng dòng ra: $I_1=I_2+I_3$. Dấu chấm đặc đánh dấu một nút nối điện.",
+    "recipe": "Điểm nút → ba đường nối bám điểm → dấu mũi tên cuối → nhãn dòng điện.",
+    "shapes": [
+      {
+        "kind": "point",
+        "id": "thermal-em-89",
+        "p": [
+          3,
+          2
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-90",
+        "p": [
+          0.5,
+          2
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-91",
+        "p": [
+          6,
+          3.2
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-92",
+        "p": [
+          6,
+          0.8
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-93",
+        "from": "thermal-em-90",
+        "to": "thermal-em-89",
+        "fromPort": 0,
+        "toPort": 0,
+        "route": "straight",
+        "label": "$I_1$",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-94",
+        "from": "thermal-em-89",
+        "to": "thermal-em-91",
+        "fromPort": 0,
+        "toPort": 0,
+        "route": "straight",
+        "label": "$I_2$",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-95",
+        "from": "thermal-em-89",
+        "to": "thermal-em-92",
+        "fromPort": 0,
+        "toPort": 0,
+        "route": "straight",
+        "label": "$I_3$",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-96",
+        "p": [
+          3,
+          -0.2
+        ],
+        "text": "$I_1=I_2+I_3$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "title": "Mạch RC nạp điện",
+    "topic": "Mạch điện",
+    "meaning": "Đóng K tại t=0, tụ ban đầu chưa tích điện: $q=C U_s(1-e^(-t/(R C)))$, $i=(U_s/R)e^(-t/(R C))$.",
+    "recipe": "Nguồn, công tắc đóng, điện trở và tụ → dây bám chân → nhãn và mũi tên dòng điện.",
+    "shapes": [
+      {
+        "kind": "stencil",
+        "id": "thermal-em-97",
+        "type": "voltage-source",
+        "p": [
+          0,
+          1.5
+        ],
+        "label": "$U_s$",
+        "rot": -90,
+        "scale": 1,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "stencil",
+        "id": "thermal-em-98",
+        "type": "switch",
+        "p": [
+          1.5,
+          3
+        ],
+        "label": "$K$",
+        "rot": 0,
+        "scale": 1.2,
+        "switchClosed": true,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "stencil",
+        "id": "thermal-em-99",
+        "type": "resistor",
+        "p": [
+          3.5,
+          3
+        ],
+        "label": "$R$",
+        "rot": 0,
+        "scale": 1,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "stencil",
+        "id": "thermal-em-100",
+        "type": "capacitor",
+        "p": [
+          5,
+          1.5
+        ],
+        "label": "$C$",
+        "rot": 90,
+        "scale": 1,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-101",
+        "from": "thermal-em-97",
+        "to": "thermal-em-98",
+        "fromPort": 0,
+        "toPort": 0,
+        "route": "vh",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-102",
+        "from": "thermal-em-98",
+        "to": "thermal-em-99",
+        "fromPort": 1,
+        "toPort": 0,
+        "route": "straight",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-103",
+        "from": "thermal-em-99",
+        "to": "thermal-em-100",
+        "fromPort": 1,
+        "toPort": 1,
+        "route": "hv",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "connector",
+        "id": "thermal-em-104",
+        "from": "thermal-em-100",
+        "to": "thermal-em-97",
+        "fromPort": 0,
+        "toPort": 1,
+        "route": "straight",
+        "label": "",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-105",
+        "pts": [
+          [
+            2.4,
+            3.7
+          ],
+          [
+            3.5,
+            3.7
+          ]
+        ],
+        "closed": false,
+        "label": "$i$",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-106",
+        "p": [
+          2.5,
+          0.3
+        ],
+        "text": "$tau=R C$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "title": "Đồ thị nạp và phóng của mạch RC",
+    "topic": "Mạch điện",
+    "meaning": "Chuẩn hóa theo thời gian $t/tau$: đường xanh $U_C/U_s=1-e^(-t/tau)$ khi nạp; đường đỏ $U_C/U_0=e^(-t/tau)$ khi phóng.",
+    "recipe": "Đồ thị f(x): 1-exp(-x), exp(-x) → trục chuẩn hóa → điểm và đường dóng tại x=1.",
+    "shapes": [
+      {
+        "kind": "axes",
+        "id": "thermal-em-107",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 5.5,
+        "ymin": 0,
+        "ymax": 1.5,
+        "xlabel": "$t/tau$",
+        "ylabel": "$U_C/U_(\"ref\")$",
+        "origin": true,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "plot",
+        "id": "thermal-em-108",
+        "expr": "1-exp(-x)",
+        "a": 0,
+        "b": 5,
+        "samples": 200,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 1.1,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "plot",
+        "id": "thermal-em-109",
+        "expr": "exp(-x)",
+        "a": 0,
+        "b": 5,
+        "samples": 200,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 1.1,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-110",
+        "pts": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1.1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.8,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-111",
+        "p": [
+          1,
+          0.6321205588285577
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-112",
+        "p": [
+          1,
+          0.36787944117144233
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "dot",
+        "radius": 0.07,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-113",
+        "p": [
+          1.65,
+          0.72
+        ],
+        "text": "0.632",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-114",
+        "p": [
+          1.65,
+          0.3
+        ],
+        "text": "0.368",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-115",
+        "p": [
+          1,
+          -0.18
+        ],
+        "text": "$1$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-116",
+        "p": [
+          4,
+          1.15
+        ],
+        "text": "Nạp",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-117",
+        "p": [
+          4,
+          0.2
+        ],
+        "text": "Phóng",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "title": "Lực từ lên điện tích chuyển động",
+    "topic": "Từ học",
+    "meaning": "B hướng vào trang (dấu × trong vòng), q dương chuyển động sang phải: lực từ hướng lên. Với v vuông góc B, $F=q v B$.",
+    "recipe": "Điểm chéo trong vòng → lặp thành lưới → điện tích + → hai vectơ v và F.",
+    "shapes": [
+      {
+        "kind": "point",
+        "id": "thermal-em-118",
+        "p": [
+          0,
+          0
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "otimes",
+        "radius": 0.07,
+        "repeat": {
+          "rows": 5,
+          "columns": 8,
+          "dx": 0.7,
+          "dy": 0.7,
+          "rotation": 0
+        },
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-119",
+        "p": [
+          2.1,
+          1.4
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "hollow",
+        "radius": 0.23,
+        "symbol": "$+$",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-120",
+        "pts": [
+          [
+            2.4,
+            1.4
+          ],
+          [
+            4,
+            1.4
+          ]
+        ],
+        "closed": false,
+        "label": "$v$",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-121",
+        "pts": [
+          [
+            2.1,
+            1.7
+          ],
+          [
+            2.1,
+            3.4
+          ]
+        ],
+        "closed": false,
+        "label": "$F$",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-122",
+        "p": [
+          5.4,
+          2.8
+        ],
+        "text": "$B$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "title": "Từ trường quanh dây dẫn thẳng",
+    "topic": "Từ học",
+    "meaning": "Dòng I đi ra khỏi trang (dấu chấm trong vòng). Theo quy tắc bàn tay phải, B quay ngược chiều kim đồng hồ; $B=mu_0 I/(2 pi r)$.",
+    "recipe": "Điểm chấm trong vòng → nhiều cung tròn 0–360° → dãy mũi tên tiếp tuyến → nhãn bán kính.",
+    "shapes": [
+      {
+        "kind": "arc",
+        "id": "thermal-em-123",
+        "c": [
+          3,
+          2.3
+        ],
+        "r": 0.8,
+        "start": 0,
+        "stop": 360,
+        "mode": "OPEN",
+        "vectors": {
+          "count": 3,
+          "mode": "tangent",
+          "angle": 0,
+          "startLength": 0.38,
+          "endLength": 0.38,
+          "anchor": "center",
+          "start": 0.15,
+          "end": 0.82,
+          "offset": 0,
+          "hidePath": false
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "arc",
+        "id": "thermal-em-124",
+        "c": [
+          3,
+          2.3
+        ],
+        "r": 1.5,
+        "start": 0,
+        "stop": 360,
+        "mode": "OPEN",
+        "vectors": {
+          "count": 3,
+          "mode": "tangent",
+          "angle": 0,
+          "startLength": 0.38,
+          "endLength": 0.38,
+          "anchor": "center",
+          "start": 0.15,
+          "end": 0.82,
+          "offset": 0,
+          "hidePath": false
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "arc",
+        "id": "thermal-em-125",
+        "c": [
+          3,
+          2.3
+        ],
+        "r": 2.2,
+        "start": 0,
+        "stop": 360,
+        "mode": "OPEN",
+        "vectors": {
+          "count": 3,
+          "mode": "tangent",
+          "angle": 0,
+          "startLength": 0.38,
+          "endLength": 0.38,
+          "anchor": "center",
+          "start": 0.15,
+          "end": 0.82,
+          "offset": 0,
+          "hidePath": false
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "point",
+        "id": "thermal-em-126",
+        "p": [
+          3,
+          2.3
+        ],
+        "label": "$I$",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "odot",
+        "radius": 0.16,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "text",
+        "id": "thermal-em-127",
+        "p": [
+          6,
+          2.3
+        ],
+        "text": "$B$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "title": "Thanh dẫn trượt trong từ trường",
+    "topic": "Cảm ứng điện từ",
+    "meaning": "B vào trang, thanh chuyển động sang phải làm từ thông vào trang tăng. Dòng cảm ứng đi lên thanh, tạo B cảm ứng ra ngoài; suất điện động có độ lớn $B ell v$.",
+    "recipe": "Lưới ký hiệu B → đường ray và thanh → điện trở → vectơ v, I và kích thước ell.",
+    "shapes": [
+      {
+        "kind": "point",
+        "id": "thermal-em-128",
+        "p": [
+          0.3,
+          0.8
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "labelPadding": 5,
+        "marker": "otimes",
+        "radius": 0.055,
+        "repeat": {
+          "rows": 4,
+          "columns": 7,
+          "dx": 0.6,
+          "dy": 0.6,
+          "rotation": 0
+        },
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-129",
+        "pts": [
+          [
+            0,
+            0.5
+          ],
+          [
+            5,
+            0.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-130",
+        "pts": [
+          [
+            0,
+            3
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "stencil",
+        "id": "thermal-em-131",
+        "type": "resistor",
+        "p": [
+          0,
+          1.75
+        ],
+        "label": "$R$",
+        "rot": 90,
+        "scale": 1.5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-132",
+        "pts": [
+          [
+            0,
+            0.5
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-133",
+        "pts": [
+          [
+            0,
+            2.5
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-134",
+        "pts": [
+          [
+            3.6,
+            0.5
+          ],
+          [
+            3.6,
+            3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#b45309",
+          "thickness": 2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-135",
+        "pts": [
+          [
+            3.85,
+            1.75
+          ],
+          [
+            5.4,
+            1.75
+          ]
+        ],
+        "closed": false,
+        "label": "$v$",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-136",
+        "pts": [
+          [
+            3.6,
+            1.2
+          ],
+          [
+            3.6,
+            2.4
+          ]
+        ],
+        "closed": false,
+        "label": "$I$",
+        "labelOffset": -0.3,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "polyline",
+        "id": "thermal-em-137",
+        "pts": [
+          [
+            2.8,
+            3
+          ],
+          [
+            1.7,
+            3
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "dimension",
+        "id": "thermal-em-138",
+        "p1": [
+          3.6,
+          0.5
+        ],
+        "p2": [
+          3.6,
+          3
+        ],
+        "label": "$ell$",
+        "offset": -0.6,
+        "labelOffset": -0.35,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "title": "Từ thông biến thiên và suất điện động",
+    "topic": "Cảm ứng điện từ",
+    "meaning": "Với một vòng dây, $epsilon=-dif Phi/dif t$. Nếu $Phi=Phi_0 cos(omega t)$ thì $epsilon=omega Phi_0 sin(omega t)$; hai đồ thị đã chuẩn hóa biên độ.",
+    "recipe": "Hai hệ trục → đường tham số cos(t), sin(t) → nhãn từ thông và suất điện động.",
+    "shapes": [
+      {
+        "kind": "axes",
+        "id": "thermal-em-139",
+        "p": [
+          0,
+          3
+        ],
+        "xmin": 0,
+        "xmax": 7,
+        "ymin": -1.1,
+        "ymax": 1.2,
+        "xlabel": "$omega t$",
+        "ylabel": "$Phi/Phi_0$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "parametric",
+        "id": "thermal-em-140",
+        "p": [
+          0,
+          3
+        ],
+        "xExpr": "t",
+        "yExpr": "cos(t)",
+        "tmin": 0,
+        "tmax": 6.283185307179586,
+        "samples": 200,
+        "scale": 1,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 1.1,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "axes",
+        "id": "thermal-em-141",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 7,
+        "ymin": -1.1,
+        "ymax": 1.2,
+        "xlabel": "$omega t$",
+        "ylabel": "$epsilon/(omega Phi_0)$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "kind": "parametric",
+        "id": "thermal-em-142",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "t",
+        "yExpr": "sin(t)",
+        "tmin": 0,
+        "tmax": 6.283185307179586,
+        "samples": 200,
+        "scale": 1,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 1.1,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  }
+]

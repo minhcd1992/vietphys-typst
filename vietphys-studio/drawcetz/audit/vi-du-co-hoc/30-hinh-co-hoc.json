@@ -1,0 +1,7478 @@
+[
+  {
+    "number": 1,
+    "title": "Chuyển động thẳng đều",
+    "topic": "Động học",
+    "meaning": "Các chấm cách đều ứng với các thời điểm cách đều: $x=x_0+v t$.",
+    "recipe": "Hệ trục một chiều → đường có điểm chia đều → mũi tên vận tốc.",
+    "shapes": [
+      {
+        "id": "example-0",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 8,
+        "ymin": 0,
+        "ymax": 0,
+        "xlabel": "$x$",
+        "ylabel": "",
+        "origin": true,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "showY": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-1",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.5,
+            1
+          ],
+          [
+            6.5,
+            1
+          ]
+        ],
+        "closed": false,
+        "pointCount": 7,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-2",
+        "kind": "text",
+        "p": [
+          0.5,
+          0.6
+        ],
+        "text": "$0 Delta t$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-3",
+        "kind": "text",
+        "p": [
+          1.5,
+          0.6
+        ],
+        "text": "$1 Delta t$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-4",
+        "kind": "text",
+        "p": [
+          2.5,
+          0.6
+        ],
+        "text": "$2 Delta t$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-5",
+        "kind": "text",
+        "p": [
+          3.5,
+          0.6
+        ],
+        "text": "$3 Delta t$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-6",
+        "kind": "text",
+        "p": [
+          4.5,
+          0.6
+        ],
+        "text": "$4 Delta t$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-7",
+        "kind": "text",
+        "p": [
+          5.5,
+          0.6
+        ],
+        "text": "$5 Delta t$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-8",
+        "kind": "text",
+        "p": [
+          6.5,
+          0.6
+        ],
+        "text": "$6 Delta t$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-9",
+        "kind": "polyline",
+        "pts": [
+          [
+            2,
+            1.6
+          ],
+          [
+            4,
+            1.6
+          ]
+        ],
+        "closed": false,
+        "label": "$v$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-10",
+        "kind": "text",
+        "p": [
+          3.5,
+          2.4
+        ],
+        "text": "Các khoảng thời gian bằng nhau",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Chuyển động nhanh dần đều",
+    "topic": "Động học",
+    "meaning": "Trong các khoảng thời gian bằng nhau, quãng đường tăng dần. Minh họa $x=1/2 a t^2$ khi $v_0=0$.",
+    "recipe": "Điểm với tọa độ tùy ý → sao chép nhãn → hai mũi tên v và a.",
+    "shapes": [
+      {
+        "id": "example-11",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 8,
+        "ymin": 0,
+        "ymax": 0,
+        "xlabel": "$x$",
+        "ylabel": "",
+        "origin": true,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "showY": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-12",
+        "kind": "point",
+        "p": [
+          0.5,
+          1
+        ],
+        "label": "$t_0$",
+        "labelAnchor": "north",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-13",
+        "kind": "point",
+        "p": [
+          0.75,
+          1
+        ],
+        "label": "$t_1$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-14",
+        "kind": "point",
+        "p": [
+          1.5,
+          1
+        ],
+        "label": "$t_2$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-15",
+        "kind": "point",
+        "p": [
+          2.75,
+          1
+        ],
+        "label": "$t_3$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-16",
+        "kind": "point",
+        "p": [
+          4.5,
+          1
+        ],
+        "label": "$t_4$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-17",
+        "kind": "point",
+        "p": [
+          6.75,
+          1
+        ],
+        "label": "$t_5$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-18",
+        "kind": "polyline",
+        "pts": [
+          [
+            2,
+            2
+          ],
+          [
+            3.3,
+            2
+          ]
+        ],
+        "closed": false,
+        "label": "$v$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-19",
+        "kind": "polyline",
+        "pts": [
+          [
+            4.5,
+            2
+          ],
+          [
+            6.5,
+            2
+          ]
+        ],
+        "closed": false,
+        "label": "$a$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Độ dời từ đồ thị vận tốc",
+    "topic": "Động học",
+    "meaning": "Diện tích có dấu dưới đồ thị $v(t)$ bằng độ dời: $Delta x=integral v dif t$.",
+    "recipe": "Đồ thị f(x) → miền tô có hai cận → nhãn trục t và v.",
+    "shapes": [
+      {
+        "id": "example-20",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 6,
+        "ymin": 0,
+        "ymax": 3.8,
+        "xlabel": "$t$",
+        "ylabel": "$v$",
+        "origin": true,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-21",
+        "kind": "plot",
+        "expr": ".5*x+.5",
+        "a": 0,
+        "b": 5,
+        "samples": 240,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 1.2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-22",
+        "kind": "area",
+        "plotId": "example-21",
+        "lowerId": null,
+        "a": 1,
+        "b": 4,
+        "pattern": "fill",
+        "baseline": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.65,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-23",
+        "kind": "text",
+        "p": [
+          2.6,
+          0.7
+        ],
+        "text": "$Delta x$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-24",
+        "kind": "dimension",
+        "p1": [
+          1,
+          0
+        ],
+        "p2": [
+          4,
+          0
+        ],
+        "label": "$Delta t$",
+        "offset": -0.45,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Chuyển động ném xiên",
+    "topic": "Động học",
+    "meaning": "Bỏ qua lực cản: vận tốc nằm theo tiếp tuyến, gia tốc luôn hướng xuống.",
+    "recipe": "Đường tham số → điểm trên quỹ đạo → vectơ thành phần và đường chiếu.",
+    "shapes": [
+      {
+        "id": "example-25",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 7.4,
+        "ymin": 0,
+        "ymax": 4,
+        "xlabel": "$x$",
+        "ylabel": "$y$",
+        "origin": true,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-26",
+        "kind": "parametric",
+        "p": [
+          0,
+          0
+        ],
+        "xExpr": "2*t",
+        "yExpr": "3*t-t^2",
+        "tmin": 0,
+        "tmax": 3,
+        "samples": 240,
+        "scale": 1,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 1.2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-27",
+        "kind": "point",
+        "p": [
+          2,
+          2
+        ],
+        "label": "$M$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-28",
+        "kind": "polyline",
+        "pts": [
+          [
+            2,
+            2
+          ],
+          [
+            3.4,
+            2.7
+          ]
+        ],
+        "closed": false,
+        "label": "$v$",
+        "labelOffset": 0.18,
+        "components": true,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-29",
+        "kind": "text",
+        "p": [
+          2.7,
+          1.7
+        ],
+        "text": "$v_x$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-30",
+        "kind": "text",
+        "p": [
+          3.75,
+          2.4
+        ],
+        "text": "$v_y$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-31",
+        "kind": "polyline",
+        "pts": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            0.7
+          ]
+        ],
+        "closed": false,
+        "label": "$g$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-32",
+        "kind": "polyline",
+        "pts": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2.25
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-33",
+        "kind": "text",
+        "p": [
+          6.2,
+          0.6
+        ],
+        "text": "$R$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Rơi tự do",
+    "topic": "Động học",
+    "meaning": "Từ trạng thái nghỉ, các vị trí cách nhau ngày càng xa khi lấy cùng bước thời gian.",
+    "recipe": "Điểm → mũi tên độ dài tăng dần → kích thước độ cao.",
+    "shapes": [
+      {
+        "id": "example-34",
+        "kind": "wall",
+        "p1": [
+          1,
+          4
+        ],
+        "p2": [
+          3,
+          4
+        ],
+        "side": 1,
+        "spacing": 0.24,
+        "len": 0.18,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-35",
+        "kind": "point",
+        "p": [
+          2,
+          3.7
+        ],
+        "label": "$t_0$",
+        "labelAnchor": "east",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-36",
+        "kind": "point",
+        "p": [
+          2,
+          3.48
+        ],
+        "label": "",
+        "labelAnchor": "east",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-37",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.25,
+            3.48
+          ],
+          [
+            2.25,
+            3.36
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-38",
+        "kind": "point",
+        "p": [
+          2,
+          2.8200000000000003
+        ],
+        "label": "",
+        "labelAnchor": "east",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-39",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.25,
+            2.8200000000000003
+          ],
+          [
+            2.25,
+            2.58
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-40",
+        "kind": "point",
+        "p": [
+          2,
+          1.7200000000000002
+        ],
+        "label": "",
+        "labelAnchor": "east",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-41",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.25,
+            1.7200000000000002
+          ],
+          [
+            2.25,
+            1.3600000000000003
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-42",
+        "kind": "point",
+        "p": [
+          2,
+          0.18000000000000016
+        ],
+        "label": "",
+        "labelAnchor": "east",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-43",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.25,
+            0.18000000000000016
+          ],
+          [
+            2.25,
+            -0.2999999999999998
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-44",
+        "kind": "dimension",
+        "p1": [
+          2,
+          0
+        ],
+        "p2": [
+          2,
+          3.7
+        ],
+        "label": "$h$",
+        "offset": -1.2,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-45",
+        "kind": "polyline",
+        "pts": [
+          [
+            4.5,
+            3
+          ],
+          [
+            4.5,
+            1.5
+          ]
+        ],
+        "closed": false,
+        "label": "$g$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Vật trượt trên mặt nghiêng",
+    "topic": "Động lực học",
+    "meaning": "Vật đang trượt xuống: ma sát hướng lên dốc; trọng lực được phân tích theo phương song song và vuông góc mặt phẳng.",
+    "recipe": "Đa giác → vật hình chữ nhật xoay → vectơ có phương phân tích nghiêng.",
+    "shapes": [
+      {
+        "id": "example-46",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "closed": true,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#f1f5f9",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-47",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.4,
+            1.2
+          ],
+          [
+            3.5,
+            1.75
+          ],
+          [
+            3.15,
+            2.45
+          ],
+          [
+            2.05,
+            1.9
+          ]
+        ],
+        "closed": true,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-48",
+        "kind": "text",
+        "p": [
+          2.78,
+          1.8
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-49",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.78,
+            1.8
+          ],
+          [
+            2.78,
+            0.05
+          ]
+        ],
+        "closed": false,
+        "label": "$m g$",
+        "labelOffset": 0.18,
+        "components": true,
+        "componentAngle": 26.565,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-50",
+        "kind": "text",
+        "p": [
+          1.65,
+          1.55
+        ],
+        "text": "$P_parallel$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-51",
+        "kind": "text",
+        "p": [
+          2.2,
+          0.5
+        ],
+        "text": "$P_perp$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-52",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.78,
+            1.8
+          ],
+          [
+            2.1,
+            3.16
+          ]
+        ],
+        "closed": false,
+        "label": "$N$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0d9488",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-53",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.78,
+            1.8
+          ],
+          [
+            4.1,
+            2.46
+          ]
+        ],
+        "closed": false,
+        "label": "$f$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-54",
+        "kind": "arc",
+        "c": [
+          0,
+          0
+        ],
+        "r": 1,
+        "start": 0,
+        "stop": 26.565,
+        "mode": "OPEN",
+        "label": "$theta$",
+        "labelOffset": -0.25,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Hai vật nối dây trên bàn",
+    "topic": "Động lực học",
+    "meaning": "Dây nhẹ, không dãn: lực căng tác dụng ngược chiều lên hai vật. Một lực kéo ngoài tác dụng lên vật bên phải.",
+    "recipe": "Mặt đỡ → hai chữ nhật → đoạn dây → mũi tên lực và nhãn.",
+    "shapes": [
+      {
+        "id": "example-55",
+        "kind": "wall",
+        "p1": [
+          0,
+          0.5
+        ],
+        "p2": [
+          8,
+          0.5
+        ],
+        "side": -1,
+        "spacing": 0.24,
+        "len": 0.18,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-56",
+        "kind": "rect",
+        "a": [
+          1.6,
+          0.55
+        ],
+        "b": [
+          2.4,
+          1.25
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-57",
+        "kind": "text",
+        "p": [
+          2,
+          0.9
+        ],
+        "text": "$m_1$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-58",
+        "kind": "rect",
+        "a": [
+          4.6,
+          0.55
+        ],
+        "b": [
+          5.4,
+          1.25
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-59",
+        "kind": "text",
+        "p": [
+          5,
+          0.9
+        ],
+        "text": "$m_2$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-60",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.4,
+            0.9
+          ],
+          [
+            4.6,
+            0.9
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-61",
+        "kind": "polyline",
+        "pts": [
+          [
+            2,
+            1.6
+          ],
+          [
+            3.1,
+            1.6
+          ]
+        ],
+        "closed": false,
+        "label": "$T$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0d9488",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-62",
+        "kind": "polyline",
+        "pts": [
+          [
+            5,
+            1.6
+          ],
+          [
+            3.9,
+            1.6
+          ]
+        ],
+        "closed": false,
+        "label": "$T$",
+        "labelOffset": -0.22,
+        "style": {
+          "stroke": "#0d9488",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-63",
+        "kind": "polyline",
+        "pts": [
+          [
+            5.4,
+            0.9
+          ],
+          [
+            7.3,
+            0.9
+          ]
+        ],
+        "closed": false,
+        "label": "$F$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-64",
+        "kind": "polyline",
+        "pts": [
+          [
+            5,
+            2.5
+          ],
+          [
+            6.5,
+            2.5
+          ]
+        ],
+        "closed": false,
+        "label": "$a$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Hai vật qua ròng rọc",
+    "topic": "Động lực học",
+    "meaning": "Ròng rọc và dây lý tưởng; với $m_2>m_1$, vật phải đi xuống, vật trái đi lên.",
+    "recipe": "Tròn + cung + đoạn dây → vật nặng → mũi tên gia tốc.",
+    "shapes": [
+      {
+        "id": "example-65",
+        "kind": "wall",
+        "p1": [
+          2,
+          4.5
+        ],
+        "p2": [
+          4,
+          4.5
+        ],
+        "side": 1,
+        "spacing": 0.24,
+        "len": 0.18,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-66",
+        "kind": "polyline",
+        "pts": [
+          [
+            3,
+            4.5
+          ],
+          [
+            3,
+            3.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-67",
+        "kind": "circle",
+        "c": [
+          3,
+          3.5
+        ],
+        "rx": 0.7,
+        "ry": 0.7,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#f1f5f9",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-68",
+        "kind": "point",
+        "p": [
+          3,
+          3.5
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-69",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.3,
+            3.5
+          ],
+          [
+            2.3,
+            1.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-70",
+        "kind": "polyline",
+        "pts": [
+          [
+            3.7,
+            3.5
+          ],
+          [
+            3.7,
+            0.7
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-71",
+        "kind": "rect",
+        "a": [
+          1.9,
+          0.7999999999999999
+        ],
+        "b": [
+          2.6999999999999997,
+          1.5
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-72",
+        "kind": "text",
+        "p": [
+          2.3,
+          1.15
+        ],
+        "text": "$m_1$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-73",
+        "kind": "rect",
+        "a": [
+          3.3000000000000003,
+          0
+        ],
+        "b": [
+          4.1000000000000005,
+          0.7
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-74",
+        "kind": "text",
+        "p": [
+          3.7,
+          0.35
+        ],
+        "text": "$m_2$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-75",
+        "kind": "polyline",
+        "pts": [
+          [
+            1.4,
+            1
+          ],
+          [
+            1.4,
+            2.3
+          ]
+        ],
+        "closed": false,
+        "label": "$a$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-76",
+        "kind": "polyline",
+        "pts": [
+          [
+            4.7,
+            1.8
+          ],
+          [
+            4.7,
+            0.5
+          ]
+        ],
+        "closed": false,
+        "label": "$a$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-77",
+        "kind": "text",
+        "p": [
+          6,
+          3
+        ],
+        "text": "$m_2>m_1$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "Vận tốc và lực hướng tâm",
+    "topic": "Chuyển động tròn",
+    "meaning": "Vận tốc tiếp tuyến; hợp lực hướng tâm có độ lớn $m v^2/r$. “Lực hướng tâm” là vai trò của hợp lực.",
+    "recipe": "Tròn → điểm và hướng tại điểm → bán kính và nhãn.",
+    "shapes": [
+      {
+        "id": "example-78",
+        "kind": "circle",
+        "c": [
+          3,
+          2
+        ],
+        "rx": 1.8,
+        "ry": 1.8,
+        "guide": {
+          "angle": 35,
+          "showPoint": true,
+          "showRadius": true,
+          "tangentLength": 1.4,
+          "radialLength": -1.2,
+          "pointLabel": "$M$",
+          "tangentLabel": "$v$",
+          "radialLabel": "$F_r$"
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-79",
+        "kind": "point",
+        "p": [
+          3,
+          2
+        ],
+        "label": "$O$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-80",
+        "kind": "text",
+        "p": [
+          6.4,
+          1
+        ],
+        "text": "$F_r=m v^2/r$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Quỹ đạo ellipse và tiêu điểm hấp dẫn",
+    "topic": "Hấp dẫn",
+    "meaning": "Tâm hấp dẫn nằm tại một tiêu điểm. Lực hướng về tiêu điểm, không hướng về tâm hình học của ellipse.",
+    "recipe": "Ellipse xoay → tiếp tuyến tại điểm → điểm tiêu điểm riêng → mũi tên lực riêng.",
+    "shapes": [
+      {
+        "id": "example-81",
+        "kind": "circle",
+        "c": [
+          3.5,
+          2
+        ],
+        "rx": 2.7,
+        "ry": 1.5,
+        "rotation": 12,
+        "guide": {
+          "angle": 105,
+          "showPoint": true,
+          "showRadius": false,
+          "tangentLength": 1.1,
+          "radialLength": 0,
+          "pointLabel": "$S$",
+          "tangentLabel": "$v$",
+          "radialLabel": ""
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-82",
+        "kind": "circle",
+        "c": [
+          1.3040640826154886,
+          1.5332394117530426
+        ],
+        "rx": 0.17,
+        "ry": 0.17,
+        "style": {
+          "stroke": "#b45309",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#fbbf24",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-83",
+        "kind": "text",
+        "p": [
+          1.3040640826154886,
+          1.0832394117530426
+        ],
+        "text": "$M$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-84",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.515218376801185,
+            3.2719359799428283
+          ],
+          [
+            1.9096412297083367,
+            2.4025876958479353
+          ]
+        ],
+        "closed": false,
+        "label": "$F_g$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-85",
+        "kind": "point",
+        "p": [
+          3.5,
+          2
+        ],
+        "label": "$O$",
+        "labelAnchor": "south",
+        "radius": 0.04,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "title": "Công của lực kéo xiên",
+    "topic": "Công và năng lượng",
+    "meaning": "Chỉ thành phần lực theo độ dời đóng góp vào công: $W=F s cos theta$.",
+    "recipe": "Vật → mũi tên phân tích thành phần → cung góc → đường kích thước.",
+    "shapes": [
+      {
+        "id": "example-86",
+        "kind": "wall",
+        "p1": [
+          0,
+          0.5
+        ],
+        "p2": [
+          7.5,
+          0.5
+        ],
+        "side": -1,
+        "spacing": 0.24,
+        "len": 0.18,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-87",
+        "kind": "rect",
+        "a": [
+          1.5,
+          0.55
+        ],
+        "b": [
+          2.5,
+          1.45
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-88",
+        "kind": "text",
+        "p": [
+          2,
+          1
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-89",
+        "kind": "polyline",
+        "pts": [
+          [
+            2,
+            1
+          ],
+          [
+            4.6,
+            2.5
+          ]
+        ],
+        "closed": false,
+        "label": "$F$",
+        "labelOffset": 0.18,
+        "components": true,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-90",
+        "kind": "text",
+        "p": [
+          3.6,
+          0.75
+        ],
+        "text": "$F_x$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-91",
+        "kind": "text",
+        "p": [
+          4.95,
+          1.75
+        ],
+        "text": "$F_y$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-92",
+        "kind": "arc",
+        "c": [
+          2,
+          1
+        ],
+        "r": 0.9,
+        "start": 0,
+        "stop": 30,
+        "mode": "OPEN",
+        "label": "$theta$",
+        "labelOffset": -0.25,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-93",
+        "kind": "polyline",
+        "pts": [
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "closed": false,
+        "label": "$s$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "title": "Trao đổi thế năng và động năng",
+    "topic": "Công và năng lượng",
+    "meaning": "Không ma sát: $m g h+1/2 m v^2$ không đổi. Vận tốc lớn hơn ở vị trí thấp hơn.",
+    "recipe": "Đường cong qua điểm → hai điểm → vectơ tiếp tuyến → kích thước độ cao.",
+    "shapes": [
+      {
+        "id": "example-94",
+        "kind": "catmull",
+        "pts": [
+          [
+            0.5,
+            3.5
+          ],
+          [
+            2,
+            2.5
+          ],
+          [
+            3.5,
+            0.6
+          ],
+          [
+            5,
+            0.7
+          ],
+          [
+            7,
+            2.2
+          ]
+        ],
+        "tension": 0.5,
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 1.3,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-95",
+        "kind": "circle",
+        "c": [
+          0.65,
+          3.7
+        ],
+        "rx": 0.16,
+        "ry": 0.16,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#0284c7",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-96",
+        "kind": "circle",
+        "c": [
+          3.6,
+          0.82
+        ],
+        "rx": 0.16,
+        "ry": 0.16,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#0284c7",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-97",
+        "kind": "text",
+        "p": [
+          0.65,
+          4.2
+        ],
+        "text": "$A$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-98",
+        "kind": "text",
+        "p": [
+          3.6,
+          1.3
+        ],
+        "text": "$B$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-99",
+        "kind": "polyline",
+        "pts": [
+          [
+            1.2,
+            3.8
+          ],
+          [
+            2,
+            3.3
+          ]
+        ],
+        "closed": false,
+        "label": "$v_A$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-100",
+        "kind": "polyline",
+        "pts": [
+          [
+            3.6,
+            0.82
+          ],
+          [
+            5.5,
+            0.82
+          ]
+        ],
+        "closed": false,
+        "label": "$v_B$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-101",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0.3
+          ],
+          [
+            7,
+            0.3
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-102",
+        "kind": "dimension",
+        "p1": [
+          0.65,
+          0.3
+        ],
+        "p2": [
+          0.65,
+          3.7
+        ],
+        "label": "$h_A$",
+        "offset": 0.6,
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-103",
+        "kind": "text",
+        "p": [
+          6,
+          3.4
+        ],
+        "text": "$E_A=E_B$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "title": "Công của lực biến thiên",
+    "topic": "Công và năng lượng",
+    "meaning": "Phần diện tích dưới $F(x)$ giữa hai cận biểu diễn công của lực theo phương chuyển động.",
+    "recipe": "Đồ thị f(x) → miền tô gạch chéo → hai cận → nhãn W.",
+    "shapes": [
+      {
+        "id": "example-104",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 6,
+        "ymin": 0,
+        "ymax": 3.5,
+        "xlabel": "$x$",
+        "ylabel": "$F_x$",
+        "origin": true,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-105",
+        "kind": "plot",
+        "expr": ".35*x+.6",
+        "a": 0,
+        "b": 5,
+        "samples": 240,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 1.2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-106",
+        "kind": "area",
+        "plotId": "example-105",
+        "lowerId": null,
+        "a": 1,
+        "b": 4.5,
+        "pattern": "hatch",
+        "baseline": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#7dd3fc",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-107",
+        "kind": "text",
+        "p": [
+          3,
+          0.6
+        ],
+        "text": "$W$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-108",
+        "kind": "dimension",
+        "p1": [
+          1,
+          0
+        ],
+        "p2": [
+          4.5,
+          0
+        ],
+        "label": "$x_2-x_1$",
+        "offset": -0.4,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "title": "Va chạm đàn hồi của hai vật bằng khối lượng",
+    "topic": "Động lượng",
+    "meaning": "Trước: vật trái có vận tốc v, vật phải đứng yên. Va chạm thẳng đàn hồi giữa hai khối lượng bằng nhau làm chúng trao đổi vận tốc.",
+    "recipe": "Ghép một trạng thái → sao chép cả nhóm theo phương dọc → chỉnh hai vectơ.",
+    "shapes": [
+      {
+        "id": "example-109",
+        "kind": "text",
+        "p": [
+          0,
+          2.8
+        ],
+        "text": "Trước",
+        "anchor": "west",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-110",
+        "kind": "rect",
+        "a": [
+          1.6,
+          1.9499999999999997
+        ],
+        "b": [
+          2.4,
+          2.65
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-111",
+        "kind": "text",
+        "p": [
+          2,
+          2.3
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-112",
+        "kind": "rect",
+        "a": [
+          4.6,
+          1.9499999999999997
+        ],
+        "b": [
+          5.4,
+          2.65
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-113",
+        "kind": "text",
+        "p": [
+          5,
+          2.3
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-114",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.6,
+            2.3
+          ],
+          [
+            4.1,
+            2.3
+          ]
+        ],
+        "closed": false,
+        "label": "$v$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-115",
+        "kind": "text",
+        "p": [
+          5,
+          3
+        ],
+        "text": "$v_2=0$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-116",
+        "kind": "text",
+        "p": [
+          0,
+          0.5
+        ],
+        "text": "Sau",
+        "anchor": "west",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-117",
+        "kind": "rect",
+        "a": [
+          1.6,
+          -0.35
+        ],
+        "b": [
+          2.4,
+          0.35
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-118",
+        "kind": "text",
+        "p": [
+          2,
+          0
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-119",
+        "kind": "rect",
+        "a": [
+          4.6,
+          -0.35
+        ],
+        "b": [
+          5.4,
+          0.35
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-120",
+        "kind": "text",
+        "p": [
+          5,
+          0
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-121",
+        "kind": "text",
+        "p": [
+          2,
+          0.7
+        ],
+        "text": "$v_1=0$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-122",
+        "kind": "polyline",
+        "pts": [
+          [
+            5.6,
+            0
+          ],
+          [
+            7.1,
+            0
+          ]
+        ],
+        "closed": false,
+        "label": "$v$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "title": "Va chạm mềm",
+    "topic": "Động lượng",
+    "meaning": "Hai vật cùng khối lượng dính vào nhau; nếu ban đầu chỉ một vật có vận tốc v, khối ghép chuyển động với v/2.",
+    "recipe": "Hai chữ nhật → sao chép trạng thái → đặt sát nhau → mũi tên ngắn bằng nửa.",
+    "shapes": [
+      {
+        "id": "example-123",
+        "kind": "text",
+        "p": [
+          0,
+          2.8
+        ],
+        "text": "Trước",
+        "anchor": "west",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-124",
+        "kind": "rect",
+        "a": [
+          1.6,
+          1.9499999999999997
+        ],
+        "b": [
+          2.4,
+          2.65
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-125",
+        "kind": "text",
+        "p": [
+          2,
+          2.3
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-126",
+        "kind": "rect",
+        "a": [
+          4.6,
+          1.9499999999999997
+        ],
+        "b": [
+          5.4,
+          2.65
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-127",
+        "kind": "text",
+        "p": [
+          5,
+          2.3
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-128",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.6,
+            2.3
+          ],
+          [
+            4.1,
+            2.3
+          ]
+        ],
+        "closed": false,
+        "label": "$v$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-129",
+        "kind": "text",
+        "p": [
+          5,
+          3
+        ],
+        "text": "$0$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-130",
+        "kind": "text",
+        "p": [
+          0,
+          0.5
+        ],
+        "text": "Sau",
+        "anchor": "west",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-131",
+        "kind": "rect",
+        "a": [
+          2.7,
+          -0.35
+        ],
+        "b": [
+          3.5,
+          0.35
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-132",
+        "kind": "text",
+        "p": [
+          3.1,
+          0
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-133",
+        "kind": "rect",
+        "a": [
+          3.5,
+          -0.35
+        ],
+        "b": [
+          4.3,
+          0.35
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-134",
+        "kind": "text",
+        "p": [
+          3.9,
+          0
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-135",
+        "kind": "polyline",
+        "pts": [
+          [
+            4.5,
+            0
+          ],
+          [
+            5.25,
+            0
+          ]
+        ],
+        "closed": false,
+        "label": "$v/2$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-136",
+        "kind": "text",
+        "p": [
+          3.5,
+          -0.7
+        ],
+        "text": "$2m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "title": "Xung lượng trong một va chạm",
+    "topic": "Động lượng",
+    "meaning": "Diện tích xung lực theo thời gian: $J=integral F dif t=Delta p$. Đường tam giác là mô hình hóa một xung lực.",
+    "recipe": "Đa giác tô nhạt → đường gấp khúc → hệ trục → kích thước thời gian.",
+    "shapes": [
+      {
+        "id": "example-137",
+        "kind": "axes",
+        "p": [
+          0,
+          0
+        ],
+        "xmin": 0,
+        "xmax": 6,
+        "ymin": 0,
+        "ymax": 3.8,
+        "xlabel": "$t$",
+        "ylabel": "$F$",
+        "origin": true,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-138",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            0
+          ],
+          [
+            2.1,
+            3
+          ],
+          [
+            4.5,
+            0
+          ]
+        ],
+        "closed": true,
+        "hatch": {
+          "spacing": 0.2,
+          "angle": 45,
+          "cross": false,
+          "color": "#7dd3fc",
+          "thickness": 0.35
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e0f2fe",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-139",
+        "kind": "text",
+        "p": [
+          2.6,
+          0.9
+        ],
+        "text": "$J$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-140",
+        "kind": "dimension",
+        "p1": [
+          1,
+          0
+        ],
+        "p2": [
+          4.5,
+          0
+        ],
+        "label": "$Delta t$",
+        "offset": -0.4,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "title": "Khối tâm của hai vật",
+    "topic": "Động lượng",
+    "meaning": "Với hai khối lượng 2m và 3m cách nhau 5 đơn vị, khối tâm cách vật trái 3 đơn vị.",
+    "recipe": "Tâm có trọng số → nhập điểm và trọng số 2, 3 → nhãn khối lượng → đường đo.",
+    "shapes": [
+      {
+        "id": "example-141",
+        "kind": "centroid",
+        "points": [
+          {
+            "p": [
+              1,
+              1.5
+            ],
+            "weight": 2,
+            "label": "$2m$"
+          },
+          {
+            "p": [
+              6,
+              1.5
+            ],
+            "weight": 3,
+            "label": "$3m$"
+          }
+        ],
+        "label": "$G$",
+        "radius": 0.12,
+        "showPoints": true,
+        "showSpokes": true,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-142",
+        "kind": "dimension",
+        "p1": [
+          1,
+          1.5
+        ],
+        "p2": [
+          4,
+          1.5
+        ],
+        "label": "$3$",
+        "offset": -0.6,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-143",
+        "kind": "dimension",
+        "p1": [
+          4,
+          1.5
+        ],
+        "p2": [
+          6,
+          1.5
+        ],
+        "label": "$2$",
+        "offset": -0.6,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-144",
+        "kind": "text",
+        "p": [
+          4,
+          2.8
+        ],
+        "text": "$x_G=(m_1 x_1+m_2 x_2)/(m_1+m_2)$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "title": "Con lắc lò xo ngang",
+    "topic": "Dao động",
+    "meaning": "Ở bên phải vị trí cân bằng, lực đàn hồi hướng sang trái: $F=-k x$.",
+    "recipe": "Mặt đỡ → lò xo có hai đoạn thẳng đầu → vật → vị trí cân bằng nét đứt → vectơ lực.",
+    "shapes": [
+      {
+        "id": "example-145",
+        "kind": "wall",
+        "p1": [
+          0,
+          0.5
+        ],
+        "p2": [
+          0,
+          2.5
+        ],
+        "side": 1,
+        "spacing": 0.24,
+        "len": 0.18,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-146",
+        "kind": "wall",
+        "p1": [
+          0,
+          0.5
+        ],
+        "p2": [
+          7,
+          0.5
+        ],
+        "side": -1,
+        "spacing": 0.24,
+        "len": 0.18,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-147",
+        "kind": "spring",
+        "p1": [
+          0,
+          1
+        ],
+        "p2": [
+          4.8,
+          1
+        ],
+        "amplitude": 0.65,
+        "segments": 9,
+        "leadStart": 0.3,
+        "leadEnd": 0.3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-148",
+        "kind": "rect",
+        "a": [
+          4.8,
+          0.65
+        ],
+        "b": [
+          5.6000000000000005,
+          1.35
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-149",
+        "kind": "text",
+        "p": [
+          5.2,
+          1
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-150",
+        "kind": "text",
+        "p": [
+          2.3,
+          1.65
+        ],
+        "text": "$k$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-151",
+        "kind": "polyline",
+        "pts": [
+          [
+            3.7,
+            0.4
+          ],
+          [
+            3.7,
+            2.4
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-152",
+        "kind": "text",
+        "p": [
+          3.7,
+          2.7
+        ],
+        "text": "$x=0$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-153",
+        "kind": "polyline",
+        "pts": [
+          [
+            5.2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "closed": false,
+        "label": "$F$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-154",
+        "kind": "dimension",
+        "p1": [
+          3.7,
+          0.5
+        ],
+        "p2": [
+          5.2,
+          0.5
+        ],
+        "label": "$x$",
+        "offset": -0.65,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "title": "Con lắc lò xo đứng",
+    "topic": "Dao động",
+    "meaning": "Ở vị trí cân bằng, độ giãn thỏa $k Delta ell=m g$; khi dao động, li độ được tính từ vị trí cân bằng này.",
+    "recipe": "Lò xo đứng → hai mũi tên lực cân bằng → nét đứt chiều dài tự nhiên → kích thước độ giãn.",
+    "shapes": [
+      {
+        "id": "example-155",
+        "kind": "wall",
+        "p1": [
+          1,
+          4
+        ],
+        "p2": [
+          5,
+          4
+        ],
+        "side": 1,
+        "spacing": 0.24,
+        "len": 0.18,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-156",
+        "kind": "spring",
+        "p1": [
+          2.4,
+          4
+        ],
+        "p2": [
+          2.4,
+          1.2
+        ],
+        "amplitude": 0.65,
+        "segments": 9,
+        "leadStart": 0.3,
+        "leadEnd": 0.3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-157",
+        "kind": "rect",
+        "a": [
+          2,
+          0.5
+        ],
+        "b": [
+          2.8,
+          1.2
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-158",
+        "kind": "text",
+        "p": [
+          2.4,
+          0.85
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-159",
+        "kind": "polyline",
+        "pts": [
+          [
+            3.4,
+            2.3
+          ],
+          [
+            4.8,
+            2.3
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-160",
+        "kind": "polyline",
+        "pts": [
+          [
+            3.4,
+            1.2
+          ],
+          [
+            4.8,
+            1.2
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-161",
+        "kind": "dimension",
+        "p1": [
+          4,
+          1.2
+        ],
+        "p2": [
+          4,
+          2.3
+        ],
+        "label": "$Delta ell$",
+        "offset": -0.4,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-162",
+        "kind": "dimension",
+        "p1": [
+          4.8,
+          2.3
+        ],
+        "p2": [
+          4.8,
+          4
+        ],
+        "label": "$ell_0$",
+        "offset": -0.5,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-163",
+        "kind": "polyline",
+        "pts": [
+          [
+            1.3,
+            0.85
+          ],
+          [
+            1.3,
+            2.05
+          ]
+        ],
+        "closed": false,
+        "label": "$F_s$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0d9488",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-164",
+        "kind": "polyline",
+        "pts": [
+          [
+            1.3,
+            0.85
+          ],
+          [
+            1.3,
+            -0.35
+          ]
+        ],
+        "closed": false,
+        "label": "$m g$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "title": "Con lắc đơn lệch khỏi phương thẳng đứng",
+    "topic": "Dao động",
+    "meaning": "Lực căng dọc dây và trọng lực hướng xuống. Với góc nhỏ, $T_0=2 pi sqrt(ell/g)$.",
+    "recipe": "Điểm treo → đoạn dây theo chiều dài/góc → tròn nhỏ → cung góc → vectơ lực.",
+    "shapes": [
+      {
+        "id": "example-165",
+        "kind": "wall",
+        "p1": [
+          1.5,
+          4.3
+        ],
+        "p2": [
+          3.5,
+          4.3
+        ],
+        "side": 1,
+        "spacing": 0.24,
+        "len": 0.18,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-166",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.5,
+            4.3
+          ],
+          [
+            2.5,
+            4
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-167",
+        "kind": "point",
+        "p": [
+          2.5,
+          4
+        ],
+        "label": "$O$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-168",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.5,
+            4
+          ],
+          [
+            2.5,
+            0.5
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-169",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.5,
+            4
+          ],
+          [
+            4,
+            1.402
+          ]
+        ],
+        "closed": false,
+        "label": "$ell$",
+        "labelOffset": 0.2,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-170",
+        "kind": "circle",
+        "c": [
+          4,
+          1.402
+        ],
+        "rx": 0.2,
+        "ry": 0.2,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-171",
+        "kind": "arc",
+        "c": [
+          2.5,
+          4
+        ],
+        "r": 0.8,
+        "start": -90,
+        "stop": -60,
+        "mode": "OPEN",
+        "label": "$theta$",
+        "labelOffset": -0.25,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-172",
+        "kind": "polyline",
+        "pts": [
+          [
+            4,
+            1.402
+          ],
+          [
+            3.4,
+            2.441
+          ]
+        ],
+        "closed": false,
+        "label": "$T$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0d9488",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-173",
+        "kind": "polyline",
+        "pts": [
+          [
+            4,
+            1.402
+          ],
+          [
+            4,
+            0.1
+          ]
+        ],
+        "closed": false,
+        "label": "$m g$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "title": "Li độ, vận tốc và gia tốc điều hòa",
+    "topic": "Dao động",
+    "meaning": "Các đồ thị được chuẩn hóa biên độ: $x/A=cos t$, $v/(A omega)=-sin t$, $a/(A omega^2)=-cos t$; trong hình chọn $omega=1$.",
+    "recipe": "Ba hệ trục → đường tham số hoặc đồ thị sin/cos → nhãn riêng và màu riêng.",
+    "shapes": [
+      {
+        "id": "example-174",
+        "kind": "axes",
+        "p": [
+          0,
+          3.2
+        ],
+        "xmin": 0,
+        "xmax": 7,
+        "ymin": -0.8,
+        "ymax": 1,
+        "xlabel": "$t$",
+        "ylabel": "$x/A$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-175",
+        "kind": "parametric",
+        "p": [
+          0,
+          3.2
+        ],
+        "xExpr": "t",
+        "yExpr": ".65*cos(t)",
+        "tmin": 0,
+        "tmax": 6.283185307179586,
+        "samples": 240,
+        "scale": 1,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 1.2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-176",
+        "kind": "axes",
+        "p": [
+          0,
+          1.4
+        ],
+        "xmin": 0,
+        "xmax": 7,
+        "ymin": -0.8,
+        "ymax": 1,
+        "xlabel": "$t$",
+        "ylabel": "$v/(A omega)$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-177",
+        "kind": "parametric",
+        "p": [
+          0,
+          1.4
+        ],
+        "xExpr": "t",
+        "yExpr": "-.65*sin(t)",
+        "tmin": 0,
+        "tmax": 6.283185307179586,
+        "samples": 240,
+        "scale": 1,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#0d9488",
+          "thickness": 1.2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-178",
+        "kind": "axes",
+        "p": [
+          0,
+          -0.4
+        ],
+        "xmin": 0,
+        "xmax": 7,
+        "ymin": -0.8,
+        "ymax": 1,
+        "xlabel": "$t$",
+        "ylabel": "$a/(A omega^2)$",
+        "origin": false,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-179",
+        "kind": "parametric",
+        "p": [
+          0,
+          -0.4
+        ],
+        "xExpr": "t",
+        "yExpr": "-.65*cos(t)",
+        "tmin": 0,
+        "tmax": 6.283185307179586,
+        "samples": 240,
+        "scale": 1,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 1.2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "title": "Quỹ đạo pha của dao động điều hòa",
+    "topic": "Dao động",
+    "meaning": "Trên mặt phẳng x–v: $x^2/A^2+v^2/(A omega)^2=1$. Với x=A cos(ωt), chuyển động trên ellipse theo chiều kim đồng hồ.",
+    "recipe": "Ellipse → hai hệ số bán kính → cung mũi tên → điểm và nhãn biên độ.",
+    "shapes": [
+      {
+        "id": "example-180",
+        "kind": "axes",
+        "p": [
+          3,
+          2
+        ],
+        "xmin": -3.5,
+        "xmax": 3.6,
+        "ymin": -2.2,
+        "ymax": 2.3,
+        "xlabel": "$x$",
+        "ylabel": "$v$",
+        "origin": true,
+        "ticks": false,
+        "tickLabels": false,
+        "tickStep": 1,
+        "grid": false,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-181",
+        "kind": "circle",
+        "c": [
+          3,
+          2
+        ],
+        "rx": 2.5,
+        "ry": 1.6,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-182",
+        "kind": "point",
+        "p": [
+          5.5,
+          2
+        ],
+        "label": "$A$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-183",
+        "kind": "point",
+        "p": [
+          3,
+          3.6
+        ],
+        "label": "$A omega$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-184",
+        "kind": "parametric",
+        "p": [
+          3,
+          2
+        ],
+        "xExpr": "2.5*cos(t)",
+        "yExpr": "-1.6*sin(t)",
+        "tmin": 0.5,
+        "tmax": 1.3,
+        "samples": 240,
+        "scale": 1,
+        "pointCount": 0,
+        "showLabels": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 1.2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-185",
+        "kind": "text",
+        "p": [
+          6.7,
+          3.5
+        ],
+        "text": "$E=1/2 k A^2$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "title": "Mô-men lực và cánh tay đòn",
+    "topic": "Chuyển động quay",
+    "meaning": "Cánh tay đòn d là khoảng cách vuông góc từ trục quay đến giá của lực: $tau=F d$.",
+    "recipe": "Thanh → điểm trục quay → giá lực nét đứt → kích thước vuông góc → cung chiều quay.",
+    "shapes": [
+      {
+        "id": "example-186",
+        "kind": "rect",
+        "a": [
+          1,
+          1.85
+        ],
+        "b": [
+          6,
+          2.15
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-187",
+        "kind": "point",
+        "p": [
+          1,
+          2
+        ],
+        "label": "$O$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-188",
+        "kind": "polyline",
+        "pts": [
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            3.8
+          ]
+        ],
+        "closed": false,
+        "label": "$F$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-189",
+        "kind": "polyline",
+        "pts": [
+          [
+            5,
+            0.7
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-190",
+        "kind": "dimension",
+        "p1": [
+          1,
+          2
+        ],
+        "p2": [
+          5,
+          2
+        ],
+        "label": "$d$",
+        "offset": -0.85,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-191",
+        "kind": "arc",
+        "c": [
+          1,
+          2
+        ],
+        "r": 0.8,
+        "start": -45,
+        "stop": 65,
+        "mode": "OPEN",
+        "label": "$tau$",
+        "labelOffset": -0.25,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "title": "Gia tốc tiếp tuyến và gia tốc hướng tâm",
+    "topic": "Chuyển động quay",
+    "meaning": "Khi tốc độ góc thay đổi, $a_t=alpha r$ và $a_r=omega^2 r$; hai thành phần vuông góc.",
+    "recipe": "Tròn có điểm và hai hướng → hai nhãn gia tốc → cung mũi tên omega.",
+    "shapes": [
+      {
+        "id": "example-192",
+        "kind": "circle",
+        "c": [
+          3,
+          2
+        ],
+        "rx": 1.7,
+        "ry": 1.7,
+        "guide": {
+          "angle": 25,
+          "showPoint": true,
+          "showRadius": true,
+          "tangentLength": 1.2,
+          "radialLength": -1.3,
+          "pointLabel": "$M$",
+          "tangentLabel": "$a_t$",
+          "radialLabel": "$a_r$"
+        },
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-193",
+        "kind": "point",
+        "p": [
+          3,
+          2
+        ],
+        "label": "$O$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-194",
+        "kind": "arc",
+        "c": [
+          3,
+          2
+        ],
+        "r": 2.15,
+        "start": 105,
+        "stop": 165,
+        "mode": "OPEN",
+        "label": "$omega$",
+        "labelOffset": -0.25,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-195",
+        "kind": "text",
+        "p": [
+          6.4,
+          0.5
+        ],
+        "text": "$a_t=alpha r$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "title": "Bánh xe lăn không trượt",
+    "topic": "Chuyển động quay",
+    "meaning": "Tại thời điểm tiếp xúc, vận tốc điểm đáy bằng 0; tâm có vận tốc v và điểm đỉnh có vận tốc 2v so với đất.",
+    "recipe": "Tròn → mặt đỡ → ba điểm → hai mũi tên có tỉ lệ 1:2 → cung chiều quay.",
+    "shapes": [
+      {
+        "id": "example-196",
+        "kind": "wall",
+        "p1": [
+          0,
+          0
+        ],
+        "p2": [
+          8,
+          0
+        ],
+        "side": -1,
+        "spacing": 0.24,
+        "len": 0.18,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-197",
+        "kind": "circle",
+        "c": [
+          2.5,
+          1.5
+        ],
+        "rx": 1.5,
+        "ry": 1.5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-198",
+        "kind": "point",
+        "p": [
+          2.5,
+          1.5
+        ],
+        "label": "$C$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-199",
+        "kind": "point",
+        "p": [
+          2.5,
+          3
+        ],
+        "label": "$A$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-200",
+        "kind": "point",
+        "p": [
+          2.5,
+          0
+        ],
+        "label": "",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-201",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.5,
+            1.5
+          ],
+          [
+            4.1,
+            1.5
+          ]
+        ],
+        "closed": false,
+        "label": "$v$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-202",
+        "kind": "polyline",
+        "pts": [
+          [
+            2.5,
+            3
+          ],
+          [
+            5.7,
+            3
+          ]
+        ],
+        "closed": false,
+        "label": "$2v$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-203",
+        "kind": "arc",
+        "c": [
+          2.5,
+          1.5
+        ],
+        "r": 0.8,
+        "start": 150,
+        "stop": -45,
+        "mode": "OPEN",
+        "label": "$omega$",
+        "labelOffset": -0.25,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-204",
+        "kind": "text",
+        "p": [
+          2.5,
+          -0.55
+        ],
+        "text": "$v_P=0$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-205",
+        "kind": "text",
+        "p": [
+          6.4,
+          0.6
+        ],
+        "text": "$v=omega R$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "title": "Bảo toàn mô-men động lượng",
+    "topic": "Chuyển động quay",
+    "meaning": "Hai chất điểm bằng nhau quay quanh trục giữa. Khi bán kính giảm một nửa, I giảm bốn lần; nếu mô-men ngoài bằng 0 thì omega tăng bốn lần.",
+    "recipe": "Hai điểm có khối lượng → đoạn nối → trục dạng chấm trong vòng → sao chép nhóm → chỉnh bán kính và nhãn.",
+    "shapes": [
+      {
+        "id": "example-206",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.3999999999999999,
+            1.5
+          ],
+          [
+            3.6,
+            1.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-207",
+        "kind": "circle",
+        "c": [
+          0.3999999999999999,
+          1.5
+        ],
+        "rx": 0.15,
+        "ry": 0.15,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#0284c7",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-208",
+        "kind": "circle",
+        "c": [
+          3.6,
+          1.5
+        ],
+        "rx": 0.15,
+        "ry": 0.15,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#0284c7",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-209",
+        "kind": "point",
+        "p": [
+          2,
+          1.5
+        ],
+        "marker": "odot",
+        "radius": 0.11,
+        "label": "",
+        "labelAnchor": "south",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-210",
+        "kind": "arc",
+        "c": [
+          2,
+          1.5
+        ],
+        "r": 1.9500000000000002,
+        "start": 20,
+        "stop": 140,
+        "mode": "OPEN",
+        "label": "$omega_1$",
+        "labelOffset": -0.25,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-211",
+        "kind": "text",
+        "p": [
+          2,
+          0
+        ],
+        "text": "Ban đầu",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-212",
+        "kind": "dimension",
+        "p1": [
+          2,
+          1.5
+        ],
+        "p2": [
+          3.6,
+          1.5
+        ],
+        "label": "$r$",
+        "offset": -0.6,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-213",
+        "kind": "polyline",
+        "pts": [
+          [
+            5.7,
+            1.5
+          ],
+          [
+            7.3,
+            1.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-214",
+        "kind": "circle",
+        "c": [
+          5.7,
+          1.5
+        ],
+        "rx": 0.15,
+        "ry": 0.15,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#0284c7",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-215",
+        "kind": "circle",
+        "c": [
+          7.3,
+          1.5
+        ],
+        "rx": 0.15,
+        "ry": 0.15,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#0284c7",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-216",
+        "kind": "point",
+        "p": [
+          6.5,
+          1.5
+        ],
+        "marker": "odot",
+        "radius": 0.11,
+        "label": "",
+        "labelAnchor": "south",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-217",
+        "kind": "arc",
+        "c": [
+          6.5,
+          1.5
+        ],
+        "r": 1.15,
+        "start": 20,
+        "stop": 140,
+        "mode": "OPEN",
+        "label": "$omega_2=4 omega_1$",
+        "labelOffset": -0.25,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-218",
+        "kind": "text",
+        "p": [
+          6.5,
+          0
+        ],
+        "text": "Thu vào",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-219",
+        "kind": "dimension",
+        "p1": [
+          6.5,
+          1.5
+        ],
+        "p2": [
+          7.3,
+          1.5
+        ],
+        "label": "$r/2$",
+        "offset": -0.6,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "title": "Áp suất tăng theo độ sâu",
+    "topic": "Chất lưu",
+    "meaning": "Trong chất lỏng đứng yên có khối lượng riêng không đổi: $p-p_0=rho g h$. Mũi tên biểu diễn phần áp suất dư lên thành phải.",
+    "recipe": "Đa giác tô/gạch ngang → thành bình → dãy mũi tên vuông góc, độ dài tăng dần.",
+    "shapes": [
+      {
+        "id": "example-220",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            0.3
+          ],
+          [
+            5,
+            0.3
+          ],
+          [
+            5,
+            3.7
+          ],
+          [
+            1,
+            3.7
+          ]
+        ],
+        "closed": true,
+        "hatch": {
+          "spacing": 0.24,
+          "angle": 0,
+          "cross": false,
+          "color": "#7dd3fc",
+          "thickness": 0.35
+        },
+        "style": {
+          "stroke": null,
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e0f2fe",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-221",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            4.2
+          ],
+          [
+            1,
+            0.3
+          ],
+          [
+            5,
+            0.3
+          ],
+          [
+            5,
+            4.2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 1.3,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-222",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            3.7
+          ],
+          [
+            5,
+            3.7
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-223",
+        "kind": "polyline",
+        "pts": [
+          [
+            5,
+            3.7
+          ],
+          [
+            5,
+            0.4
+          ]
+        ],
+        "closed": false,
+        "vectors": {
+          "count": 7,
+          "mode": "normal",
+          "angle": 0,
+          "startLength": 0,
+          "endLength": 1.7,
+          "anchor": "tail",
+          "start": 0,
+          "end": 1,
+          "offset": 0,
+          "hidePath": true
+        },
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-224",
+        "kind": "text",
+        "p": [
+          3,
+          4.1
+        ],
+        "text": "$p_0$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-225",
+        "kind": "dimension",
+        "p1": [
+          1,
+          3.7
+        ],
+        "p2": [
+          1,
+          0.5
+        ],
+        "label": "$h$",
+        "offset": -0.65,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-226",
+        "kind": "text",
+        "p": [
+          3,
+          1.8
+        ],
+        "text": "$rho$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "title": "Lực đẩy Archimedes và vật nổi",
+    "topic": "Chất lưu",
+    "meaning": "Vật nổi cân bằng: $F_A=m g=rho g V_(\"chìm\")$. Hai mũi tên lực có cùng độ dài, ngược chiều.",
+    "recipe": "Đa giác vùng nước → chữ nhật vật → mặt nước → hai vectơ lực → kích thước phần chìm.",
+    "shapes": [
+      {
+        "id": "example-227",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            2.5
+          ],
+          [
+            0.5,
+            2.5
+          ]
+        ],
+        "closed": true,
+        "hatch": {
+          "spacing": 0.24,
+          "angle": 0,
+          "cross": false,
+          "color": "#7dd3fc",
+          "thickness": 0.35
+        },
+        "style": {
+          "stroke": null,
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e0f2fe",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-228",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.5,
+            3.5
+          ],
+          [
+            0.5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            3.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-229",
+        "kind": "rect",
+        "a": [
+          2.2,
+          1.75
+        ],
+        "b": [
+          3.8,
+          3.25
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#fef3c7",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-230",
+        "kind": "text",
+        "p": [
+          3,
+          2.5
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-231",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.5,
+            2.5
+          ],
+          [
+            2.2,
+            2.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-232",
+        "kind": "polyline",
+        "pts": [
+          [
+            3.8,
+            2.5
+          ],
+          [
+            6,
+            2.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-233",
+        "kind": "polyline",
+        "pts": [
+          [
+            3,
+            2.5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "closed": false,
+        "label": "$F_A$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#0d9488",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-234",
+        "kind": "polyline",
+        "pts": [
+          [
+            3,
+            2.5
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "closed": false,
+        "label": "$m g$",
+        "labelOffset": 0.18,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-235",
+        "kind": "dimension",
+        "p1": [
+          3.8,
+          1.75
+        ],
+        "p2": [
+          3.8,
+          2.5
+        ],
+        "label": "$h_c$",
+        "offset": -0.5,
+        "labelOffset": -0.4,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": "|",
+          "markEnd": "|",
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "title": "Bình thông nhau",
+    "topic": "Chất lưu",
+    "meaning": "Cùng một chất lỏng đứng yên, hai mặt thoáng cùng chịu áp suất khí quyển thì nằm cùng độ cao. Tại cùng độ sâu: $p_A=p_B$.",
+    "recipe": "Đa giác lõm để tô chất lỏng → đường gấp khúc thành bình → đường ngang tham chiếu → hai điểm.",
+    "shapes": [
+      {
+        "id": "example-236",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "closed": true,
+        "hatch": {
+          "spacing": 0.24,
+          "angle": 0,
+          "cross": false,
+          "color": "#7dd3fc",
+          "thickness": 0.35
+        },
+        "style": {
+          "stroke": null,
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": "#e0f2fe",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-237",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            4
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 1.2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-238",
+        "kind": "polyline",
+        "pts": [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 1.2,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-239",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-240",
+        "kind": "polyline",
+        "pts": [
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-241",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.5,
+            3
+          ],
+          [
+            6.5,
+            3
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-242",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            0.5
+          ],
+          [
+            6,
+            0.5
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-243",
+        "kind": "point",
+        "p": [
+          1.5,
+          0.5
+        ],
+        "label": "$A$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-244",
+        "kind": "point",
+        "p": [
+          5.5,
+          0.5
+        ],
+        "label": "$B$",
+        "labelAnchor": "south",
+        "radius": 0.07,
+        "marker": "dot",
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-245",
+        "kind": "text",
+        "p": [
+          3.5,
+          3.65
+        ],
+        "text": "Cùng mức mặt thoáng",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-246",
+        "kind": "text",
+        "p": [
+          3.5,
+          1.75
+        ],
+        "text": "$p_A=p_B$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "title": "Dòng chảy qua ống thắt",
+    "topic": "Chất lưu",
+    "meaning": "Dòng ổn định, không nén được, bỏ qua độ nhớt, ống nằm ngang: $A_1 v_1=A_2 v_2$ và $p+1/2 rho v^2$ không đổi. Đoạn hẹp có v lớn hơn và p nhỏ hơn.",
+    "recipe": "Hai đường Bézier làm thành ống → đường cong giữa có dãy mũi tên → hai tiết diện nét đứt → nhãn vận tốc, áp suất.",
+    "shapes": [
+      {
+        "id": "example-247",
+        "kind": "bezier",
+        "pts": [
+          [
+            0,
+            3
+          ],
+          [
+            8,
+            2.2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            2.2
+          ]
+        ],
+        "style": {
+          "stroke": "#334155",
+          "thickness": 1.4,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-248",
+        "kind": "bezier",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            8,
+            0.8
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0.8
+          ]
+        ],
+        "style": {
+          "stroke": "#334155",
+          "thickness": 1.4,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-249",
+        "kind": "bezier",
+        "pts": [
+          [
+            0,
+            0.5
+          ],
+          [
+            8,
+            1.1
+          ],
+          [
+            3,
+            0.5
+          ],
+          [
+            4,
+            1.1
+          ]
+        ],
+        "vectors": {
+          "count": 6,
+          "mode": "tangent",
+          "angle": 0,
+          "startLength": 0.35,
+          "endLength": 0.8,
+          "anchor": "center",
+          "start": 0.1,
+          "end": 0.9,
+          "offset": 0,
+          "hidePath": false
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-250",
+        "kind": "bezier",
+        "pts": [
+          [
+            0,
+            1.5
+          ],
+          [
+            8,
+            1.5
+          ],
+          [
+            3,
+            1.5
+          ],
+          [
+            4,
+            1.5
+          ]
+        ],
+        "vectors": {
+          "count": 6,
+          "mode": "tangent",
+          "angle": 0,
+          "startLength": 0.35,
+          "endLength": 0.8,
+          "anchor": "center",
+          "start": 0.1,
+          "end": 0.9,
+          "offset": 0,
+          "hidePath": false
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-251",
+        "kind": "bezier",
+        "pts": [
+          [
+            0,
+            2.5
+          ],
+          [
+            8,
+            1.9
+          ],
+          [
+            3,
+            2.5
+          ],
+          [
+            4,
+            1.9
+          ]
+        ],
+        "vectors": {
+          "count": 6,
+          "mode": "tangent",
+          "angle": 0,
+          "startLength": 0.35,
+          "endLength": 0.8,
+          "anchor": "center",
+          "start": 0.1,
+          "end": 0.9,
+          "offset": 0,
+          "hidePath": false
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.6,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-252",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-253",
+        "kind": "polyline",
+        "pts": [
+          [
+            6,
+            0.8
+          ],
+          [
+            6,
+            2.2
+          ]
+        ],
+        "closed": false,
+        "label": "",
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.6,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-254",
+        "kind": "text",
+        "p": [
+          1,
+          3.5
+        ],
+        "text": "$A_1, p_1, v_1$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-255",
+        "kind": "text",
+        "p": [
+          6,
+          2.7
+        ],
+        "text": "$A_2, p_2, v_2$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      },
+      {
+        "id": "example-256",
+        "kind": "text",
+        "p": [
+          4,
+          -0.7
+        ],
+        "text": "$A_2<A_1; quad v_2>v_1; quad p_2<p_1$",
+        "anchor": "center",
+        "padding": 4,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.9,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 10,
+          "markLength": 0.18,
+          "markWidth": 0.13
+        }
+      }
+    ]
+  }
+]

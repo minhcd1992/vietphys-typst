@@ -1,0 +1,3844 @@
+[
+  {
+    "number": 1,
+    "title": "Một mặt cong, một mặt phẳng",
+    "meaning": "Hai biên dạng: phẳng–lồi và phẳng–lõm. Chức năng hội tụ/phân kỳ còn phụ thuộc chiết suất của kính so với môi trường.",
+    "recipe": "Dùng Linh kiện → Thấu kính, bật Vẽ thân thấu kính bằng hai mặt. Mặt trái Phẳng; mặt phải Lồi hoặc Lõm. Chỉnh độ dày mép trước khi tăng độ lõm.",
+    "shapes": [
+      {
+        "id": "optics-0",
+        "kind": "stencil",
+        "p": [
+          -2,
+          0
+        ],
+        "type": "lens-conv",
+        "rot": 0,
+        "scale": 1,
+        "label": "",
+        "lensProfile": {
+          "height": 3,
+          "edge": 0,
+          "left": 0,
+          "right": 0.65
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.3,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-1",
+        "kind": "stencil",
+        "p": [
+          2,
+          0
+        ],
+        "type": "lens-div",
+        "rot": 0,
+        "scale": 1,
+        "label": "",
+        "lensProfile": {
+          "height": 3,
+          "edge": 0.8,
+          "left": 0,
+          "right": -0.55
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.3,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-2",
+        "kind": "polyline",
+        "pts": [
+          [
+            -2.8,
+            0
+          ],
+          [
+            -0.6,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-3",
+        "kind": "polyline",
+        "pts": [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-4",
+        "kind": "text",
+        "p": [
+          -1.7,
+          -1.9
+        ],
+        "text": "Phẳng–lồi",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-5",
+        "kind": "text",
+        "p": [
+          2,
+          -1.9
+        ],
+        "text": "Phẳng–lõm",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Hai mặt tùy chỉnh: lồi, lõm và khum",
+    "meaning": "Cùng một công cụ tạo các thân kính đối xứng hoặc không đối xứng. Độ võng dương là lồi ra ngoài; độ võng âm là lõm vào trong.",
+    "recipe": "Nhập bốn bộ thông số trong bảng hướng dẫn. Thử nút Đổi mặt trái / phải; góc xoay và tỉ lệ áp dụng cho cả thân kính.",
+    "shapes": [
+      {
+        "id": "optics-6",
+        "kind": "stencil",
+        "p": [
+          -3.6,
+          0
+        ],
+        "type": "lens-conv",
+        "rot": 0,
+        "scale": 1,
+        "label": "",
+        "lensProfile": {
+          "height": 2.6,
+          "edge": 0.05,
+          "left": 0.35,
+          "right": 0.35
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.3,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-7",
+        "kind": "text",
+        "p": [
+          -3.6,
+          -1.7
+        ],
+        "text": "Lồi–lồi",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-8",
+        "kind": "stencil",
+        "p": [
+          -1.2000000000000002,
+          0
+        ],
+        "type": "lens-div",
+        "rot": 0,
+        "scale": 1,
+        "label": "",
+        "lensProfile": {
+          "height": 2.6,
+          "edge": 0.85,
+          "left": -0.3,
+          "right": -0.3
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.3,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-9",
+        "kind": "text",
+        "p": [
+          -1.2000000000000002,
+          -1.7
+        ],
+        "text": "Lõm–lõm",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-10",
+        "kind": "stencil",
+        "p": [
+          1.1999999999999997,
+          0
+        ],
+        "type": "lens-conv",
+        "rot": 0,
+        "scale": 1,
+        "label": "",
+        "lensProfile": {
+          "height": 2.6,
+          "edge": 0.1,
+          "left": 0.55,
+          "right": -0.25
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.3,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-11",
+        "kind": "text",
+        "p": [
+          1.1999999999999997,
+          -1.7
+        ],
+        "text": "Khum dày",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-12",
+        "kind": "stencil",
+        "p": [
+          3.599999999999999,
+          0
+        ],
+        "type": "lens-div",
+        "rot": 0,
+        "scale": 1,
+        "label": "",
+        "lensProfile": {
+          "height": 2.6,
+          "edge": 0.65,
+          "left": 0.2,
+          "right": -0.5
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.3,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-13",
+        "kind": "text",
+        "p": [
+          3.599999999999999,
+          -1.7
+        ],
+        "text": "Khum mỏng",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Gương phẳng: tia phản xạ và ảnh ảo",
+    "meaning": "Hai tia từ S phản xạ tại gương. Đường kéo dài nét đứt gặp nhau tại S′ đối xứng qua gương. Các góc tới/phản xạ đo với pháp tuyến.",
+    "recipe": "Đường dọc làm gương; bật dãy hướng Vuông góc, tắt đầu nhọn, độ dài âm để gạch bên phải. Tia thật dùng dấu giữa, phần kéo dài dùng nét đứt.",
+    "shapes": [
+      {
+        "id": "optics-14",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -1.5
+          ],
+          [
+            0,
+            2.5
+          ]
+        ],
+        "closed": false,
+        "vectors": {
+          "count": 22,
+          "mode": "normal",
+          "angle": 0,
+          "tilt": 35,
+          "heads": false,
+          "startLength": -0.22,
+          "endLength": -0.22,
+          "anchor": "tail",
+          "start": 0,
+          "end": 1,
+          "offset": 0,
+          "hidePath": false
+        },
+        "style": {
+          "stroke": "#334155",
+          "thickness": 1,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-15",
+        "kind": "point",
+        "p": [
+          -2,
+          1
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$S$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-16",
+        "kind": "point",
+        "p": [
+          2,
+          1
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$S'$ ",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-17",
+        "kind": "polyline",
+        "pts": [
+          [
+            -2,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-18",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            -1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-19",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-20",
+        "kind": "polyline",
+        "pts": [
+          [
+            -2,
+            1
+          ],
+          [
+            0,
+            1.8
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-21",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            1.8
+          ],
+          [
+            -2,
+            2.6
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-22",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            1.8
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-23",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1.1,
+            0
+          ],
+          [
+            1.1,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-24",
+        "kind": "text",
+        "p": [
+          0.65,
+          2.2
+        ],
+        "text": "Gương",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Gương cầu lõm và chùm tia gần trục",
+    "meaning": "Tia phản xạ được dựng theo pháp tuyến bán kính. Với chùm gần trục, các tia hội tụ gần F có OF=R/2; tia xa trục không có chung tiêu điểm chính xác.",
+    "recipe": "Dùng Cung tròn tâm (−3,0), R=3, góc −30° đến 30°. Bật dãy gạch ở mặt ngoài. Các đoạn tia được cho tọa độ trong hướng dẫn.",
+    "shapes": [
+      {
+        "id": "optics-25",
+        "kind": "arc",
+        "c": [
+          -3,
+          0
+        ],
+        "r": 3,
+        "start": -30,
+        "stop": 30,
+        "mode": "OPEN",
+        "vectors": {
+          "count": 20,
+          "mode": "normal",
+          "angle": 0,
+          "tilt": 35,
+          "heads": false,
+          "startLength": -0.2,
+          "endLength": -0.2,
+          "anchor": "tail",
+          "start": 0,
+          "end": 1,
+          "offset": 0,
+          "hidePath": false
+        },
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-26",
+        "kind": "polyline",
+        "pts": [
+          [
+            -4.2,
+            0
+          ],
+          [
+            0.7,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-27",
+        "kind": "point",
+        "p": [
+          -3,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$C$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-28",
+        "kind": "point",
+        "p": [
+          -1.5,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$F$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-29",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$O$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-30",
+        "kind": "polyline",
+        "pts": [
+          [
+            -4,
+            -0.65
+          ],
+          [
+            -0.07126307087850581,
+            -0.65
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-31",
+        "kind": "polyline",
+        "pts": [
+          [
+            -0.07126307087850581,
+            -0.65
+          ],
+          [
+            -3.1520408486562843,
+            0.7883352474130007
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-32",
+        "kind": "polyline",
+        "pts": [
+          [
+            -4,
+            -0.32
+          ],
+          [
+            -0.01711548999965462,
+            -0.32
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-33",
+        "kind": "polyline",
+        "pts": [
+          [
+            -0.01711548999965462,
+            -0.32
+          ],
+          [
+            -3.3397466011107655,
+            0.4011951881956391
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-34",
+        "kind": "polyline",
+        "pts": [
+          [
+            -4,
+            0.32
+          ],
+          [
+            -0.01711548999965462,
+            0.32
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-35",
+        "kind": "polyline",
+        "pts": [
+          [
+            -0.01711548999965462,
+            0.32
+          ],
+          [
+            -3.3397466011107655,
+            -0.4011951881956391
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-36",
+        "kind": "polyline",
+        "pts": [
+          [
+            -4,
+            0.65
+          ],
+          [
+            -0.07126307087850581,
+            0.65
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-37",
+        "kind": "polyline",
+        "pts": [
+          [
+            -0.07126307087850581,
+            0.65
+          ],
+          [
+            -3.1520408486562843,
+            -0.7883352474130007
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Gương cầu lồi và tiêu điểm ảo",
+    "meaning": "Các tia phản xạ phân kỳ; đường kéo dài về phía sau gương gặp nhau gần F trong gần đúng gần trục. Nét đứt không biểu diễn ánh sáng truyền sau gương.",
+    "recipe": "Cung tâm (3,0), R=3, góc 150° đến 210°. Dãy gạch độ dài dương nằm phía sau gương; thêm trục và điểm C, F.",
+    "shapes": [
+      {
+        "id": "optics-38",
+        "kind": "arc",
+        "c": [
+          3,
+          0
+        ],
+        "r": 3,
+        "start": 150,
+        "stop": 210,
+        "mode": "OPEN",
+        "vectors": {
+          "count": 20,
+          "mode": "normal",
+          "angle": 0,
+          "tilt": 35,
+          "heads": false,
+          "startLength": 0.2,
+          "endLength": 0.2,
+          "anchor": "tail",
+          "start": 0,
+          "end": 1,
+          "offset": 0,
+          "hidePath": false
+        },
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-39",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3.7,
+            0
+          ],
+          [
+            3.4,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-40",
+        "kind": "point",
+        "p": [
+          3,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$C$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-41",
+        "kind": "point",
+        "p": [
+          1.5,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$F$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-42",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$O$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-43",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3.4,
+            -0.65
+          ],
+          [
+            0.07126307087850581,
+            -0.65
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-44",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.07126307087850581,
+            -0.65
+          ],
+          [
+            -2.4658480402326055,
+            -1.8345113802224713
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-45",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.07126307087850581,
+            -0.65
+          ],
+          [
+            1.7022630708785063,
+            0.11147160157158853
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-46",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3.4,
+            -0.32
+          ],
+          [
+            0.01711548999965462,
+            -0.32
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-47",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.01711548999965462,
+            -0.32
+          ],
+          [
+            -2.7191689544447892,
+            -0.913925449102291
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-48",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.01711548999965462,
+            -0.32
+          ],
+          [
+            1.7761554899996546,
+            0.06180921728004424
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-49",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3.4,
+            0.32
+          ],
+          [
+            0.01711548999965462,
+            0.32
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-50",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.01711548999965462,
+            0.32
+          ],
+          [
+            -2.7191689544447892,
+            0.913925449102291
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-51",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.01711548999965462,
+            0.32
+          ],
+          [
+            1.7761554899996546,
+            -0.06180921728004424
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-52",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3.4,
+            0.65
+          ],
+          [
+            0.07126307087850581,
+            0.65
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-53",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.07126307087850581,
+            0.65
+          ],
+          [
+            -2.4658480402326055,
+            1.8345113802224713
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-54",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.07126307087850581,
+            0.65
+          ],
+          [
+            1.7022630708785063,
+            -0.11147160157158853
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Khúc xạ qua mặt phân cách phẳng",
+    "meaning": "Không khí n₁=1 sang thủy tinh n₂=1.5: i=45°, r≈28.13°. Góc đo với pháp tuyến; hình này chỉ vẽ nhánh truyền qua.",
+    "recipe": "Dùng Chữ nhật tô nhạt làm môi trường, đường ngang làm mặt phân cách, đường đứt làm pháp tuyến; tia là các đoạn có dấu giữa. Dùng Cung tròn hoặc Ký hiệu góc.",
+    "shapes": [
+      {
+        "id": "optics-55",
+        "kind": "rect",
+        "a": [
+          -3,
+          -2.5
+        ],
+        "b": [
+          3,
+          0
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.22,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-56",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-57",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1.5308084989341916e-16,
+            -2.5
+          ],
+          [
+            1.5308084989341916e-16,
+            2.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-58",
+        "kind": "polyline",
+        "pts": [
+          [
+            -2,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-59",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            1.1313708498984758,
+            -2.116601048851672
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-60",
+        "kind": "arc",
+        "c": [
+          0,
+          0
+        ],
+        "r": 0.65,
+        "start": 90,
+        "stop": 135,
+        "mode": "OPEN",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-61",
+        "kind": "arc",
+        "c": [
+          0,
+          0
+        ],
+        "r": 0.8,
+        "start": 270,
+        "stop": 298.1255057020557,
+        "mode": "OPEN",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-62",
+        "kind": "text",
+        "p": [
+          -0.45,
+          0.9
+        ],
+        "text": "$i=45 degree$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-63",
+        "kind": "text",
+        "p": [
+          0.65,
+          -1
+        ],
+        "text": "$r approx 28.13 degree$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-64",
+        "kind": "text",
+        "p": [
+          2,
+          1.7
+        ],
+        "text": "$n_1=1$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-65",
+        "kind": "text",
+        "p": [
+          -1.8,
+          -1.8
+        ],
+        "text": "$n_2=1.5$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Phản xạ toàn phần",
+    "meaning": "Từ thủy tinh n₁=1.5 sang không khí n₂=1: góc tới 50° lớn hơn góc giới hạn khoảng 41.81°. Không có tia khúc xạ truyền ra xa trong mô hình tia.",
+    "recipe": "Vẽ hai tia trong miền kính và pháp tuyến tại mặt phân cách. Đo góc từ pháp tuyến phía kính; đừng đo từ bề mặt.",
+    "shapes": [
+      {
+        "id": "optics-66",
+        "kind": "rect",
+        "a": [
+          -3,
+          -2.5
+        ],
+        "b": [
+          3,
+          0
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.22,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-67",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-68",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1.408343819019456e-16,
+            -2.3
+          ],
+          [
+            1.408343819019456e-16,
+            2.3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-69",
+        "kind": "polyline",
+        "pts": [
+          [
+            -2.1449244407331385,
+            -1.7998053071223101
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-70",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            2.1449244407331385,
+            -1.7998053071223101
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-71",
+        "kind": "arc",
+        "c": [
+          0,
+          0
+        ],
+        "r": 0.6,
+        "start": 220,
+        "stop": 270,
+        "mode": "OPEN",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-72",
+        "kind": "arc",
+        "c": [
+          0,
+          0
+        ],
+        "r": 0.85,
+        "start": 270,
+        "stop": 320,
+        "mode": "OPEN",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-73",
+        "kind": "text",
+        "p": [
+          -0.65,
+          -1
+        ],
+        "text": "$50 degree$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-74",
+        "kind": "text",
+        "p": [
+          0.85,
+          -1.05
+        ],
+        "text": "$50 degree$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-75",
+        "kind": "text",
+        "p": [
+          1.5,
+          1
+        ],
+        "text": "Không khí: $n_2=1$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-76",
+        "kind": "text",
+        "p": [
+          -1.4,
+          -2.2
+        ],
+        "text": "Thủy tinh: $n_1=1.5$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Bản mặt song song: tia ló lệch ngang",
+    "meaning": "Hai mặt song song, môi trường ngoài giống nhau: tia ló song song tia tới và bị dịch ngang. Bên trong kính, tia gần pháp tuyến hơn.",
+    "recipe": "Vẽ bản kính bằng Chữ nhật, ba đoạn tia riêng và hai pháp tuyến. Đường đứt màu đỏ chỉ hướng đi nếu không có bản kính.",
+    "shapes": [
+      {
+        "id": "optics-77",
+        "kind": "rect",
+        "a": [
+          -3.5,
+          -1
+        ],
+        "b": [
+          3.5,
+          1
+        ],
+        "radius": 0,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.22,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-78",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3,
+            3
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-79",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1,
+            1
+          ],
+          [
+            0.06904496764969736,
+            -1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-80",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.06904496764969736,
+            -1
+          ],
+          [
+            2.069044967649697,
+            -3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-81",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1,
+            1
+          ],
+          [
+            3,
+            -3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-82",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1,
+            0.19999999999999996
+          ],
+          [
+            -1,
+            1.8
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-83",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.06904496764969731,
+            -1.8
+          ],
+          [
+            0.06904496764969742,
+            -0.19999999999999996
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-84",
+        "kind": "text",
+        "p": [
+          2.1,
+          0.35
+        ],
+        "text": "$n=1.5$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "Lăng kính: tia qua hai mặt nghiêng",
+    "meaning": "Lăng kính góc đỉnh 60°, n=1.5 trong không khí. Chọn đường đi đối xứng: góc khúc xạ ở mỗi mặt là 30°, góc tới/ló khoảng 48.59°.",
+    "recipe": "Đa giác tự do tạo tiết diện tam giác. Tia trong kính nằm ngang; hai pháp tuyến nghiêng −30° và +30°. Nhập tọa độ tia từ bảng để tránh ước lượng góc.",
+    "shapes": [
+      {
+        "id": "optics-85",
+        "kind": "polyline",
+        "pts": [
+          [
+            -2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            3.4641016151377544
+          ]
+        ],
+        "closed": true,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.25,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-86",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3.0873535468734836,
+            0.7623997220894895
+          ],
+          [
+            -1.1917096231345239,
+            1.4
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-87",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1.1917096231345239,
+            1.4
+          ],
+          [
+            1.1917096231345239,
+            1.4
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-88",
+        "kind": "polyline",
+        "pts": [
+          [
+            1.1917096231345239,
+            1.4
+          ],
+          [
+            3.0873535468734836,
+            0.7623997220894895
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-89",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1.841228675972853,
+            1.775
+          ],
+          [
+            -0.5421905702961949,
+            1.025
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-90",
+        "kind": "polyline",
+        "pts": [
+          [
+            0.5421905702961949,
+            1.025
+          ],
+          [
+            1.841228675972853,
+            1.775
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-91",
+        "kind": "text",
+        "p": [
+          0,
+          0.45
+        ],
+        "text": "$n=1.5$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-92",
+        "kind": "text",
+        "p": [
+          0,
+          3.8
+        ],
+        "text": "$A=60 degree$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Thấu kính hội tụ: ảnh thật đảo chiều",
+    "meaning": "Gần đúng thấu kính mỏng: f=2, dₒ=3 nên dᵢ=6 và m=−2. Hai tia đặc biệt gặp tại đầu ảnh thật. Thân kính được vẽ có bề dày chỉ để nhận diện.",
+    "recipe": "Trục chính là đường đứt; kính dùng biên dạng hai mặt lồi. Tia song song bẻ tại mặt phẳng x=0 rồi qua F′; tia qua O tiếp tục thẳng. Vật và ảnh dùng Mũi tên.",
+    "shapes": [
+      {
+        "id": "optics-93",
+        "kind": "stencil",
+        "p": [
+          0,
+          0
+        ],
+        "type": "lens-conv",
+        "rot": 0,
+        "scale": 1,
+        "label": "",
+        "lensProfile": {
+          "height": 3.4,
+          "edge": 0.03,
+          "left": 0.25,
+          "right": 0.25
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.3,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-94",
+        "kind": "polyline",
+        "pts": [
+          [
+            -4,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-95",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$O$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-96",
+        "kind": "point",
+        "p": [
+          -2,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$F$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-97",
+        "kind": "point",
+        "p": [
+          2,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$F'$ ",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-98",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3,
+            0
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#15803d",
+          "thickness": 1.1,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-99",
+        "kind": "text",
+        "p": [
+          -3.15,
+          1.25
+        ],
+        "text": "$A B$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#15803d",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-100",
+        "kind": "polyline",
+        "pts": [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            -2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#b45309",
+          "thickness": 1.1,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-101",
+        "kind": "text",
+        "p": [
+          5.85,
+          -2.25
+        ],
+        "text": "$A' B'$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#b45309",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-102",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-103",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            -2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-104",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3,
+            1
+          ],
+          [
+            6,
+            -2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "title": "Thấu kính hội tụ: vật trong tiêu cự",
+    "meaning": "Gần đúng thấu kính mỏng: f=2, dₒ=1 nên dᵢ=−2, m=2. Chùm ló phân kỳ, đường kéo dài gặp tại ảnh ảo cùng chiều và lớn hơn vật.",
+    "recipe": "Giữ tia thật nét liền; từ điểm bẻ tại kính, vẽ riêng đường kéo dài nét đứt về đầu ảnh. Ảnh ảo dùng mũi tên nét đứt.",
+    "shapes": [
+      {
+        "id": "optics-105",
+        "kind": "stencil",
+        "p": [
+          0,
+          0
+        ],
+        "type": "lens-conv",
+        "rot": 0,
+        "scale": 1,
+        "label": "",
+        "lensProfile": {
+          "height": 3.1,
+          "edge": 0,
+          "left": 0,
+          "right": 0.35
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.3,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-106",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3,
+            0
+          ],
+          [
+            3.5,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-107",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$O$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-108",
+        "kind": "point",
+        "p": [
+          -2,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$F$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-109",
+        "kind": "point",
+        "p": [
+          2,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$F'$ ",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-110",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1,
+            0
+          ],
+          [
+            -1,
+            0.6
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#15803d",
+          "thickness": 1.1,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-111",
+        "kind": "text",
+        "p": [
+          -1.15,
+          0.85
+        ],
+        "text": "$A B$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#15803d",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-112",
+        "kind": "polyline",
+        "pts": [
+          [
+            -2,
+            0
+          ],
+          [
+            -2,
+            1.2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#b45309",
+          "thickness": 1.1,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-113",
+        "kind": "text",
+        "p": [
+          -2.15,
+          1.45
+        ],
+        "text": "$A' B'$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#b45309",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-114",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1,
+            0.6
+          ],
+          [
+            0,
+            0.6
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-115",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0.6
+          ],
+          [
+            3,
+            -0.3
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-116",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0.6
+          ],
+          [
+            -2,
+            1.2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-117",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1,
+            0.6
+          ],
+          [
+            3,
+            -1.8
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-118",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            1.2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "title": "Thấu kính phân kỳ: ảnh ảo thu nhỏ",
+    "meaning": "Gần đúng thấu kính mỏng: f=−2, dₒ=3 nên dᵢ=−1.2, m=0.4. Tia ló của tia tới song song có đường kéo dài qua tiêu điểm phía vật.",
+    "recipe": "Dùng thân kính một mặt phẳng, một mặt lõm; giữ độ dày giữa dương. Thêm tia qua O, tia song song và phần kéo dài riêng.",
+    "shapes": [
+      {
+        "id": "optics-119",
+        "kind": "stencil",
+        "p": [
+          0,
+          0
+        ],
+        "type": "lens-div",
+        "rot": 0,
+        "scale": 1,
+        "label": "",
+        "lensProfile": {
+          "height": 3.2,
+          "edge": 0.6,
+          "left": 0,
+          "right": -0.4
+        },
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#bae6fd",
+          "fillOpacity": 0.3,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-120",
+        "kind": "polyline",
+        "pts": [
+          [
+            -4,
+            0
+          ],
+          [
+            3.5,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#64748b",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-121",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$O$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-122",
+        "kind": "point",
+        "p": [
+          -2,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$F$",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-123",
+        "kind": "point",
+        "p": [
+          2,
+          0
+        ],
+        "marker": "dot",
+        "radius": 0.035,
+        "label": "$F'$ ",
+        "labelAnchor": "north",
+        "labelOffset": [
+          0,
+          -0.06
+        ],
+        "labelPadding": 3,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-124",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3,
+            0
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#15803d",
+          "thickness": 1.1,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-125",
+        "kind": "text",
+        "p": [
+          -3.15,
+          1.25
+        ],
+        "text": "$A B$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#15803d",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-126",
+        "kind": "polyline",
+        "pts": [
+          [
+            -1.2,
+            0
+          ],
+          [
+            -1.2,
+            0.4
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#b45309",
+          "thickness": 1.1,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-127",
+        "kind": "text",
+        "p": [
+          -1.3499999999999999,
+          0.65
+        ],
+        "text": "$A' B'$",
+        "anchor": "center",
+        "padding": 2,
+        "frame": "none",
+        "style": {
+          "stroke": "#b45309",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-128",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-129",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2.5
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      },
+      {
+        "id": "optics-130",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            1
+          ],
+          [
+            -2,
+            0
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.5,
+          "dash": "dashed",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1
+        }
+      },
+      {
+        "id": "optics-131",
+        "kind": "polyline",
+        "pts": [
+          [
+            -3,
+            1
+          ],
+          [
+            3,
+            -1
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": ">",
+          "fontSize": 9,
+          "markLength": 0.14,
+          "markWidth": 0.1,
+          "markPosition": 0.55
+        }
+      }
+    ]
+  }
+]

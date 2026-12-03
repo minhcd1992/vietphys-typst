@@ -1,0 +1,2777 @@
+[
+  {
+    "number": 1,
+    "title": "Điện tích dương: đường sức đi ra",
+    "meaning": "Đường sức điện tiếp tuyến với E và hướng ra khỏi điện tích dương. Đường bị cắt ở biên miền vẽ.",
+    "recipe": "Thêm Điểm tại (0,0), kiểu Rỗng, bán kính 0.2, ký hiệu $+$.",
+    "field": {
+      "id": "field-example-0",
+      "kind": "field",
+      "p": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "xmin": -2.5,
+      "xmax": 2.5,
+      "ymin": -2.2,
+      "ymax": 2.2,
+      "fx": "x/(x^2+y^2)^(3/2)",
+      "fy": "y/(x^2+y^2)^(3/2)",
+      "scalar": "x",
+      "showVectors": false,
+      "showContours": false,
+      "normalize": true,
+      "density": 7,
+      "vectorScale": 0.35,
+      "maxLength": 0.5,
+      "levels": [
+        -1,
+        0,
+        1
+      ],
+      "resolution": 48,
+      "contourColor": "#b45309",
+      "contourLabels": false,
+      "style": {
+        "stroke": "#0284c7",
+        "thickness": 0.7,
+        "dash": "solid",
+        "fill": null,
+        "fillOpacity": 1,
+        "markStart": null,
+        "markEnd": null,
+        "markMid": null,
+        "fontSize": 9,
+        "markLength": 0.11,
+        "markWidth": 0.08
+      },
+      "streamlines": {
+        "seeds": [
+          [
+            0.35,
+            0
+          ],
+          [
+            0.30310889132455354,
+            0.17499999999999996
+          ],
+          [
+            0.17500000000000002,
+            0.3031088913245535
+          ],
+          [
+            2.143131898507868e-17,
+            0.35
+          ],
+          [
+            -0.1749999999999999,
+            0.30310889132455354
+          ],
+          [
+            -0.30310889132455354,
+            0.17499999999999996
+          ],
+          [
+            -0.35,
+            4.286263797015736e-17
+          ],
+          [
+            -0.3031088913245535,
+            -0.17500000000000002
+          ],
+          [
+            -0.17500000000000016,
+            -0.30310889132455343
+          ],
+          [
+            -6.429395695523604e-17,
+            -0.35
+          ],
+          [
+            0.17500000000000002,
+            -0.3031088913245535
+          ],
+          [
+            0.30310889132455343,
+            -0.17500000000000016
+          ]
+        ],
+        "stops": [
+          [
+            0,
+            0
+          ]
+        ],
+        "step": 0.04,
+        "maxSteps": 1000,
+        "bothDirections": true,
+        "arrows": 2,
+        "stopRadius": 0.22
+      }
+    },
+    "shapes": [
+      {
+        "id": "field-example-0",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -2.5,
+        "xmax": 2.5,
+        "ymin": -2.2,
+        "ymax": 2.2,
+        "fx": "x/(x^2+y^2)^(3/2)",
+        "fy": "y/(x^2+y^2)^(3/2)",
+        "scalar": "x",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        },
+        "streamlines": {
+          "seeds": [
+            [
+              0.35,
+              0
+            ],
+            [
+              0.30310889132455354,
+              0.17499999999999996
+            ],
+            [
+              0.17500000000000002,
+              0.3031088913245535
+            ],
+            [
+              2.143131898507868e-17,
+              0.35
+            ],
+            [
+              -0.1749999999999999,
+              0.30310889132455354
+            ],
+            [
+              -0.30310889132455354,
+              0.17499999999999996
+            ],
+            [
+              -0.35,
+              4.286263797015736e-17
+            ],
+            [
+              -0.3031088913245535,
+              -0.17500000000000002
+            ],
+            [
+              -0.17500000000000016,
+              -0.30310889132455343
+            ],
+            [
+              -6.429395695523604e-17,
+              -0.35
+            ],
+            [
+              0.17500000000000002,
+              -0.3031088913245535
+            ],
+            [
+              0.30310889132455343,
+              -0.17500000000000016
+            ]
+          ],
+          "stops": [
+            [
+              0,
+              0
+            ]
+          ],
+          "step": 0.04,
+          "maxSteps": 1000,
+          "bothDirections": true,
+          "arrows": 2,
+          "stopRadius": 0.22
+        }
+      },
+      {
+        "id": "field-example-1",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "hollow",
+        "radius": 0.2,
+        "label": "",
+        "labelAnchor": "south",
+        "symbol": "$+$",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Điện tích âm: đường sức đi vào",
+    "meaning": "Đổi dấu hai thành phần trường đảo chiều tất cả mũi tên. Hình dạng các đường vẫn là những tia xuyên tâm.",
+    "recipe": "Thêm Điểm tại (0,0), kiểu Rỗng, bán kính 0.2, ký hiệu $-$.",
+    "field": {
+      "id": "field-example-2",
+      "kind": "field",
+      "p": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "xmin": -2.5,
+      "xmax": 2.5,
+      "ymin": -2.2,
+      "ymax": 2.2,
+      "fx": "-x/(x^2+y^2)^(3/2)",
+      "fy": "-y/(x^2+y^2)^(3/2)",
+      "scalar": "x",
+      "showVectors": false,
+      "showContours": false,
+      "normalize": true,
+      "density": 7,
+      "vectorScale": 0.35,
+      "maxLength": 0.5,
+      "levels": [
+        -1,
+        0,
+        1
+      ],
+      "resolution": 48,
+      "contourColor": "#b45309",
+      "contourLabels": false,
+      "style": {
+        "stroke": "#0284c7",
+        "thickness": 0.7,
+        "dash": "solid",
+        "fill": null,
+        "fillOpacity": 1,
+        "markStart": null,
+        "markEnd": null,
+        "markMid": null,
+        "fontSize": 9,
+        "markLength": 0.11,
+        "markWidth": 0.08
+      },
+      "streamlines": {
+        "seeds": [
+          [
+            0.35,
+            0
+          ],
+          [
+            0.30310889132455354,
+            0.17499999999999996
+          ],
+          [
+            0.17500000000000002,
+            0.3031088913245535
+          ],
+          [
+            2.143131898507868e-17,
+            0.35
+          ],
+          [
+            -0.1749999999999999,
+            0.30310889132455354
+          ],
+          [
+            -0.30310889132455354,
+            0.17499999999999996
+          ],
+          [
+            -0.35,
+            4.286263797015736e-17
+          ],
+          [
+            -0.3031088913245535,
+            -0.17500000000000002
+          ],
+          [
+            -0.17500000000000016,
+            -0.30310889132455343
+          ],
+          [
+            -6.429395695523604e-17,
+            -0.35
+          ],
+          [
+            0.17500000000000002,
+            -0.3031088913245535
+          ],
+          [
+            0.30310889132455343,
+            -0.17500000000000016
+          ]
+        ],
+        "stops": [
+          [
+            0,
+            0
+          ]
+        ],
+        "step": 0.04,
+        "maxSteps": 1000,
+        "bothDirections": true,
+        "arrows": 2,
+        "stopRadius": 0.22
+      }
+    },
+    "shapes": [
+      {
+        "id": "field-example-2",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -2.5,
+        "xmax": 2.5,
+        "ymin": -2.2,
+        "ymax": 2.2,
+        "fx": "-x/(x^2+y^2)^(3/2)",
+        "fy": "-y/(x^2+y^2)^(3/2)",
+        "scalar": "x",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        },
+        "streamlines": {
+          "seeds": [
+            [
+              0.35,
+              0
+            ],
+            [
+              0.30310889132455354,
+              0.17499999999999996
+            ],
+            [
+              0.17500000000000002,
+              0.3031088913245535
+            ],
+            [
+              2.143131898507868e-17,
+              0.35
+            ],
+            [
+              -0.1749999999999999,
+              0.30310889132455354
+            ],
+            [
+              -0.30310889132455354,
+              0.17499999999999996
+            ],
+            [
+              -0.35,
+              4.286263797015736e-17
+            ],
+            [
+              -0.3031088913245535,
+              -0.17500000000000002
+            ],
+            [
+              -0.17500000000000016,
+              -0.30310889132455343
+            ],
+            [
+              -6.429395695523604e-17,
+              -0.35
+            ],
+            [
+              0.17500000000000002,
+              -0.3031088913245535
+            ],
+            [
+              0.30310889132455343,
+              -0.17500000000000016
+            ]
+          ],
+          "stops": [
+            [
+              0,
+              0
+            ]
+          ],
+          "step": 0.04,
+          "maxSteps": 1000,
+          "bothDirections": true,
+          "arrows": 2,
+          "stopRadius": 0.22
+        }
+      },
+      {
+        "id": "field-example-3",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "hollow",
+        "radius": 0.2,
+        "label": "",
+        "labelAnchor": "south",
+        "symbol": "$-$",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Lưỡng cực điện: từ dương sang âm",
+    "meaning": "Hai điện tích bằng nhau, trái dấu. Các đường được lấy mẫu qua trung trực, nối từ nguồn dương đến nguồn âm; hình chỉ biểu diễn một phần các đường sức.",
+    "recipe": "Hai Điểm rỗng bán kính 0.2: (+) ở (-1,0), (-) ở (1,0).",
+    "field": {
+      "id": "field-example-4",
+      "kind": "field",
+      "p": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "xmin": -3,
+      "xmax": 3,
+      "ymin": -2,
+      "ymax": 2,
+      "fx": "(x+1)/((x+1)^2+y^2)^(3/2)-(x-1)/((x-1)^2+y^2)^(3/2)",
+      "fy": "y/((x+1)^2+y^2)^(3/2)-y/((x-1)^2+y^2)^(3/2)",
+      "scalar": "x",
+      "showVectors": false,
+      "showContours": false,
+      "normalize": true,
+      "density": 7,
+      "vectorScale": 0.35,
+      "maxLength": 0.5,
+      "levels": [
+        -1,
+        0,
+        1
+      ],
+      "resolution": 48,
+      "contourColor": "#b45309",
+      "contourLabels": false,
+      "style": {
+        "stroke": "#0284c7",
+        "thickness": 0.7,
+        "dash": "solid",
+        "fill": null,
+        "fillOpacity": 1,
+        "markStart": null,
+        "markEnd": null,
+        "markMid": null,
+        "fontSize": 9,
+        "markLength": 0.11,
+        "markWidth": 0.08
+      },
+      "streamlines": {
+        "seeds": [
+          [
+            0,
+            -1.7
+          ],
+          [
+            0,
+            -1.1
+          ],
+          [
+            0,
+            -0.7
+          ],
+          [
+            0,
+            -0.4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0.4
+          ],
+          [
+            0,
+            0.7
+          ],
+          [
+            0,
+            1.1
+          ],
+          [
+            0,
+            1.7
+          ]
+        ],
+        "stops": [
+          [
+            -1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "step": 0.04,
+        "maxSteps": 1000,
+        "bothDirections": true,
+        "arrows": 2,
+        "stopRadius": 0.22
+      }
+    },
+    "shapes": [
+      {
+        "id": "field-example-4",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -3,
+        "xmax": 3,
+        "ymin": -2,
+        "ymax": 2,
+        "fx": "(x+1)/((x+1)^2+y^2)^(3/2)-(x-1)/((x-1)^2+y^2)^(3/2)",
+        "fy": "y/((x+1)^2+y^2)^(3/2)-y/((x-1)^2+y^2)^(3/2)",
+        "scalar": "x",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        },
+        "streamlines": {
+          "seeds": [
+            [
+              0,
+              -1.7
+            ],
+            [
+              0,
+              -1.1
+            ],
+            [
+              0,
+              -0.7
+            ],
+            [
+              0,
+              -0.4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0.4
+            ],
+            [
+              0,
+              0.7
+            ],
+            [
+              0,
+              1.1
+            ],
+            [
+              0,
+              1.7
+            ]
+          ],
+          "stops": [
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "step": 0.04,
+          "maxSteps": 1000,
+          "bothDirections": true,
+          "arrows": 2,
+          "stopRadius": 0.22
+        }
+      },
+      {
+        "id": "field-example-5",
+        "kind": "point",
+        "p": [
+          -1,
+          0
+        ],
+        "marker": "hollow",
+        "radius": 0.2,
+        "label": "",
+        "labelAnchor": "south",
+        "symbol": "$+$",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-6",
+        "kind": "point",
+        "p": [
+          1,
+          0
+        ],
+        "marker": "hollow",
+        "radius": 0.2,
+        "label": "",
+        "labelAnchor": "south",
+        "symbol": "$-$",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Hai điện tích dương: đường sức tách nhau",
+    "meaning": "Trường được cộng theo vectơ. Đường sức không nối hai điện tích cùng dấu; điểm giữa là điểm triệt tiêu của trường.",
+    "recipe": "Hai Điểm (+) ở (-1,0) và (1,0); có thể thêm điểm nhỏ tại gốc và ghi E=0.",
+    "field": {
+      "id": "field-example-7",
+      "kind": "field",
+      "p": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "xmin": -3,
+      "xmax": 3,
+      "ymin": -2,
+      "ymax": 2,
+      "fx": "(x+1)/((x+1)^2+y^2)^(3/2)+(x-1)/((x-1)^2+y^2)^(3/2)",
+      "fy": "y/((x+1)^2+y^2)^(3/2)+y/((x-1)^2+y^2)^(3/2)",
+      "scalar": "x",
+      "showVectors": false,
+      "showContours": false,
+      "normalize": true,
+      "density": 7,
+      "vectorScale": 0.35,
+      "maxLength": 0.5,
+      "levels": [
+        -1,
+        0,
+        1
+      ],
+      "resolution": 48,
+      "contourColor": "#b45309",
+      "contourLabels": false,
+      "style": {
+        "stroke": "#0284c7",
+        "thickness": 0.7,
+        "dash": "solid",
+        "fill": null,
+        "fillOpacity": 1,
+        "markStart": null,
+        "markEnd": null,
+        "markMid": null,
+        "fontSize": 9,
+        "markLength": 0.11,
+        "markWidth": 0.08
+      },
+      "streamlines": {
+        "seeds": [
+          [
+            -0.7102222521132795,
+            0.07764571353075622
+          ],
+          [
+            -0.7878679656440357,
+            0.21213203435596423
+          ],
+          [
+            -0.9223542864692438,
+            0.2897777478867205
+          ],
+          [
+            -1.0776457135307562,
+            0.2897777478867205
+          ],
+          [
+            -1.2121320343559643,
+            0.21213203435596426
+          ],
+          [
+            -1.2897777478867205,
+            0.0776457135307563
+          ],
+          [
+            -1.2897777478867205,
+            -0.0776457135307561
+          ],
+          [
+            -1.2121320343559643,
+            -0.21213203435596423
+          ],
+          [
+            -1.0776457135307562,
+            -0.2897777478867205
+          ],
+          [
+            -0.9223542864692437,
+            -0.28977774788672045
+          ],
+          [
+            -0.7878679656440358,
+            -0.2121320343559643
+          ],
+          [
+            -0.7102222521132795,
+            -0.07764571353075621
+          ],
+          [
+            1.2897777478867205,
+            0.07764571353075622
+          ],
+          [
+            1.2121320343559643,
+            0.21213203435596423
+          ],
+          [
+            1.0776457135307562,
+            0.2897777478867205
+          ],
+          [
+            0.9223542864692438,
+            0.2897777478867205
+          ],
+          [
+            0.7878679656440357,
+            0.21213203435596426
+          ],
+          [
+            0.7102222521132795,
+            0.0776457135307563
+          ],
+          [
+            0.7102222521132795,
+            -0.0776457135307561
+          ],
+          [
+            0.7878679656440357,
+            -0.21213203435596423
+          ],
+          [
+            0.9223542864692438,
+            -0.2897777478867205
+          ],
+          [
+            1.0776457135307562,
+            -0.28977774788672045
+          ],
+          [
+            1.2121320343559643,
+            -0.2121320343559643
+          ],
+          [
+            1.2897777478867205,
+            -0.07764571353075621
+          ]
+        ],
+        "stops": [
+          [
+            -1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "step": 0.04,
+        "maxSteps": 1000,
+        "bothDirections": false,
+        "arrows": 2,
+        "stopRadius": 0.22
+      }
+    },
+    "shapes": [
+      {
+        "id": "field-example-7",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -3,
+        "xmax": 3,
+        "ymin": -2,
+        "ymax": 2,
+        "fx": "(x+1)/((x+1)^2+y^2)^(3/2)+(x-1)/((x-1)^2+y^2)^(3/2)",
+        "fy": "y/((x+1)^2+y^2)^(3/2)+y/((x-1)^2+y^2)^(3/2)",
+        "scalar": "x",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        },
+        "streamlines": {
+          "seeds": [
+            [
+              -0.7102222521132795,
+              0.07764571353075622
+            ],
+            [
+              -0.7878679656440357,
+              0.21213203435596423
+            ],
+            [
+              -0.9223542864692438,
+              0.2897777478867205
+            ],
+            [
+              -1.0776457135307562,
+              0.2897777478867205
+            ],
+            [
+              -1.2121320343559643,
+              0.21213203435596426
+            ],
+            [
+              -1.2897777478867205,
+              0.0776457135307563
+            ],
+            [
+              -1.2897777478867205,
+              -0.0776457135307561
+            ],
+            [
+              -1.2121320343559643,
+              -0.21213203435596423
+            ],
+            [
+              -1.0776457135307562,
+              -0.2897777478867205
+            ],
+            [
+              -0.9223542864692437,
+              -0.28977774788672045
+            ],
+            [
+              -0.7878679656440358,
+              -0.2121320343559643
+            ],
+            [
+              -0.7102222521132795,
+              -0.07764571353075621
+            ],
+            [
+              1.2897777478867205,
+              0.07764571353075622
+            ],
+            [
+              1.2121320343559643,
+              0.21213203435596423
+            ],
+            [
+              1.0776457135307562,
+              0.2897777478867205
+            ],
+            [
+              0.9223542864692438,
+              0.2897777478867205
+            ],
+            [
+              0.7878679656440357,
+              0.21213203435596426
+            ],
+            [
+              0.7102222521132795,
+              0.0776457135307563
+            ],
+            [
+              0.7102222521132795,
+              -0.0776457135307561
+            ],
+            [
+              0.7878679656440357,
+              -0.21213203435596423
+            ],
+            [
+              0.9223542864692438,
+              -0.2897777478867205
+            ],
+            [
+              1.0776457135307562,
+              -0.28977774788672045
+            ],
+            [
+              1.2121320343559643,
+              -0.2121320343559643
+            ],
+            [
+              1.2897777478867205,
+              -0.07764571353075621
+            ]
+          ],
+          "stops": [
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "step": 0.04,
+          "maxSteps": 1000,
+          "bothDirections": false,
+          "arrows": 2,
+          "stopRadius": 0.22
+        }
+      },
+      {
+        "id": "field-example-8",
+        "kind": "point",
+        "p": [
+          -1,
+          0
+        ],
+        "marker": "hollow",
+        "radius": 0.2,
+        "label": "",
+        "labelAnchor": "south",
+        "symbol": "$+$",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-9",
+        "kind": "point",
+        "p": [
+          1,
+          0
+        ],
+        "marker": "hollow",
+        "radius": 0.2,
+        "label": "",
+        "labelAnchor": "south",
+        "symbol": "$+$",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-10",
+        "kind": "text",
+        "p": [
+          0,
+          -0.25
+        ],
+        "text": "$E=0$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Giữa hai bản: trường đều",
+    "meaning": "Trong mô hình bỏ qua hiệu ứng mép, các đường sức thẳng, song song, từ bản dương sang bản âm.",
+    "recipe": "Vẽ hai đoạn dọc từ (0,-0.2) đến (0,3.2) và từ (5,-0.2) đến (5,3.2); thêm nhãn + và − ngoài hai bản.",
+    "field": {
+      "id": "field-example-11",
+      "kind": "field",
+      "p": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "xmin": 0,
+      "xmax": 5,
+      "ymin": 0,
+      "ymax": 3,
+      "fx": "1",
+      "fy": "0",
+      "scalar": "x",
+      "showVectors": false,
+      "showContours": false,
+      "normalize": true,
+      "density": 7,
+      "vectorScale": 0.35,
+      "maxLength": 0.5,
+      "levels": [
+        -1,
+        0,
+        1
+      ],
+      "resolution": 48,
+      "contourColor": "#b45309",
+      "contourLabels": false,
+      "style": {
+        "stroke": "#0284c7",
+        "thickness": 0.7,
+        "dash": "solid",
+        "fill": null,
+        "fillOpacity": 1,
+        "markStart": null,
+        "markEnd": null,
+        "markMid": null,
+        "fontSize": 9,
+        "markLength": 0.11,
+        "markWidth": 0.08
+      },
+      "streamlines": {
+        "seeds": [
+          [
+            0,
+            0.25
+          ],
+          [
+            0,
+            0.75
+          ],
+          [
+            0,
+            1.25
+          ],
+          [
+            0,
+            1.75
+          ],
+          [
+            0,
+            2.25
+          ],
+          [
+            0,
+            2.75
+          ]
+        ],
+        "stops": [],
+        "step": 0.04,
+        "maxSteps": 1000,
+        "bothDirections": false,
+        "arrows": 2,
+        "stopRadius": 0.22
+      }
+    },
+    "shapes": [
+      {
+        "id": "field-example-11",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": 0,
+        "xmax": 5,
+        "ymin": 0,
+        "ymax": 3,
+        "fx": "1",
+        "fy": "0",
+        "scalar": "x",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        },
+        "streamlines": {
+          "seeds": [
+            [
+              0,
+              0.25
+            ],
+            [
+              0,
+              0.75
+            ],
+            [
+              0,
+              1.25
+            ],
+            [
+              0,
+              1.75
+            ],
+            [
+              0,
+              2.25
+            ],
+            [
+              0,
+              2.75
+            ]
+          ],
+          "stops": [],
+          "step": 0.04,
+          "maxSteps": 1000,
+          "bothDirections": false,
+          "arrows": 2,
+          "stopRadius": 0.22
+        }
+      },
+      {
+        "id": "field-example-12",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -0.2
+          ],
+          [
+            0,
+            3.2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 1.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-13",
+        "kind": "text",
+        "p": [
+          -0.3,
+          0.3
+        ],
+        "text": "$+$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-14",
+        "kind": "text",
+        "p": [
+          -0.3,
+          0.8999999999999999
+        ],
+        "text": "$+$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-15",
+        "kind": "text",
+        "p": [
+          -0.3,
+          1.5
+        ],
+        "text": "$+$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-16",
+        "kind": "text",
+        "p": [
+          -0.3,
+          2.0999999999999996
+        ],
+        "text": "$+$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-17",
+        "kind": "text",
+        "p": [
+          -0.3,
+          2.6999999999999997
+        ],
+        "text": "$+$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-18",
+        "kind": "polyline",
+        "pts": [
+          [
+            5,
+            -0.2
+          ],
+          [
+            5,
+            3.2
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 1.8,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-19",
+        "kind": "text",
+        "p": [
+          5.3,
+          0.3
+        ],
+        "text": "$-$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-20",
+        "kind": "text",
+        "p": [
+          5.3,
+          0.8999999999999999
+        ],
+        "text": "$-$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-21",
+        "kind": "text",
+        "p": [
+          5.3,
+          1.5
+        ],
+        "text": "$-$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-22",
+        "kind": "text",
+        "p": [
+          5.3,
+          2.0999999999999996
+        ],
+        "text": "$-$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-23",
+        "kind": "text",
+        "p": [
+          5.3,
+          2.6999999999999997
+        ],
+        "text": "$-$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Đường sức khác đường đẳng thế",
+    "meaning": "Xanh: đường sức điện. Cam: đường V không đổi. Với V=1/r, E hướng theo −gradient(V), nên hai họ đường vuông góc tại các điểm trường khác 0.",
+    "recipe": "Điểm (+) tại (0,0). Bật Hiện đường mức, nhập f=1/sqrt(x^2+y^2), các mức 0.5,0.8,1.3; chọn màu cam.",
+    "field": {
+      "id": "field-example-24",
+      "kind": "field",
+      "p": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "xmin": -2.5,
+      "xmax": 2.5,
+      "ymin": -2.2,
+      "ymax": 2.2,
+      "fx": "x/(x^2+y^2)^(3/2)",
+      "fy": "y/(x^2+y^2)^(3/2)",
+      "scalar": "1/sqrt((x^2+y^2))",
+      "showVectors": false,
+      "showContours": true,
+      "normalize": true,
+      "density": 7,
+      "vectorScale": 0.35,
+      "maxLength": 0.5,
+      "levels": [
+        0.5,
+        0.8,
+        1.3
+      ],
+      "resolution": 64,
+      "contourColor": "#b45309",
+      "contourLabels": true,
+      "style": {
+        "stroke": "#0284c7",
+        "thickness": 0.7,
+        "dash": "solid",
+        "fill": null,
+        "fillOpacity": 1,
+        "markStart": null,
+        "markEnd": null,
+        "markMid": null,
+        "fontSize": 9,
+        "markLength": 0.11,
+        "markWidth": 0.08
+      },
+      "streamlines": {
+        "seeds": [
+          [
+            0.3380740392011739,
+            0.09058666578588226
+          ],
+          [
+            0.24748737341529164,
+            0.2474873734152916
+          ],
+          [
+            0.09058666578588226,
+            0.3380740392011739
+          ],
+          [
+            -0.09058666578588229,
+            0.3380740392011739
+          ],
+          [
+            -0.2474873734152916,
+            0.24748737341529164
+          ],
+          [
+            -0.33807403920117385,
+            0.09058666578588236
+          ],
+          [
+            -0.3380740392011739,
+            -0.09058666578588212
+          ],
+          [
+            -0.24748737341529167,
+            -0.2474873734152916
+          ],
+          [
+            -0.09058666578588222,
+            -0.3380740392011739
+          ],
+          [
+            0.09058666578588238,
+            -0.33807403920117385
+          ],
+          [
+            0.24748737341529156,
+            -0.24748737341529167
+          ],
+          [
+            0.3380740392011739,
+            -0.09058666578588223
+          ]
+        ],
+        "stops": [
+          [
+            0,
+            0
+          ]
+        ],
+        "step": 0.04,
+        "maxSteps": 1000,
+        "bothDirections": true,
+        "arrows": 2,
+        "stopRadius": 0.22
+      }
+    },
+    "shapes": [
+      {
+        "id": "field-example-24",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -2.5,
+        "xmax": 2.5,
+        "ymin": -2.2,
+        "ymax": 2.2,
+        "fx": "x/(x^2+y^2)^(3/2)",
+        "fy": "y/(x^2+y^2)^(3/2)",
+        "scalar": "1/sqrt((x^2+y^2))",
+        "showVectors": false,
+        "showContours": true,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          0.5,
+          0.8,
+          1.3
+        ],
+        "resolution": 64,
+        "contourColor": "#b45309",
+        "contourLabels": true,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        },
+        "streamlines": {
+          "seeds": [
+            [
+              0.3380740392011739,
+              0.09058666578588226
+            ],
+            [
+              0.24748737341529164,
+              0.2474873734152916
+            ],
+            [
+              0.09058666578588226,
+              0.3380740392011739
+            ],
+            [
+              -0.09058666578588229,
+              0.3380740392011739
+            ],
+            [
+              -0.2474873734152916,
+              0.24748737341529164
+            ],
+            [
+              -0.33807403920117385,
+              0.09058666578588236
+            ],
+            [
+              -0.3380740392011739,
+              -0.09058666578588212
+            ],
+            [
+              -0.24748737341529167,
+              -0.2474873734152916
+            ],
+            [
+              -0.09058666578588222,
+              -0.3380740392011739
+            ],
+            [
+              0.09058666578588238,
+              -0.33807403920117385
+            ],
+            [
+              0.24748737341529156,
+              -0.24748737341529167
+            ],
+            [
+              0.3380740392011739,
+              -0.09058666578588223
+            ]
+          ],
+          "stops": [
+            [
+              0,
+              0
+            ]
+          ],
+          "step": 0.04,
+          "maxSteps": 1000,
+          "bothDirections": true,
+          "arrows": 2,
+          "stopRadius": 0.22
+        }
+      },
+      {
+        "id": "field-example-25",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "hollow",
+        "radius": 0.2,
+        "label": "",
+        "labelAnchor": "south",
+        "symbol": "$+$",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Dòng điện ra khỏi trang: B quay ngược kim đồng hồ",
+    "meaning": "Tiết diện của dây thẳng dài. Dấu chấm trong vòng biểu thị I đi ra trang; đường sức B là các vòng tròn theo quy tắc bàn tay phải.",
+    "recipe": "Điểm tại (0,0), kiểu Chấm trong vòng, bán kính 0.13, nhãn I.",
+    "field": {
+      "id": "field-example-26",
+      "kind": "field",
+      "p": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "xmin": -2.5,
+      "xmax": 2.5,
+      "ymin": -2.2,
+      "ymax": 2.2,
+      "fx": "-y/(x^2+y^2)",
+      "fy": "x/(x^2+y^2)",
+      "scalar": "x",
+      "showVectors": false,
+      "showContours": false,
+      "normalize": true,
+      "density": 7,
+      "vectorScale": 0.35,
+      "maxLength": 0.5,
+      "levels": [
+        -1,
+        0,
+        1
+      ],
+      "resolution": 48,
+      "contourColor": "#b45309",
+      "contourLabels": false,
+      "style": {
+        "stroke": "#0284c7",
+        "thickness": 0.7,
+        "dash": "solid",
+        "fill": null,
+        "fillOpacity": 1,
+        "markStart": null,
+        "markEnd": null,
+        "markMid": null,
+        "fontSize": 9,
+        "markLength": 0.11,
+        "markWidth": 0.08
+      },
+      "streamlines": {
+        "seeds": [
+          [
+            0.6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1.4,
+            0
+          ],
+          [
+            1.8,
+            0
+          ]
+        ],
+        "stops": [
+          [
+            0,
+            0
+          ]
+        ],
+        "step": 0.04,
+        "maxSteps": 1000,
+        "bothDirections": true,
+        "arrows": 3,
+        "stopRadius": 0.15
+      }
+    },
+    "shapes": [
+      {
+        "id": "field-example-26",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -2.5,
+        "xmax": 2.5,
+        "ymin": -2.2,
+        "ymax": 2.2,
+        "fx": "-y/(x^2+y^2)",
+        "fy": "x/(x^2+y^2)",
+        "scalar": "x",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        },
+        "streamlines": {
+          "seeds": [
+            [
+              0.6,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1.4,
+              0
+            ],
+            [
+              1.8,
+              0
+            ]
+          ],
+          "stops": [
+            [
+              0,
+              0
+            ]
+          ],
+          "step": 0.04,
+          "maxSteps": 1000,
+          "bothDirections": true,
+          "arrows": 3,
+          "stopRadius": 0.15
+        }
+      },
+      {
+        "id": "field-example-27",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "odot",
+        "radius": 0.13,
+        "label": "$I$",
+        "labelAnchor": "south",
+        "labelOffset": [
+          0,
+          0.13
+        ],
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Dòng điện vào trang: B quay theo kim đồng hồ",
+    "meaning": "Đảo chiều dòng điện làm đảo chiều B. Không cần vẽ lại hình dạng các vòng tròn; chỉ đổi dấu công thức.",
+    "recipe": "Điểm tại (0,0), kiểu Chéo trong vòng, bán kính 0.13, nhãn I.",
+    "field": {
+      "id": "field-example-28",
+      "kind": "field",
+      "p": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "xmin": -2.5,
+      "xmax": 2.5,
+      "ymin": -2.2,
+      "ymax": 2.2,
+      "fx": "y/(x^2+y^2)",
+      "fy": "-x/(x^2+y^2)",
+      "scalar": "x",
+      "showVectors": false,
+      "showContours": false,
+      "normalize": true,
+      "density": 7,
+      "vectorScale": 0.35,
+      "maxLength": 0.5,
+      "levels": [
+        -1,
+        0,
+        1
+      ],
+      "resolution": 48,
+      "contourColor": "#b45309",
+      "contourLabels": false,
+      "style": {
+        "stroke": "#0284c7",
+        "thickness": 0.7,
+        "dash": "solid",
+        "fill": null,
+        "fillOpacity": 1,
+        "markStart": null,
+        "markEnd": null,
+        "markMid": null,
+        "fontSize": 9,
+        "markLength": 0.11,
+        "markWidth": 0.08
+      },
+      "streamlines": {
+        "seeds": [
+          [
+            0.6,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1.4,
+            0
+          ],
+          [
+            1.8,
+            0
+          ]
+        ],
+        "stops": [
+          [
+            0,
+            0
+          ]
+        ],
+        "step": 0.04,
+        "maxSteps": 1000,
+        "bothDirections": true,
+        "arrows": 3,
+        "stopRadius": 0.15
+      }
+    },
+    "shapes": [
+      {
+        "id": "field-example-28",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -2.5,
+        "xmax": 2.5,
+        "ymin": -2.2,
+        "ymax": 2.2,
+        "fx": "y/(x^2+y^2)",
+        "fy": "-x/(x^2+y^2)",
+        "scalar": "x",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        },
+        "streamlines": {
+          "seeds": [
+            [
+              0.6,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1.4,
+              0
+            ],
+            [
+              1.8,
+              0
+            ]
+          ],
+          "stops": [
+            [
+              0,
+              0
+            ]
+          ],
+          "step": 0.04,
+          "maxSteps": 1000,
+          "bothDirections": true,
+          "arrows": 3,
+          "stopRadius": 0.15
+        }
+      },
+      {
+        "id": "field-example-29",
+        "kind": "point",
+        "p": [
+          0,
+          0
+        ],
+        "marker": "otimes",
+        "radius": 0.13,
+        "label": "$I$",
+        "labelAnchor": "south",
+        "labelOffset": [
+          0,
+          0.13
+        ],
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "Hai dây cùng chiều: chồng chất từ trường",
+    "meaning": "Hai dòng bằng nhau cùng đi ra trang. Gần mỗi dây có các vòng riêng; xa hơn có các đường bao quanh cả hai. B triệt tiêu tại điểm chính giữa.",
+    "recipe": "Hai Điểm kiểu Chấm trong vòng tại (-1,0) và (1,0), bán kính 0.13.",
+    "field": {
+      "id": "field-example-30",
+      "kind": "field",
+      "p": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "xmin": -3.2,
+      "xmax": 3.2,
+      "ymin": -2.4,
+      "ymax": 2.4,
+      "fx": "-y/((x+1)^2+y^2)-y/((x-1)^2+y^2)",
+      "fy": "(x+1)/((x+1)^2+y^2)+(x-1)/((x-1)^2+y^2)",
+      "scalar": "x",
+      "showVectors": false,
+      "showContours": false,
+      "normalize": true,
+      "density": 7,
+      "vectorScale": 0.35,
+      "maxLength": 0.5,
+      "levels": [
+        -1,
+        0,
+        1
+      ],
+      "resolution": 48,
+      "contourColor": "#b45309",
+      "contourLabels": false,
+      "style": {
+        "stroke": "#0284c7",
+        "thickness": 0.7,
+        "dash": "solid",
+        "fill": null,
+        "fillOpacity": 1,
+        "markStart": null,
+        "markEnd": null,
+        "markMid": null,
+        "fontSize": 9,
+        "markLength": 0.11,
+        "markWidth": 0.08
+      },
+      "streamlines": {
+        "seeds": [
+          [
+            -0.65,
+            0
+          ],
+          [
+            -0.3,
+            0
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            0.3,
+            0
+          ],
+          [
+            0,
+            1.2
+          ],
+          [
+            0,
+            1.7
+          ]
+        ],
+        "stops": [
+          [
+            -1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "step": 0.04,
+        "maxSteps": 1500,
+        "bothDirections": true,
+        "arrows": 3,
+        "stopRadius": 0.15
+      }
+    },
+    "shapes": [
+      {
+        "id": "field-example-30",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -3.2,
+        "xmax": 3.2,
+        "ymin": -2.4,
+        "ymax": 2.4,
+        "fx": "-y/((x+1)^2+y^2)-y/((x-1)^2+y^2)",
+        "fy": "(x+1)/((x+1)^2+y^2)+(x-1)/((x-1)^2+y^2)",
+        "scalar": "x",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        },
+        "streamlines": {
+          "seeds": [
+            [
+              -0.65,
+              0
+            ],
+            [
+              -0.3,
+              0
+            ],
+            [
+              0.65,
+              0
+            ],
+            [
+              0.3,
+              0
+            ],
+            [
+              0,
+              1.2
+            ],
+            [
+              0,
+              1.7
+            ]
+          ],
+          "stops": [
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "step": 0.04,
+          "maxSteps": 1500,
+          "bothDirections": true,
+          "arrows": 3,
+          "stopRadius": 0.15
+        }
+      },
+      {
+        "id": "field-example-31",
+        "kind": "point",
+        "p": [
+          -1,
+          0
+        ],
+        "marker": "odot",
+        "radius": 0.13,
+        "label": "$I$",
+        "labelAnchor": "south",
+        "labelOffset": [
+          0,
+          0.13
+        ],
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-32",
+        "kind": "point",
+        "p": [
+          1,
+          0
+        ],
+        "marker": "odot",
+        "radius": 0.13,
+        "label": "$I$",
+        "labelAnchor": "south",
+        "labelOffset": [
+          0,
+          0.13
+        ],
+        "labelPadding": 5,
+        "style": {
+          "stroke": "#334155",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#ffffff",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Lưỡng cực từ lý tưởng: hình dạng ngoài vùng nguồn",
+    "meaning": "Mô hình lưỡng cực điểm, mô-men hướng lên. Chỉ vẽ ngoài đĩa xám: các nhánh thấy được không phải đường có đầu/cuối từ tích; phần nối trong vùng nguồn được lược bỏ.",
+    "recipe": "Tròn tâm (0,0), bán kính 0.3, tô xám nhạt. Thêm nhãn m và mũi tên hướng lên; không coi hình này là nghiệm sát bề mặt một nam châm hữu hạn.",
+    "field": {
+      "id": "field-example-33",
+      "kind": "field",
+      "p": [
+        0,
+        0
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "xmin": -3.4,
+      "xmax": 3.4,
+      "ymin": -2,
+      "ymax": 2,
+      "fx": "3*x*y/(x^2+y^2)^(5/2)",
+      "fy": "(2*y^2-x^2)/(x^2+y^2)^(5/2)",
+      "scalar": "x",
+      "showVectors": false,
+      "showContours": false,
+      "normalize": true,
+      "density": 7,
+      "vectorScale": 0.35,
+      "maxLength": 0.5,
+      "levels": [
+        -1,
+        0,
+        1
+      ],
+      "resolution": 48,
+      "contourColor": "#b45309",
+      "contourLabels": false,
+      "style": {
+        "stroke": "#0284c7",
+        "thickness": 0.7,
+        "dash": "solid",
+        "fill": null,
+        "fillOpacity": 1,
+        "markStart": null,
+        "markEnd": null,
+        "markMid": null,
+        "fontSize": 9,
+        "markLength": 0.11,
+        "markWidth": 0.08
+      },
+      "streamlines": {
+        "seeds": [
+          [
+            0.65,
+            0
+          ],
+          [
+            -0.65,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            1.5,
+            0
+          ],
+          [
+            -1.5,
+            0
+          ],
+          [
+            2.2,
+            0
+          ],
+          [
+            -2.2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            -3,
+            0
+          ]
+        ],
+        "stops": [
+          [
+            0,
+            0
+          ]
+        ],
+        "step": 0.04,
+        "maxSteps": 1200,
+        "bothDirections": true,
+        "arrows": 2,
+        "stopRadius": 0.3
+      }
+    },
+    "shapes": [
+      {
+        "id": "field-example-33",
+        "kind": "field",
+        "p": [
+          0,
+          0
+        ],
+        "rotation": 0,
+        "scale": 1,
+        "xmin": -3.4,
+        "xmax": 3.4,
+        "ymin": -2,
+        "ymax": 2,
+        "fx": "3*x*y/(x^2+y^2)^(5/2)",
+        "fy": "(2*y^2-x^2)/(x^2+y^2)^(5/2)",
+        "scalar": "x",
+        "showVectors": false,
+        "showContours": false,
+        "normalize": true,
+        "density": 7,
+        "vectorScale": 0.35,
+        "maxLength": 0.5,
+        "levels": [
+          -1,
+          0,
+          1
+        ],
+        "resolution": 48,
+        "contourColor": "#b45309",
+        "contourLabels": false,
+        "style": {
+          "stroke": "#0284c7",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        },
+        "streamlines": {
+          "seeds": [
+            [
+              0.65,
+              0
+            ],
+            [
+              -0.65,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              1.5,
+              0
+            ],
+            [
+              -1.5,
+              0
+            ],
+            [
+              2.2,
+              0
+            ],
+            [
+              -2.2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              -3,
+              0
+            ]
+          ],
+          "stops": [
+            [
+              0,
+              0
+            ]
+          ],
+          "step": 0.04,
+          "maxSteps": 1200,
+          "bothDirections": true,
+          "arrows": 2,
+          "stopRadius": 0.3
+        }
+      },
+      {
+        "id": "field-example-34",
+        "kind": "circle",
+        "c": [
+          0,
+          0
+        ],
+        "rx": 0.3,
+        "ry": 0.3,
+        "style": {
+          "stroke": "#94a3b8",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": "#e2e8f0",
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-35",
+        "kind": "polyline",
+        "pts": [
+          [
+            0,
+            -0.2
+          ],
+          [
+            0,
+            0.23
+          ]
+        ],
+        "closed": false,
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": "stealth",
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      },
+      {
+        "id": "field-example-36",
+        "kind": "text",
+        "p": [
+          0,
+          0.55
+        ],
+        "text": "$m$",
+        "anchor": "center",
+        "padding": 3,
+        "frame": "none",
+        "style": {
+          "stroke": "#dc2626",
+          "thickness": 0.7,
+          "dash": "solid",
+          "fill": null,
+          "fillOpacity": 1,
+          "markStart": null,
+          "markEnd": null,
+          "markMid": null,
+          "fontSize": 9,
+          "markLength": 0.11,
+          "markWidth": 0.08
+        }
+      }
+    ]
+  }
+]

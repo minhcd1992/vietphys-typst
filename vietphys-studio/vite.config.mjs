@@ -1,6 +1,6 @@
 import fs from 'node:fs';
-import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
@@ -16,17 +16,19 @@ const umdGenerator = {
   },
 };
 
-// Bảng vẽ dùng thẳng mã nguồn DrawCetz (chỉ đọc). Đổi chỗ bằng biến môi trường DRAWCETZ_DIR.
-const drawDir = process.env.DRAWCETZ_DIR || path.join(os.homedir(), 'Documents', 'DrawCetz');
-const drawSrc = path.join(drawDir, 'src').split(path.sep).join('/');
+// Bảng vẽ: mã nguồn DrawCetz đóng gói sẵn trong thư mục drawcetz/ của app (xem drawcetz/README.md).
+// Muốn thử một bản DrawCetz khác (repo riêng) thì đặt biến môi trường DRAWCETZ_DIR trỏ tới thư mục đó.
+const here = path.dirname(fileURLToPath(import.meta.url));
+const drawDir = process.env.DRAWCETZ_DIR || path.join(here, 'drawcetz');
+const drawSrc = path.resolve(drawDir, 'src').split(path.sep).join('/');
 if (!fs.existsSync(path.join(drawSrc, 'store/useStore.ts'))) {
-  throw new Error('Không thấy DrawCetz tại ' + drawDir + '. Đặt biến môi trường DRAWCETZ_DIR trỏ tới thư mục DrawCetz.');
+  throw new Error('Không thấy mã bảng vẽ DrawCetz tại ' + drawDir + ' (thiếu thư mục drawcetz/src?).');
 }
 const drawcetzCss = {
   name: 'drawcetz-css',
   enforce: 'pre',
   transform(code, id) {
-    if (id.split('?')[0].endsWith('/src/index.css') && id.includes('DrawCetz')) {
+    if (id.split('?')[0].toLowerCase() === (drawSrc + '/index.css').toLowerCase()) {
       return { code: code.replace('@import "tailwindcss";', '@import "tailwindcss" source("' + drawSrc + '");'), map: null };
     }
   },
