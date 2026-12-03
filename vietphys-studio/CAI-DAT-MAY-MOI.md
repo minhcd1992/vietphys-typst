@@ -42,11 +42,10 @@ Cách nhanh hơn: chép thư mục `vietphys-studio\resources\fonts` từ máy c
 ```powershell
 cd E:\                      # hoặc ổ/thư mục bạn muốn
 git clone https://github.com/minhcd1992/vietphys-typst.git
-cd vietphys-typst
-git checkout studio-2026-12  # nhánh có toàn bộ thay đổi mới nhất của Vietphys Studio
+cd vietphys-typst            # mọi thứ nằm trên nhánh main
 ```
 
-Đã clone từ trước thì chỉ cần `git checkout studio-2026-12` rồi `git pull`.
+Đã clone từ trước thì chỉ cần `git checkout main` rồi `git pull`. Dự án chỉ dùng nhánh `main` (nhánh `studio-2026-12` cũ đã gộp vào main và xóa; máy nào còn đứng ở nhánh đó thì `git checkout main`, `git pull`, rồi `git branch -D studio-2026-12`).
 
 **Không cần DrawCetz riêng nữa**: mã bảng vẽ đã đóng gói sẵn trong `vietphys-studio\drawcetz\` (xem `drawcetz\README.md`). Nếu máy này từng đặt biến môi trường `DRAWCETZ_DIR` thì xóa nó đi (`[Environment]::SetEnvironmentVariable('DRAWCETZ_DIR', $null, 'User')`, mở lại PowerShell) để app dùng bản đóng gói.
 
@@ -84,8 +83,9 @@ Danh sách đầy đủ các kịch bản kiểm thử và kết quả đúng: x
 Agent (Claude, Codex…) mở ở thư mục gốc repo làm lần lượt, dừng lại báo người dùng nếu bước nào lỗi:
 
 1. Kiểm công cụ: `git --version`, `node --version` (≥ 20), `typst --version` (0.15.x), `python --version`. Thiếu thì cài theo Bước 1 (cần người dùng đồng ý cài phần mềm).
-2. `git checkout studio-2026-12; git pull`.
-3. Font: kiểm `vietphys-studioesourcesonts` hoặc font đã cài trong Windows có *Font Awesome 7 Free* và *M PLUS Rounded 1c*; thiếu thì nhờ người dùng làm Bước 2 (tải font cần trình duyệt).
+2. `git checkout main; git pull` (chỉ dùng nhánh `main`; còn nhánh cục bộ `studio-2026-12` thì xóa: `git branch -D studio-2026-12`).
+3. Font: kiểm `vietphys-studio
+esourcesonts` hoặc font đã cài trong Windows có *Font Awesome 7 Free* và *M PLUS Rounded 1c*; thiếu thì nhờ người dùng làm Bước 2 (tải font cần trình duyệt).
 4. `typst compile vietphys-studio\scripts	ai-goi-typst.typ $env:TEMP	ai-goi.pdf` (tải gói Typst).
 5. `cd vietphys-studio; npm install; npm run prepare-resources`.
 6. `node kiem-thu\kiem-drawcetz-noi-bo.mjs` — phải in `tệp lấy từ DrawCetz bên ngoài: 0`.
